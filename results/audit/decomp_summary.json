@@ -1,0 +1,163 @@
+{
+ "n_residues": 2455800,
+ "per_head": {
+  "Acetylation": {
+   "n_pos": 12011,
+   "auroc_all": 0.9896550262305833,
+   "auprc_all": 0.37146885703389565,
+   "auroc_mod": 0.8445678039617495,
+   "auprc_mod": 0.37150829333235763,
+   "null_auroc_all": 0.9667774099973443,
+   "w": 0.06644518000531142,
+   "f_pos_off_residue": 0.0,
+   "null_closed_form_simple": 0.9667774099973443,
+   "null_closed_form_general": 0.9667774099973443,
+   "inflation": 0.14508722226883386,
+   "null_share_raw": 0.9768832415065118,
+   "null_share_above_chance": 0.9532780937441746,
+   "auprc_change_on_restriction": 3.9436298461981156e-05
+  },
+  "Methylation": {
+   "n_pos": 1348,
+   "auroc_all": 0.9806582912914389,
+   "auprc_all": 0.2721119212733528,
+   "auroc_mod": 0.8606375426374032,
+   "auprc_mod": 0.2740315125238189,
+   "null_auroc_all": 0.9354682837553963,
+   "w": 0.12906343248920737,
+   "f_pos_off_residue": 0.0,
+   "null_closed_form_simple": 0.9354682837553963,
+   "null_closed_form_general": 0.9354682837553963,
+   "inflation": 0.12002074865403567,
+   "null_share_raw": 0.9539187014097118,
+   "null_share_above_chance": 0.9059830895361743,
+   "auprc_change_on_restriction": 0.0019195912504660906
+  },
+  "Phosphorylation": {
+   "n_pos": 125660,
+   "auroc_all": 0.9773116988025797,
+   "auprc_all": 0.7392132980821631,
+   "auroc_mod": 0.8379341202470746,
+   "auprc_mod": 0.739213333850772,
+   "null_auroc_all": 0.9300029182795884,
+   "w": 0.1399941634408233,
+   "f_pos_off_residue": 0.0,
+   "null_closed_form_simple": 0.9300029182795884,
+   "null_closed_form_general": 0.9300029182795884,
+   "inflation": 0.13937757855550514,
+   "null_share_raw": 0.9515929456477857,
+   "null_share_above_chance": 0.9008849340134052,
+   "auprc_change_on_restriction": 3.576860896359335e-08
+  },
+  "Succinylation": {
+   "n_pos": 1928,
+   "auroc_all": 0.9932899697952504,
+   "auprc_all": 0.14400314752138932,
+   "auroc_mod": 0.9058188130019461,
+   "auprc_mod": 0.14422706918192602,
+   "null_auroc_all": 0.9648594140199651,
+   "w": 0.07028117196006964,
+   "f_pos_off_residue": 0.0,
+   "null_closed_form_simple": 0.9648594140199652,
+   "null_closed_form_general": 0.9648594140199652,
+   "inflation": 0.0874711567933043,
+   "null_share_raw": 0.9713773856176704,
+   "null_share_above_chance": 0.942365429025273,
+   "auprc_change_on_restriction": 0.0002239216605366967
+  },
+  "Ubiquitination": {
+   "n_pos": 18108,
+   "auroc_all": 0.9858147896944564,
+   "auprc_all": 0.4151809496154318,
+   "auroc_mod": 0.825064805466112,
+   "auprc_mod": 0.42030117477513,
+   "null_auroc_all": 0.9405727422108157,
+   "w": 0.06451389264927644,
+   "f_pos_off_residue": 0.054340622929092114,
+   "null_closed_form_simple": 0.9677430536753617,
+   "null_closed_form_general": 0.9405727422108155,
+   "inflation": 0.1607499842283443,
+   "null_share_raw": 0.9541069499498349,
+   "null_share_above_chance": 0.906873877775325,
+   "auprc_change_on_restriction": 0.005120225159698233
+  },
+  "O-linked Glycosylation": {
+   "n_pos": 1135,
+   "auroc_all": 0.9698585736117611,
+   "auprc_all": 0.050734938259606045,
+   "auroc_mod": 0.8200520361531531,
+   "auprc_mod": 0.050946255235602096,
+   "null_auroc_all": 0.9207236017949496,
+   "w": 0.15855279641010075,
+   "f_pos_off_residue": 0.0,
+   "null_closed_form_simple": 0.9207236017949496,
+   "null_closed_form_general": 0.9207236017949496,
+   "inflation": 0.14980653745860795,
+   "null_share_raw": 0.9493380033401855,
+   "null_share_above_chance": 0.8954260397142159,
+   "auprc_change_on_restriction": 0.00021131697599605093
+  },
+  "N-linked Glycosylation": {
+   "n_pos": 1697,
+   "auroc_all": 0.9988575146745258,
+   "auprc_all": 0.8579219385545149,
+   "auroc_mod": 0.9915616902535649,
+   "auprc_mod": 0.8666722321318725,
+   "null_auroc_all": 0.9789077720046795,
+   "w": 0.04218445599064098,
+   "f_pos_off_residue": 0.0,
+   "null_closed_form_simple": 0.9789077720046795,
+   "null_closed_form_general": 0.9789077720046795,
+   "inflation": 0.007295824420960884,
+   "null_share_raw": 0.9800274389722674,
+   "null_share_above_chance": 0.9600091367113869,
+   "auprc_change_on_restriction": 0.00875029357735757
+  },
+  "Other": {
+   "n_pos": 4835,
+   "auroc_all": 0.9680727887372376,
+   "auprc_all": 0.2998260097526435
+  }
+ },
+ "summary": {
+  "heads": [
+   "Acetylation",
+   "Methylation",
+   "Phosphorylation",
+   "Succinylation",
+   "Ubiquitination",
+   "O-linked Glycosylation",
+   "N-linked Glycosylation"
+  ],
+  "mean_reported_auroc_all": 0.9850636948715137,
+  "mean_null_auroc_all": 0.9481874488661054,
+  "mean_auroc_mod": 0.8693766873887149,
+  "mean_inflation": 0.11568700748279888,
+  "ratio_of_means_raw": 0.9625646075503592,
+  "ratio_of_means_above_chance": 0.923976487221588,
+  "mean_of_ratios_raw": 0.9624635237777095,
+  "mean_of_ratios_above_chance": 0.9235458000742792,
+  "per_head_null_share_raw_range": [
+   0.9493380033401855,
+   0.9800274389722674
+  ],
+  "mean_w": 0.09586215613506142,
+  "mean_null_closed_form_simple": 0.9520689219324693,
+  "mean_null_closed_form_general": 0.9481874488661054,
+  "max_abs_closed_form_general_error": 1.1102230246251565e-16,
+  "auprc_abs_change_on_restriction": {
+   "Acetylation": 3.9436298461981156e-05,
+   "Methylation": 0.0019195912504660906,
+   "Phosphorylation": 3.576860896359335e-08,
+   "Succinylation": 0.0002239216605366967,
+   "Ubiquitination": 0.005120225159698233,
+   "O-linked Glycosylation": 0.00021131697599605093,
+   "N-linked Glycosylation": 0.00875029357735757
+  },
+  "auprc_heads_unchanged_to_4dp": [
+   "Acetylation",
+   "Phosphorylation"
+  ],
+  "auprc_max_abs_change": 0.00875029357735757
+ }
+}

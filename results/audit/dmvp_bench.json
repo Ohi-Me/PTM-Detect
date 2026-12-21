@@ -1,0 +1,142 @@
+{
+ "acet_k": {
+  "n_train_rows": 63309,
+  "aa_match_rate": 1.0,
+  "window_match_rate": 1.0,
+  "train_pos_rate": 0.4748,
+  "tests": {
+   "70": {
+    "n": 5126,
+    "pos_rate": 0.4986,
+    "aa_match_rate": 1.0,
+    "geo_auroc": 0.8148,
+    "geo_auprc": 0.7743,
+    "window_auroc": 0.7644,
+    "geo_plus_window_auroc": 0.8585
+   },
+   "80": {
+    "n": 5371,
+    "pos_rate": 0.5031,
+    "aa_match_rate": 1.0,
+    "geo_auroc": 0.8146,
+    "geo_auprc": 0.7768,
+    "window_auroc": 0.7611,
+    "geo_plus_window_auroc": 0.8573
+   },
+   "90": {
+    "n": 5560,
+    "pos_rate": 0.5101,
+    "aa_match_rate": 1.0,
+    "geo_auroc": 0.8139,
+    "geo_auprc": 0.7792,
+    "window_auroc": 0.7618,
+    "geo_plus_window_auroc": 0.8561
+   }
+  }
+ },
+ "ubi_k": {
+  "n_train_rows": 205487,
+  "aa_match_rate": 1.0,
+  "window_match_rate": 1.0,
+  "train_pos_rate": 0.4678,
+  "tests": {
+   "70": {
+    "n": 20352,
+    "pos_rate": 0.4581,
+    "aa_match_rate": 1.0,
+    "geo_auroc": 0.757,
+    "geo_auprc": 0.6727,
+    "window_auroc": 0.6749,
+    "geo_plus_window_auroc": 0.7836
+   },
+   "80": {
+    "n": 21404,
+    "pos_rate": 0.4603,
+    "aa_match_rate": 1.0,
+    "geo_auroc": 0.7567,
+    "geo_auprc": 0.6744,
+    "window_auroc": 0.6741,
+    "geo_plus_window_auroc": 0.7839
+   },
+   "90": {
+    "n": 22093,
+    "pos_rate": 0.4629,
+    "aa_match_rate": 1.0,
+    "geo_auroc": 0.7567,
+    "geo_auprc": 0.6768,
+    "window_auroc": 0.6748,
+    "geo_plus_window_auroc": 0.7841
+   }
+  }
+ },
+ "met_k": {
+  "n_train_rows": 39833,
+  "aa_match_rate": 1.0,
+  "window_match_rate": 1.0,
+  "train_pos_rate": 0.1404,
+  "tests": {
+   "70": {
+    "n": 3745,
+    "pos_rate": 0.1543,
+    "aa_match_rate": 1.0,
+    "geo_auroc": 0.6527,
+    "geo_auprc": 0.2458,
+    "window_auroc": 0.706,
+    "geo_plus_window_auroc": 0.7516
+   },
+   "80": {
+    "n": 3800,
+    "pos_rate": 0.1542,
+    "aa_match_rate": 1.0,
+    "geo_auroc": 0.6544,
+    "geo_auprc": 0.2457,
+    "window_auroc": 0.7049,
+    "geo_plus_window_auroc": 0.7523
+   },
+   "90": {
+    "n": 3857,
+    "pos_rate": 0.1543,
+    "aa_match_rate": 1.0,
+    "geo_auroc": 0.6534,
+    "geo_auprc": 0.2453,
+    "window_auroc": 0.7023,
+    "geo_plus_window_auroc": 0.7511
+   }
+  }
+ },
+ "met_r": {
+  "n_train_rows": 49721,
+  "aa_match_rate": 1.0,
+  "window_match_rate": 1.0,
+  "train_pos_rate": 0.1733,
+  "tests": {
+   "70": {
+    "n": 4169,
+    "pos_rate": 0.2195,
+    "aa_match_rate": 1.0,
+    "geo_auroc": 0.6236,
+    "geo_auprc": 0.2931,
+    "window_auroc": 0.7848,
+    "geo_plus_window_auroc": 0.81
+   },
+   "80": {
+    "n": 4341,
+    "pos_rate": 0.2168,
+    "aa_match_rate": 1.0,
+    "geo_auroc": 0.6246,
+    "geo_auprc": 0.2912,
+    "window_auroc": 0.7858,
+    "geo_plus_window_auroc": 0.8106
+   },
+   "90": {
+    "n": 4453,
+    "pos_rate": 0.2196,
+    "aa_match_rate": 1.0,
+    "geo_auroc": 0.6255,
+    "geo_auprc": 0.2954,
+    "window_auroc": 0.7873,
+    "geo_plus_window_auroc": 0.813
+   }
+  }
+ }
+}

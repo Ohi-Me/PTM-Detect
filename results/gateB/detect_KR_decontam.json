@@ -1,0 +1,33 @@
+{
+ "n_rows": 1293462,
+ "n_train": 1019199,
+ "n_test": 274263,
+ "residues": "KR",
+ "coverage_file": "results/coverage/residue_coverage_decontam.parquet",
+ "channels": {
+  "c0": {
+   "base_rate": 0.5452050388801526,
+   "pooled_auroc": 0.8175324758078482,
+   "within_protein_auroc": 0.859074075951638,
+   "n_proteins": 3958,
+   "length_only_within_protein_auroc": 0.8129628836016816,
+   "gate_B_pass": true
+  },
+  "c1": {
+   "base_rate": 0.582431490063102,
+   "pooled_auroc": 0.6661059651369446,
+   "within_protein_auroc": 0.7403754336941589,
+   "n_proteins": 3504,
+   "length_only_within_protein_auroc": 0.6939499783078265,
+   "gate_B_pass": true
+  },
+  "cany": {
+   "base_rate": 0.7378399983919126,
+   "pooled_auroc": 0.7286621953031998,
+   "within_protein_auroc": 0.8112793020729622,
+   "n_proteins": 3244,
+   "length_only_within_protein_auroc": 0.7840963420215488,
+   "gate_B_pass": true
+  }
+ }
+}

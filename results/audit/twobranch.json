@@ -1,0 +1,402 @@
+{
+ "methyl_K": {
+  "blend_weight": 0.1,
+  "n_test": 10787,
+  "n_pos": 283,
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "neural_esm": {
+   "auroc": 0.7509,
+   "auprc": 0.0771,
+   "f1": 0.1548,
+   "mcc": 0.1455,
+   "brier": 0.1854,
+   "ece_raw": 0.3732,
+   "ece_isotonic": 0.0031,
+   "within_protein_auroc": 0.6299,
+   "n_proteins": 146,
+   "auroc_ci95": [
+    0.7014,
+    0.7971
+   ]
+  },
+  "concat_mlp": {
+   "auroc": 0.8606,
+   "auprc": 0.1908,
+   "f1": 0.2256,
+   "mcc": 0.2261,
+   "brier": 0.1662,
+   "ece_raw": 0.3007,
+   "ece_isotonic": 0.0082,
+   "within_protein_auroc": 0.7728,
+   "n_proteins": 146,
+   "auroc_ci95": [
+    0.828,
+    0.8896
+   ]
+  },
+  "tree_obs": {
+   "auroc": 0.8517,
+   "auprc": 0.2901,
+   "f1": 0.2834,
+   "mcc": 0.2845,
+   "brier": 0.0222,
+   "ece_raw": 0.0084,
+   "ece_isotonic": 0.006,
+   "within_protein_auroc": 0.7832,
+   "n_proteins": 146,
+   "auroc_ci95": [
+    0.8115,
+    0.8854
+   ]
+  },
+  "blend": {
+   "auroc": 0.8556,
+   "auprc": 0.2956,
+   "f1": 0.271,
+   "mcc": 0.2872,
+   "brier": 0.0238,
+   "ece_raw": 0.043,
+   "ece_isotonic": 0.0066,
+   "within_protein_auroc": 0.7922,
+   "n_proteins": 146,
+   "auroc_ci95": [
+    0.8094,
+    0.8924
+   ]
+  },
+  "paired_deltas": {
+   "blend - concat_mlp": {
+    "mean": -0.0047,
+    "ci95": [
+     -0.0277,
+     0.0144
+    ]
+   },
+   "blend - neural_esm": {
+    "mean": 0.1051,
+    "ci95": [
+     0.0773,
+     0.1423
+    ]
+   },
+   "blend - tree_obs": {
+    "mean": 0.0039,
+    "ci95": [
+     -0.018,
+     0.0243
+    ]
+   },
+   "concat_mlp - neural_esm": {
+    "mean": 0.1099,
+    "ci95": [
+     0.0812,
+     0.1443
+    ]
+   }
+  }
+ },
+ "methyl_R": {
+  "blend_weight": 0.25,
+  "n_test": 20193,
+  "n_pos": 872,
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "neural_esm": {
+   "auroc": 0.8465,
+   "auprc": 0.3083,
+   "f1": 0.3739,
+   "mcc": 0.3446,
+   "brier": 0.0687,
+   "ece_raw": 0.0803,
+   "ece_isotonic": 0.0027,
+   "within_protein_auroc": 0.7819,
+   "n_proteins": 333,
+   "auroc_ci95": [
+    0.8096,
+    0.8762
+   ]
+  },
+  "concat_mlp": {
+   "auroc": 0.8897,
+   "auprc": 0.369,
+   "f1": 0.4105,
+   "mcc": 0.3854,
+   "brier": 0.0679,
+   "ece_raw": 0.0767,
+   "ece_isotonic": 0.0031,
+   "within_protein_auroc": 0.8304,
+   "n_proteins": 333,
+   "auroc_ci95": [
+    0.8692,
+    0.9072
+   ]
+  },
+  "tree_obs": {
+   "auroc": 0.7578,
+   "auprc": 0.1481,
+   "f1": 0.1988,
+   "mcc": 0.1617,
+   "brier": 0.0393,
+   "ece_raw": 0.0063,
+   "ece_isotonic": 0.0062,
+   "within_protein_auroc": 0.7343,
+   "n_proteins": 333,
+   "auroc_ci95": [
+    0.7335,
+    0.7846
+   ]
+  },
+  "blend": {
+   "auroc": 0.8893,
+   "auprc": 0.3257,
+   "f1": 0.4194,
+   "mcc": 0.3938,
+   "brier": 0.035,
+   "ece_raw": 0.0229,
+   "ece_isotonic": 0.005,
+   "within_protein_auroc": 0.8245,
+   "n_proteins": 333,
+   "auroc_ci95": [
+    0.8723,
+    0.9059
+   ]
+  },
+  "paired_deltas": {
+   "blend - concat_mlp": {
+    "mean": -0.0001,
+    "ci95": [
+     -0.0099,
+     0.0101
+    ]
+   },
+   "blend - neural_esm": {
+    "mean": 0.0441,
+    "ci95": [
+     0.0237,
+     0.0717
+    ]
+   },
+   "blend - tree_obs": {
+    "mean": 0.129,
+    "ci95": [
+     0.0992,
+     0.1615
+    ]
+   },
+   "concat_mlp - neural_esm": {
+    "mean": 0.0442,
+    "ci95": [
+     0.0281,
+     0.0648
+    ]
+   }
+  }
+ },
+ "acetyl_K": {
+  "blend_weight": 0.15000000000000002,
+  "n_test": 47772,
+  "n_pos": 4477,
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "neural_esm": {
+   "auroc": 0.8089,
+   "auprc": 0.3192,
+   "f1": 0.3843,
+   "mcc": 0.3189,
+   "brier": 0.1872,
+   "ece_raw": 0.2944,
+   "ece_isotonic": 0.0102,
+   "within_protein_auroc": 0.7119,
+   "n_proteins": 937,
+   "auroc_ci95": [
+    0.7957,
+    0.8229
+   ]
+  },
+  "concat_mlp": {
+   "auroc": 0.8843,
+   "auprc": 0.4909,
+   "f1": 0.4956,
+   "mcc": 0.4418,
+   "brier": 0.1417,
+   "ece_raw": 0.2136,
+   "ece_isotonic": 0.0081,
+   "within_protein_auroc": 0.8136,
+   "n_proteins": 937,
+   "auroc_ci95": [
+    0.8735,
+    0.8936
+   ]
+  },
+  "tree_obs": {
+   "auroc": 0.8563,
+   "auprc": 0.4298,
+   "f1": 0.448,
+   "mcc": 0.3876,
+   "brier": 0.0701,
+   "ece_raw": 0.041,
+   "ece_isotonic": 0.0103,
+   "within_protein_auroc": 0.775,
+   "n_proteins": 937,
+   "auroc_ci95": [
+    0.8434,
+    0.867
+   ]
+  },
+  "blend": {
+   "auroc": 0.8684,
+   "auprc": 0.4645,
+   "f1": 0.4759,
+   "mcc": 0.4213,
+   "brier": 0.0699,
+   "ece_raw": 0.0663,
+   "ece_isotonic": 0.0107,
+   "within_protein_auroc": 0.7976,
+   "n_proteins": 937,
+   "auroc_ci95": [
+    0.8554,
+    0.8791
+   ]
+  },
+  "paired_deltas": {
+   "blend - concat_mlp": {
+    "mean": -0.0158,
+    "ci95": [
+     -0.0198,
+     -0.012
+    ]
+   },
+   "blend - neural_esm": {
+    "mean": 0.0597,
+    "ci95": [
+     0.0515,
+     0.0688
+    ]
+   },
+   "blend - tree_obs": {
+    "mean": 0.0122,
+    "ci95": [
+     0.0083,
+     0.0169
+    ]
+   },
+   "concat_mlp - neural_esm": {
+    "mean": 0.0755,
+    "ci95": [
+     0.0674,
+     0.0848
+    ]
+   }
+  }
+ },
+ "ubiquitin_K": {
+  "blend_weight": 0.4,
+  "n_test": 83218,
+  "n_pos": 17268,
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "neural_esm": {
+   "auroc": 0.7503,
+   "auprc": 0.4258,
+   "f1": 0.438,
+   "mcc": 0.2901,
+   "brier": 0.2055,
+   "ece_raw": 0.2313,
+   "ece_isotonic": 0.0036,
+   "within_protein_auroc": 0.7136,
+   "n_proteins": 2067,
+   "auroc_ci95": [
+    0.7377,
+    0.7627
+   ]
+  },
+  "concat_mlp": {
+   "auroc": 0.8524,
+   "auprc": 0.6058,
+   "f1": 0.5632,
+   "mcc": 0.4526,
+   "brier": 0.1646,
+   "ece_raw": 0.1792,
+   "ece_isotonic": 0.0065,
+   "within_protein_auroc": 0.8381,
+   "n_proteins": 2067,
+   "auroc_ci95": [
+    0.8428,
+    0.8607
+   ]
+  },
+  "tree_obs": {
+   "auroc": 0.816,
+   "auprc": 0.5378,
+   "f1": 0.5102,
+   "mcc": 0.3783,
+   "brier": 0.1279,
+   "ece_raw": 0.0106,
+   "ece_isotonic": 0.0101,
+   "within_protein_auroc": 0.8133,
+   "n_proteins": 2067,
+   "auroc_ci95": [
+    0.8039,
+    0.8261
+   ]
+  },
+  "blend": {
+   "auroc": 0.8324,
+   "auprc": 0.5785,
+   "f1": 0.5451,
+   "mcc": 0.4238,
+   "brier": 0.133,
+   "ece_raw": 0.0959,
+   "ece_isotonic": 0.0098,
+   "within_protein_auroc": 0.8313,
+   "n_proteins": 2067,
+   "auroc_ci95": [
+    0.8213,
+    0.8419
+   ]
+  },
+  "paired_deltas": {
+   "blend - concat_mlp": {
+    "mean": -0.0201,
+    "ci95": [
+     -0.0254,
+     -0.0151
+    ]
+   },
+   "blend - neural_esm": {
+    "mean": 0.0819,
+    "ci95": [
+     0.0746,
+     0.0897
+    ]
+   },
+   "blend - tree_obs": {
+    "mean": 0.0166,
+    "ci95": [
+     0.0109,
+     0.0225
+    ]
+   },
+   "concat_mlp - neural_esm": {
+    "mean": 0.102,
+    "ci95": [
+     0.0949,
+     0.1104
+    ]
+   }
+  }
+ }
+}

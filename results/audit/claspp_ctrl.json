@@ -1,0 +1,50 @@
+{
+ "peptides_in_order": 1.0,
+ "residue_gating_verified": true,
+ "threshold": 0.5,
+ "benchmarks": {
+  "Acetylation(K)": {
+   "n": 8549,
+   "pos": 3012,
+   "prevalence": 0.3523,
+   "centre_residues": {
+    "K": 8549
+   },
+   "auroc": 0.5693,
+   "auprc": 0.4261,
+   "f1_at_0.5": 0.3337,
+   "mcc_at_0.5": 0.098,
+   "f1_at_prevalence": 0.413,
+   "mcc_at_prevalence": 0.0937
+  },
+  "Methylation": {
+   "n": 9342,
+   "pos": 925,
+   "prevalence": 0.099,
+   "centre_residues": {
+    "K": 8549,
+    "R": 793
+   },
+   "auroc": 0.9096,
+   "auprc": 0.7842,
+   "f1_at_0.5": 0.7853,
+   "mcc_at_0.5": 0.7653,
+   "f1_at_prevalence": 0.7686,
+   "mcc_at_prevalence": 0.7432
+  },
+  "Ubiquitination": {
+   "n": 8549,
+   "pos": 5912,
+   "prevalence": 0.6915,
+   "centre_residues": {
+    "K": 8549
+   },
+   "auroc": 0.574,
+   "auprc": 0.7401,
+   "f1_at_0.5": 0.6791,
+   "mcc_at_0.5": 0.0924,
+   "f1_at_prevalence": 0.7206,
+   "mcc_at_prevalence": 0.0941
+  }
+ }
+}

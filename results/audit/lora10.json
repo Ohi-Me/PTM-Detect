@@ -1,0 +1,100 @@
+{
+ "acetyl_K": {
+  "lora": {
+   "trainable_params": 1712641,
+   "best_val_auprc": 0.3324,
+   "auroc": 0.8294,
+   "auprc": 0.3613,
+   "within_protein_auroc": 0.7634,
+   "n_proteins": 937
+  },
+  "lora+geo": {
+   "trainable_params": 1713921,
+   "best_val_auprc": 0.3701,
+   "auroc": 0.8511,
+   "auprc": 0.4101,
+   "within_protein_auroc": 0.8038,
+   "n_proteins": 937
+  },
+  "lora+shuf": {
+   "trainable_params": 1713921,
+   "best_val_auprc": 0.3246,
+   "auroc": 0.8306,
+   "auprc": 0.3659,
+   "within_protein_auroc": 0.7571,
+   "n_proteins": 937
+  },
+  "paired_deltas": {
+   "lora+geo - lora+shuf": {
+    "mean": 0.0205,
+    "ci95": [
+     0.0154,
+     0.0256
+    ]
+   },
+   "lora+geo - lora": {
+    "mean": 0.0218,
+    "ci95": [
+     0.0158,
+     0.0276
+    ]
+   },
+   "lora+shuf - lora": {
+    "mean": 0.0013,
+    "ci95": [
+     -0.0018,
+     0.0047
+    ]
+   }
+  }
+ },
+ "ubiquitin_K": {
+  "lora": {
+   "trainable_params": 1712641,
+   "best_val_auprc": 0.4967,
+   "auroc": 0.7998,
+   "auprc": 0.5129,
+   "within_protein_auroc": 0.7844,
+   "n_proteins": 2067
+  },
+  "lora+geo": {
+   "trainable_params": 1713921,
+   "best_val_auprc": 0.5521,
+   "auroc": 0.8355,
+   "auprc": 0.5695,
+   "within_protein_auroc": 0.8369,
+   "n_proteins": 2067
+  },
+  "lora+shuf": {
+   "trainable_params": 1713921,
+   "best_val_auprc": 0.4997,
+   "auroc": 0.8016,
+   "auprc": 0.52,
+   "within_protein_auroc": 0.7889,
+   "n_proteins": 2067
+  },
+  "paired_deltas": {
+   "lora+geo - lora+shuf": {
+    "mean": 0.0341,
+    "ci95": [
+     0.0299,
+     0.0387
+    ]
+   },
+   "lora+geo - lora": {
+    "mean": 0.036,
+    "ci95": [
+     0.032,
+     0.0402
+    ]
+   },
+   "lora+shuf - lora": {
+    "mean": 0.0019,
+    "ci95": [
+     -0.0009,
+     0.005
+    ]
+   }
+  }
+ }
+}

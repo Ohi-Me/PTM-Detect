@@ -1,0 +1,212 @@
+{
+ "methyl_R": {
+  "lgbm_obs": {
+   "per_seed": [
+    {
+     "seed": 0,
+     "auroc": 0.7543,
+     "auprc": 0.1439,
+     "f1": 0.1932,
+     "mcc": 0.1563,
+     "brier": 0.0393,
+     "best_iteration": 58,
+     "seconds": 1.3,
+     "within_protein_auroc": 0.7265
+    },
+    {
+     "seed": 1,
+     "auroc": 0.7483,
+     "auprc": 0.1409,
+     "f1": 0.1904,
+     "mcc": 0.1566,
+     "brier": 0.0395,
+     "best_iteration": 107,
+     "seconds": 1.4,
+     "within_protein_auroc": 0.7312
+    },
+    {
+     "seed": 2,
+     "auroc": 0.752,
+     "auprc": 0.14,
+     "f1": 0.1914,
+     "mcc": 0.1549,
+     "brier": 0.0395,
+     "best_iteration": 74,
+     "seconds": 1.5,
+     "within_protein_auroc": 0.7327
+    },
+    {
+     "seed": 3,
+     "auroc": 0.7531,
+     "auprc": 0.1416,
+     "f1": 0.19,
+     "mcc": 0.164,
+     "brier": 0.0394,
+     "best_iteration": 48,
+     "seconds": 1.6,
+     "within_protein_auroc": 0.7229
+    },
+    {
+     "seed": 4,
+     "auroc": 0.7533,
+     "auprc": 0.1433,
+     "f1": 0.1944,
+     "mcc": 0.1551,
+     "brier": 0.0394,
+     "best_iteration": 59,
+     "seconds": 1.5,
+     "within_protein_auroc": 0.7277
+    }
+   ],
+   "summary": {
+    "auroc": {
+     "mean": 0.7522,
+     "sd": 0.0023,
+     "min": 0.7483,
+     "max": 0.7543,
+     "range": 0.006
+    },
+    "auprc": {
+     "mean": 0.1419,
+     "sd": 0.0016,
+     "min": 0.14,
+     "max": 0.1439,
+     "range": 0.0039
+    },
+    "f1": {
+     "mean": 0.1919,
+     "sd": 0.0019,
+     "min": 0.19,
+     "max": 0.1944,
+     "range": 0.0044
+    },
+    "mcc": {
+     "mean": 0.1574,
+     "sd": 0.0038,
+     "min": 0.1549,
+     "max": 0.164,
+     "range": 0.0091
+    },
+    "brier": {
+     "mean": 0.0394,
+     "sd": 0.0001,
+     "min": 0.0393,
+     "max": 0.0395,
+     "range": 0.0002
+    },
+    "within_protein_auroc": {
+     "mean": 0.7282,
+     "sd": 0.0039,
+     "min": 0.7229,
+     "max": 0.7327,
+     "range": 0.0098
+    }
+   },
+   "n_seeds": 5
+  },
+  "lgbm_esm+obs": {
+   "per_seed": [
+    {
+     "seed": 0,
+     "auroc": 0.896,
+     "auprc": 0.377,
+     "f1": 0.4086,
+     "mcc": 0.381,
+     "brier": 0.0346,
+     "best_iteration": 342,
+     "seconds": 115.4,
+     "within_protein_auroc": 0.8341
+    },
+    {
+     "seed": 1,
+     "auroc": 0.8977,
+     "auprc": 0.3769,
+     "f1": 0.3945,
+     "mcc": 0.3681,
+     "brier": 0.0365,
+     "best_iteration": 694,
+     "seconds": 160.1,
+     "within_protein_auroc": 0.8294
+    },
+    {
+     "seed": 2,
+     "auroc": 0.8998,
+     "auprc": 0.378,
+     "f1": 0.4128,
+     "mcc": 0.3855,
+     "brier": 0.0347,
+     "best_iteration": 352,
+     "seconds": 118.3,
+     "within_protein_auroc": 0.837
+    },
+    {
+     "seed": 3,
+     "auroc": 0.8993,
+     "auprc": 0.3819,
+     "f1": 0.4024,
+     "mcc": 0.3753,
+     "brier": 0.0346,
+     "best_iteration": 331,
+     "seconds": 94.2,
+     "within_protein_auroc": 0.8356
+    },
+    {
+     "seed": 4,
+     "auroc": 0.8963,
+     "auprc": 0.3748,
+     "f1": 0.411,
+     "mcc": 0.3835,
+     "brier": 0.0363,
+     "best_iteration": 607,
+     "seconds": 115.8,
+     "within_protein_auroc": 0.8289
+    }
+   ],
+   "summary": {
+    "auroc": {
+     "mean": 0.8978,
+     "sd": 0.0017,
+     "min": 0.896,
+     "max": 0.8998,
+     "range": 0.0038
+    },
+    "auprc": {
+     "mean": 0.3777,
+     "sd": 0.0026,
+     "min": 0.3748,
+     "max": 0.3819,
+     "range": 0.0071
+    },
+    "f1": {
+     "mean": 0.4059,
+     "sd": 0.0075,
+     "min": 0.3945,
+     "max": 0.4128,
+     "range": 0.0183
+    },
+    "mcc": {
+     "mean": 0.3787,
+     "sd": 0.007,
+     "min": 0.3681,
+     "max": 0.3855,
+     "range": 0.0174
+    },
+    "brier": {
+     "mean": 0.0353,
+     "sd": 0.001,
+     "min": 0.0346,
+     "max": 0.0365,
+     "range": 0.0019
+    },
+    "within_protein_auroc": {
+     "mean": 0.833,
+     "sd": 0.0037,
+     "min": 0.8289,
+     "max": 0.837,
+     "range": 0.0081
+    }
+   },
+   "n_seeds": 5
+  }
+ }
+}

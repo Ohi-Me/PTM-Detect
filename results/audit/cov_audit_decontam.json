@@ -1,0 +1,290 @@
+[
+ {
+  "ptm": "acetylation_k",
+  "n_sites": 75114,
+  "n_dropped_by_feature_build": 0,
+  "n_matched_to_coverage": 75114,
+  "frac_matched": 1.0,
+  "pos_rate": 0.4355912346566552,
+  "Q1_negatives": {
+   "n": 42395,
+   "frac_never_covered": 0.04370798443212643,
+   "frac_no_spanning_peptide": 0.10244132562802218,
+   "frac_no_ending_peptide": 0.24545347328694422
+  },
+  "Q1_positives": {
+   "n": 32719,
+   "frac_never_covered": 0.008741098444328983,
+   "frac_no_spanning_peptide": 0.03389467893273022,
+   "frac_no_ending_peptide": 0.14074391026620617
+  },
+  "Q2_measured_asymmetry": {
+   "within_protein_auroc": 0.4869910084086887,
+   "n_proteins": 880,
+   "pooled_auroc": 0.48095450118679356,
+   "caveat": "inflated if the global build contains PTM-enriched datasets; see pa_overlap check"
+  },
+  "Q3_shortcut_on_matched_negatives": {
+   "n_train": 60655,
+   "n_test": 14459,
+   "len_wp_auroc_all_negatives": 0.8291698949939142,
+   "n_proteins_all": 163,
+   "len_wp_auroc_observable_negatives": 0.8248440044185241,
+   "n_proteins_matched": 163,
+   "delta": -0.004325890575390123,
+   "frac_negatives_dropped": 0.10841283607979185
+  }
+ },
+ {
+  "ptm": "glycosylation_n",
+  "n_sites": 16507,
+  "n_dropped_by_feature_build": 0,
+  "n_matched_to_coverage": 16507,
+  "frac_matched": 1.0,
+  "pos_rate": 0.4764645301993094,
+  "Q1_negatives": {
+   "n": 8642,
+   "frac_never_covered": 0.11663966674380931,
+   "frac_no_spanning_peptide": 0.13550104142559594,
+   "frac_no_ending_peptide": 0.801666280953483
+  },
+  "Q1_positives": {
+   "n": 7865,
+   "frac_never_covered": 0.04373808010171647,
+   "frac_no_spanning_peptide": 0.06446280991735537,
+   "frac_no_ending_peptide": 0.8962492053401144
+  },
+  "Q2_measured_asymmetry": {
+   "within_protein_auroc": 0.6201791685355262,
+   "n_proteins": 105,
+   "pooled_auroc": 0.581590137787146,
+   "caveat": "inflated if the global build contains PTM-enriched datasets; see pa_overlap check"
+  },
+  "Q3_shortcut_on_matched_negatives": {
+   "n_train": 13431,
+   "n_test": 3076,
+   "len_wp_auroc_all_negatives": 0.6813410456657075,
+   "n_proteins_all": 25,
+   "len_wp_auroc_observable_negatives": 0.6570655250477477,
+   "n_proteins_matched": 25,
+   "delta": -0.02427552061795979,
+   "frac_negatives_dropped": 0.09849435382685069
+  }
+ },
+ {
+  "ptm": "methylation_kr_methylation_k",
+  "n_sites": 24570,
+  "n_dropped_by_feature_build": 0,
+  "n_matched_to_coverage": 24570,
+  "frac_matched": 1.0,
+  "pos_rate": 0.2516076516076516,
+  "Q1_negatives": {
+   "n": 18388,
+   "frac_never_covered": 0.04758538177072003,
+   "frac_no_spanning_peptide": 0.12432020883184686,
+   "frac_no_ending_peptide": 0.240482923645856
+  },
+  "Q1_positives": {
+   "n": 6182,
+   "frac_never_covered": 0.13717243610482044,
+   "frac_no_spanning_peptide": 0.24166936266580394,
+   "frac_no_ending_peptide": 0.33160789388547396
+  },
+  "Q2_measured_asymmetry": {
+   "within_protein_auroc": 0.47890908164357254,
+   "n_proteins": 154,
+   "pooled_auroc": 0.4888594653356912,
+   "caveat": "inflated if the global build contains PTM-enriched datasets; see pa_overlap check"
+  },
+  "Q3_shortcut_on_matched_negatives": {
+   "n_train": 20062,
+   "n_test": 4508,
+   "len_wp_auroc_all_negatives": 0.6822156544691977,
+   "n_proteins_all": 30,
+   "len_wp_auroc_observable_negatives": 0.6800532085299679,
+   "n_proteins_matched": 30,
+   "delta": -0.0021624459392298734,
+   "frac_negatives_dropped": 0.11997582351163494
+  }
+ },
+ {
+  "ptm": "methylation_kr_methylation_r",
+  "n_sites": 23636,
+  "n_dropped_by_feature_build": 0,
+  "n_matched_to_coverage": 23636,
+  "frac_matched": 1.0,
+  "pos_rate": 0.40692164494838384,
+  "Q1_negatives": {
+   "n": 14018,
+   "frac_never_covered": 0.0985161934655443,
+   "frac_no_spanning_peptide": 0.18005421600798974,
+   "frac_no_ending_peptide": 0.32365530032814954
+  },
+  "Q1_positives": {
+   "n": 9618,
+   "frac_never_covered": 0.13329174464545643,
+   "frac_no_spanning_peptide": 0.21761280931586607,
+   "frac_no_ending_peptide": 0.3317737575379497
+  },
+  "Q2_measured_asymmetry": {
+   "within_protein_auroc": 0.49395412545219686,
+   "n_proteins": 190,
+   "pooled_auroc": 0.4866956102335941,
+   "caveat": "inflated if the global build contains PTM-enriched datasets; see pa_overlap check"
+  },
+  "Q3_shortcut_on_matched_negatives": {
+   "n_train": 19293,
+   "n_test": 4343,
+   "len_wp_auroc_all_negatives": 0.6516106672944549,
+   "n_proteins_all": 36,
+   "len_wp_auroc_observable_negatives": 0.6267912128112961,
+   "n_proteins_matched": 36,
+   "delta": -0.02481945448315881,
+   "frac_negatives_dropped": 0.1213571117877338
+  }
+ },
+ {
+  "ptm": "phosphorylation_st",
+  "n_sites": 642708,
+  "n_dropped_by_feature_build": 0,
+  "n_matched_to_coverage": 642708,
+  "frac_matched": 1.0,
+  "pos_rate": 0.2812692544670364,
+  "Q1_negatives": {
+   "n": 461934,
+   "frac_never_covered": 0.13209462823693427,
+   "frac_no_spanning_peptide": 0.15336823009347655,
+   "frac_no_ending_peptide": 0.9036940342126797
+  },
+  "Q1_positives": {
+   "n": 180774,
+   "frac_never_covered": 0.007777667142398796,
+   "frac_no_spanning_peptide": 0.019217365329084933,
+   "frac_no_ending_peptide": 0.8500226802526912
+  },
+  "Q2_measured_asymmetry": {
+   "within_protein_auroc": 0.5496271186622413,
+   "n_proteins": 5337,
+   "pooled_auroc": 0.5401756626784548,
+   "caveat": "inflated if the global build contains PTM-enriched datasets; see pa_overlap check"
+  },
+  "Q3_shortcut_on_matched_negatives": {
+   "n_train": 521310,
+   "n_test": 121398,
+   "len_wp_auroc_all_negatives": 0.6855501876219766,
+   "n_proteins_all": 1071,
+   "len_wp_auroc_observable_negatives": 0.6623311888974917,
+   "n_proteins_matched": 1069,
+   "delta": -0.023218998724484963,
+   "frac_negatives_dropped": 0.15642924306535025
+  }
+ },
+ {
+  "ptm": "phosphorylation_y",
+  "n_sites": 97454,
+  "n_dropped_by_feature_build": 0,
+  "n_matched_to_coverage": 97454,
+  "frac_matched": 1.0,
+  "pos_rate": 0.11433086379214809,
+  "Q1_negatives": {
+   "n": 86312,
+   "frac_never_covered": 0.11109695059783112,
+   "frac_no_spanning_peptide": 0.14654972657336177,
+   "frac_no_ending_peptide": 0.6076443599962925
+  },
+  "Q1_positives": {
+   "n": 11142,
+   "frac_never_covered": 0.009334051337282354,
+   "frac_no_spanning_peptide": 0.015167833423083827,
+   "frac_no_ending_peptide": 0.388529886914378
+  },
+  "Q2_measured_asymmetry": {
+   "within_protein_auroc": 0.5081443658364501,
+   "n_proteins": 3074,
+   "pooled_auroc": 0.45291256968432464,
+   "caveat": "inflated if the global build contains PTM-enriched datasets; see pa_overlap check"
+  },
+  "Q3_shortcut_on_matched_negatives": {
+   "n_train": 77026,
+   "n_test": 20428,
+   "len_wp_auroc_all_negatives": 0.7080985565929807,
+   "n_proteins_all": 653,
+   "len_wp_auroc_observable_negatives": 0.6824650451661753,
+   "n_proteins_matched": 649,
+   "delta": -0.025633511426805367,
+   "frac_negatives_dropped": 0.15810713693404832
+  }
+ },
+ {
+  "ptm": "sumoylation_k",
+  "n_sites": 88202,
+  "n_dropped_by_feature_build": 0,
+  "n_matched_to_coverage": 88202,
+  "frac_matched": 1.0,
+  "pos_rate": 0.440704292419673,
+  "Q1_negatives": {
+   "n": 49331,
+   "frac_never_covered": 0.14777725973525774,
+   "frac_no_spanning_peptide": 0.30159534572581137,
+   "frac_no_ending_peptide": 0.37840303257586505
+  },
+  "Q1_positives": {
+   "n": 38871,
+   "frac_never_covered": 0.034215739240050426,
+   "frac_no_spanning_peptide": 0.10902729541303285,
+   "frac_no_ending_peptide": 0.27097321910936173
+  },
+  "Q2_measured_asymmetry": {
+   "within_protein_auroc": 0.5365817391963201,
+   "n_proteins": 1197,
+   "pooled_auroc": 0.5346677058765352,
+   "caveat": "inflated if the global build contains PTM-enriched datasets; see pa_overlap check"
+  },
+  "Q3_shortcut_on_matched_negatives": {
+   "n_train": 73834,
+   "n_test": 14368,
+   "len_wp_auroc_all_negatives": 0.7329526639016644,
+   "n_proteins_all": 195,
+   "len_wp_auroc_observable_negatives": 0.7066885741100849,
+   "n_proteins_matched": 194,
+   "delta": -0.02626408979157946,
+   "frac_negatives_dropped": 0.24445024810655525
+  }
+ },
+ {
+  "ptm": "ubiquitination_k",
+  "n_sites": 225270,
+  "n_dropped_by_feature_build": 0,
+  "n_matched_to_coverage": 225270,
+  "frac_matched": 1.0,
+  "pos_rate": 0.47071514182980423,
+  "Q1_negatives": {
+   "n": 119232,
+   "frac_never_covered": 0.10314345142243693,
+   "frac_no_spanning_peptide": 0.2362704643048846,
+   "frac_no_ending_peptide": 0.3313959339774557
+  },
+  "Q1_positives": {
+   "n": 106038,
+   "frac_never_covered": 0.03201682415737754,
+   "frac_no_spanning_peptide": 0.10540560930987004,
+   "frac_no_ending_peptide": 0.22199588826647051
+  },
+  "Q2_measured_asymmetry": {
+   "within_protein_auroc": 0.5080683468987091,
+   "n_proteins": 3703,
+   "pooled_auroc": 0.5072600429368478,
+   "caveat": "inflated if the global build contains PTM-enriched datasets; see pa_overlap check"
+  },
+  "Q3_shortcut_on_matched_negatives": {
+   "n_train": 178914,
+   "n_test": 46356,
+   "len_wp_auroc_all_negatives": 0.8030144747070803,
+   "n_proteins_all": 770,
+   "len_wp_auroc_observable_negatives": 0.7882580417612706,
+   "n_proteins_matched": 763,
+   "delta": -0.01475643294580975,
+   "frac_negatives_dropped": 0.24545529324668916
+  }
+ }
+]

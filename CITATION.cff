@@ -1,0 +1,56 @@
+cff-version: 1.2.0
+message: "If you use this software or the result files, please cite the dataset record below."
+title: "PTM-Detect: evaluation controls for post-translational modification site predictors"
+abstract: >-
+  Code and result files for a study of what the evaluation protocol itself contributes to reported
+  accuracy in post-translational modification site prediction. Four controls on released predictors:
+  an exact decomposition of all-residue AUROC, a direct measurement of disagreement between evaluation
+  label sets, a cross-model map of training-set exposure, and a reproducibility audit of released
+  checkpoints.
+type: software
+authors:
+  - family-names: Kumar
+    given-names: Rohit
+    orcid: "https://orcid.org/0009-0004-7936-9683"
+    affiliation: "Centre for Artificial Intelligence, Dr. B. R. Ambedkar National Institute of Technology Jalandhar"
+  - family-names: Bansal
+    given-names: Urvashi
+    orcid: "https://orcid.org/0000-0002-3395-9942"
+    affiliation: "Centre for Artificial Intelligence, Dr. B. R. Ambedkar National Institute of Technology Jalandhar"
+  - family-names: Arora Chouhan
+    given-names: Shefali
+    orcid: "https://orcid.org/0000-0002-8839-749X"
+    affiliation: "Department of Computer Science and Engineering, Dr. B. R. Ambedkar National Institute of Technology Jalandhar"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25341792
+    description: "Zenodo record for the result files, prediction arrays and embeddings"
+version: 1.0.0
+date-released: "2026-12-18"
+license: MIT
+repository-code: "https://github.com/Ohi-Me/PTM-Detect"
+keywords:
+  - post-translational modification
+  - benchmarking
+  - evaluation
+  - proteome informatics
+  - mass spectrometry
+  - peptide observability
+  - lysine acetylation
+  - ubiquitination
+preferred-citation:
+  type: dataset
+  title: "PTM-Detect: evaluation controls for post-translational modification site predictors - result files, prediction arrays, candidate tables and sequence embeddings"
+  authors:
+    - family-names: Kumar
+      given-names: Rohit
+    - family-names: Bansal
+      given-names: Urvashi
+    - family-names: Arora Chouhan
+      given-names: Shefali
+  year: 2026
+  doi: 10.5281/zenodo.25341792
+  url: "https://doi.org/10.5281/zenodo.25341792"
+  publisher:
+    name: Zenodo
+  version: 1.0.0

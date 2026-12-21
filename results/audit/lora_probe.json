@@ -1,0 +1,51 @@
+{
+ "acetyl_K": {
+  "lora": {
+   "trainable_params": 1712641,
+   "best_val_auprc": 0.3158,
+   "auroc": 0.8277,
+   "auprc": 0.3545,
+   "within_protein_auroc": 0.7481,
+   "n_proteins": 937
+  },
+  "lora+geo": {
+   "trainable_params": 1713921,
+   "best_val_auprc": 0.3699,
+   "auroc": 0.8511,
+   "auprc": 0.4105,
+   "within_protein_auroc": 0.8043,
+   "n_proteins": 937
+  },
+  "lora+shuf": {
+   "trainable_params": 1713921,
+   "best_val_auprc": 0.3219,
+   "auroc": 0.827,
+   "auprc": 0.3558,
+   "within_protein_auroc": 0.7462,
+   "n_proteins": 937
+  },
+  "paired_deltas": {
+   "lora+geo - lora+shuf": {
+    "mean": 0.0242,
+    "ci95": [
+     0.0206,
+     0.0279
+    ]
+   },
+   "lora+geo - lora": {
+    "mean": 0.0234,
+    "ci95": [
+     0.0199,
+     0.0274
+    ]
+   },
+   "lora+shuf - lora": {
+    "mean": -0.0008,
+    "ci95": [
+     -0.0024,
+     0.001
+    ]
+   }
+  }
+ }
+}

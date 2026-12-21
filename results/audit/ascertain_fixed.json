@@ -1,0 +1,156 @@
+{
+ "T1_time_split": [
+  {
+   "target": "acetyl_K",
+   "n_2019": 3319,
+   "n_2026": 3446,
+   "n_new": 210,
+   "n_train": 56457,
+   "n_test": 21392,
+   "n_new_in_test": 55,
+   "pooled_auroc_new_vs_unannotated": 0.5497377581410013,
+   "within_protein_auroc": 0.5342359701054331,
+   "n_proteins": 22,
+   "reference_auroc_on_2019_labels": 0.6998680170542795,
+   "reference_within_protein": 0.7381295377935169
+  },
+  {
+   "target": "methyl_K",
+   "n_2019": 264,
+   "n_2026": 294,
+   "n_new": 35,
+   "n_train": 6294,
+   "n_test": 2629,
+   "n_new_in_test": 5,
+   "skipped": "insufficient positives in held-out clusters"
+  },
+  {
+   "target": "methyl_R",
+   "n_2019": 1371,
+   "n_2026": 1417,
+   "n_new": 65,
+   "n_train": 26113,
+   "n_test": 9945,
+   "n_new_in_test": 18,
+   "pooled_auroc_new_vs_unannotated": 0.5186080610680188,
+   "within_protein_auroc": 0.6396726102056984,
+   "n_proteins": 10,
+   "reference_auroc_on_2019_labels": 0.6682850650645589,
+   "reference_within_protein": 0.6694870538371552
+  }
+ ],
+ "T2_evidence_gradient": [
+  {
+   "target": "acetyl_K",
+   "n": 33673,
+   "median_psm": 4.0,
+   "spearman_len_cleaved_vs_npsm": [
+    0.060568688005732334,
+    9.557552817560981e-29
+   ],
+   "spearman_len_missed_vs_npsm": [
+    -0.02715655830195397,
+    6.227726430506695e-07
+   ],
+   "spearman_obs_cleaved_vs_npsm": [
+    0.07948564082999127,
+    2.4845338856448492e-48
+   ],
+   "spearman_obs_missed_vs_npsm": [
+    0.0995192951954942,
+    7.307025895129219e-75
+   ],
+   "spearman_before_in_pep_vs_npsm": [
+    0.06451124684671371,
+    2.155761072914421e-32
+   ],
+   "auroc_high_vs_low_psm": 0.6035339789402461,
+   "within_protein_auroc_high_vs_low_psm": 0.6861664404457039,
+   "n_proteins": 315
+  },
+  {
+   "target": "ubiquitin_K",
+   "n": 122969,
+   "median_psm": 6.0,
+   "spearman_len_cleaved_vs_npsm": [
+    0.0661439385137937,
+    2.870120386481841e-119
+   ],
+   "spearman_len_missed_vs_npsm": [
+    0.05259537138431994,
+    4.6516609856031123e-76
+   ],
+   "spearman_obs_cleaved_vs_npsm": [
+    0.06846891220614756,
+    1.116772752312843e-127
+   ],
+   "spearman_obs_missed_vs_npsm": [
+    0.10161027344491821,
+    1.6925183587780817e-279
+   ],
+   "spearman_before_in_pep_vs_npsm": [
+    0.07684794341786197,
+    2.051972775779926e-160
+   ],
+   "auroc_high_vs_low_psm": 0.5988916555693207,
+   "within_protein_auroc_high_vs_low_psm": 0.6597793120371481,
+   "n_proteins": 1048
+  },
+  {
+   "target": "methyl_R",
+   "n": 7496,
+   "median_psm": 3.0,
+   "spearman_len_cleaved_vs_npsm": [
+    -0.05822069551618668,
+    4.5553342741894635e-07
+   ],
+   "spearman_len_missed_vs_npsm": [
+    -0.0053402411571177215,
+    0.6438796107511967
+   ],
+   "spearman_obs_cleaved_vs_npsm": [
+    -0.04818921836424768,
+    2.9939668019793066e-05
+   ],
+   "spearman_obs_missed_vs_npsm": [
+    -0.014406168844864327,
+    0.2123480808200308
+   ],
+   "spearman_before_in_pep_vs_npsm": [
+    -0.05747970536997734,
+    6.363415764194285e-07
+   ],
+   "auroc_high_vs_low_psm": 0.5657328087899809,
+   "within_protein_auroc_high_vs_low_psm": 0.47211171322039885,
+   "n_proteins": 64
+  },
+  {
+   "target": "methyl_K",
+   "n": 3721,
+   "median_psm": 1.0,
+   "spearman_len_cleaved_vs_npsm": [
+    0.028999854250083418,
+    0.07693247588006077
+   ],
+   "spearman_len_missed_vs_npsm": [
+    -0.015344832715176632,
+    0.349388842892953
+   ],
+   "spearman_obs_cleaved_vs_npsm": [
+    -0.0137101256761145,
+    0.4031121662700699
+   ],
+   "spearman_obs_missed_vs_npsm": [
+    0.025052059302108545,
+    0.12653688263787752
+   ],
+   "spearman_before_in_pep_vs_npsm": [
+    0.021010070840533013,
+    0.2000794849179795
+   ],
+   "auroc_high_vs_low_psm": 0.5541958041958042,
+   "within_protein_auroc_high_vs_low_psm": 0.4741118685496676,
+   "n_proteins": 66
+  }
+ ]
+}

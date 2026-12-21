@@ -1,0 +1,167 @@
+[
+ {
+  "target": "acetyl",
+  "residue": "K",
+  "mods": [
+   "Acetyl"
+  ],
+  "min_psm": 2,
+  "n_positives_in_table": 25199,
+  "n_proteins": 4958,
+  "n_candidate_residues": 228299,
+  "pos_rate": 0.10948799600523874,
+  "N1_all_residues": {
+   "n_train": 187946,
+   "n_test": 40353,
+   "pos_rate": 0.10948799600523874,
+   "pooled_auroc": 0.7212357569769572,
+   "within_protein_auroc": 0.7711685945569166,
+   "n_proteins": 902
+  },
+  "N2_observable_negatives": {
+   "n_train": 156051,
+   "n_test": 35108,
+   "pos_rate": 0.1307602571681166,
+   "pooled_auroc": 0.7124048240139087,
+   "within_protein_auroc": 0.7601076848360672,
+   "n_proteins": 901
+  },
+  "N3_richly_observed_negatives": {
+   "n_train": 40751,
+   "n_test": 8882,
+   "pos_rate": 0.5036165454435557,
+   "pooled_auroc": 0.7840906785544308,
+   "within_protein_auroc": 0.7966580354840878,
+   "n_proteins": 668
+  },
+  "median_len_cleaved_pos_neg": [
+   8.0,
+   6.0
+  ]
+ },
+ {
+  "target": "ubiquitin",
+  "residue": "K",
+  "mods": [
+   "GG",
+   "LRGG"
+  ],
+  "min_psm": 2,
+  "n_positives_in_table": 98900,
+  "n_proteins": 10599,
+  "n_candidate_residues": 421937,
+  "pos_rate": 0.21451780716078467,
+  "N1_all_residues": {
+   "n_train": 343270,
+   "n_test": 78667,
+   "pos_rate": 0.21451780716078467,
+   "pooled_auroc": 0.7537836695289262,
+   "within_protein_auroc": 0.792898900813414,
+   "n_proteins": 2031
+  },
+  "N2_observable_negatives": {
+   "n_train": 256190,
+   "n_test": 61731,
+   "pos_rate": 0.2847028035266623,
+   "pooled_auroc": 0.7320352086786188,
+   "within_protein_auroc": 0.767702379956567,
+   "n_proteins": 1985
+  },
+  "N3_richly_observed_negatives": {
+   "n_train": 103225,
+   "n_test": 24315,
+   "pos_rate": 0.709683236631645,
+   "pooled_auroc": 0.7862135089431306,
+   "within_protein_auroc": 0.8194748586639785,
+   "n_proteins": 1200
+  },
+  "median_len_cleaved_pos_neg": [
+   8.0,
+   5.0
+  ]
+ },
+ {
+  "target": "methyl_K",
+  "residue": "K",
+  "mods": [
+   "Methyl",
+   "Dimethyl",
+   "Trimethyl"
+  ],
+  "min_psm": 2,
+  "n_positives_in_table": 1870,
+  "n_proteins": 749,
+  "n_candidate_residues": 38270,
+  "pos_rate": 0.04267049908544552,
+  "N1_all_residues": {
+   "n_train": 31525,
+   "n_test": 6745,
+   "pos_rate": 0.04267049908544552,
+   "pooled_auroc": 0.8020905905296664,
+   "within_protein_auroc": 0.8182116852793756,
+   "n_proteins": 179
+  },
+  "N2_observable_negatives": {
+   "n_train": 28995,
+   "n_test": 6340,
+   "pos_rate": 0.04621480118862318,
+   "pooled_auroc": 0.7975001509459356,
+   "within_protein_auroc": 0.8174893743364244,
+   "n_proteins": 178
+  },
+  "N3_richly_observed_negatives": {
+   "n_train": 4614,
+   "n_test": 1557,
+   "pos_rate": 0.2646248582077459,
+   "pooled_auroc": 0.7154790146203158,
+   "within_protein_auroc": 0.7478452509729614,
+   "n_proteins": 144
+  },
+  "median_len_cleaved_pos_neg": [
+   12.0,
+   5.0
+  ]
+ },
+ {
+  "target": "methyl_R",
+  "residue": "R",
+  "mods": [
+   "Methyl",
+   "Dimethyl",
+   "Trimethyl"
+  ],
+  "min_psm": 2,
+  "n_positives_in_table": 5119,
+  "n_proteins": 1774,
+  "n_candidate_residues": 80900,
+  "pos_rate": 0.05295426452410383,
+  "N1_all_residues": {
+   "n_train": 66475,
+   "n_test": 14425,
+   "pos_rate": 0.05295426452410383,
+   "pooled_auroc": 0.6957523292884651,
+   "within_protein_auroc": 0.7221065105354421,
+   "n_proteins": 339
+  },
+  "N2_observable_negatives": {
+   "n_train": 53624,
+   "n_test": 12467,
+   "pos_rate": 0.06481971826723759,
+   "pooled_auroc": 0.6829484233910997,
+   "within_protein_auroc": 0.7208432477061766,
+   "n_proteins": 363
+  },
+  "N3_richly_observed_negatives": {
+   "n_train": 12412,
+   "n_test": 3206,
+   "pos_rate": 0.2742988859008836,
+   "pooled_auroc": 0.6307019200252701,
+   "within_protein_auroc": 0.6225974738706448,
+   "n_proteins": 272
+  },
+  "median_len_cleaved_pos_neg": [
+   10.0,
+   6.0
+  ]
+ }
+]

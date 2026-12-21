@@ -1,0 +1,118 @@
+{
+ "acetyl_K": {
+  "in_scope_rows": 273569,
+  "positives_2psm": 24996,
+  "positives_1psm": 33673,
+  "train": {
+   "rows": 199408,
+   "clusters": 2717,
+   "proteins": 4291,
+   "positives": 18047,
+   "clusters_with_a_positive": 2242,
+   "prevalence": 0.0905
+  },
+  "val": {
+   "rows": 26389,
+   "clusters": 393,
+   "proteins": 590,
+   "positives": 2472,
+   "clusters_with_a_positive": 314,
+   "prevalence": 0.0937
+  },
+  "test": {
+   "rows": 47772,
+   "clusters": 824,
+   "proteins": 1149,
+   "positives": 4477,
+   "clusters_with_a_positive": 681,
+   "prevalence": 0.0937
+  }
+ },
+ "ubiquitin_K": {
+  "in_scope_rows": 452013,
+  "positives_2psm": 90780,
+  "positives_1psm": 110494,
+  "train": {
+   "rows": 323479,
+   "clusters": 4685,
+   "proteins": 8053,
+   "positives": 64234,
+   "clusters_with_a_positive": 4429,
+   "prevalence": 0.1986
+  },
+  "val": {
+   "rows": 45316,
+   "clusters": 672,
+   "proteins": 1134,
+   "positives": 9278,
+   "clusters_with_a_positive": 620,
+   "prevalence": 0.2047
+  },
+  "test": {
+   "rows": 83218,
+   "clusters": 1374,
+   "proteins": 2242,
+   "positives": 17268,
+   "clusters_with_a_positive": 1294,
+   "prevalence": 0.2075
+  }
+ },
+ "methyl_K": {
+  "in_scope_rows": 63656,
+  "positives_2psm": 1690,
+  "positives_1psm": 3266,
+  "train": {
+   "rows": 46732,
+   "clusters": 617,
+   "proteins": 913,
+   "positives": 1255,
+   "clusters_with_a_positive": 368,
+   "prevalence": 0.0269
+  },
+  "val": {
+   "rows": 6137,
+   "clusters": 90,
+   "proteins": 126,
+   "positives": 152,
+   "clusters_with_a_positive": 45,
+   "prevalence": 0.0248
+  },
+  "test": {
+   "rows": 10787,
+   "clusters": 183,
+   "proteins": 259,
+   "positives": 283,
+   "clusters_with_a_positive": 98,
+   "prevalence": 0.0262
+  }
+ },
+ "methyl_R": {
+  "in_scope_rows": 112611,
+  "positives_2psm": 4305,
+  "positives_1psm": 6507,
+  "train": {
+   "rows": 79547,
+   "clusters": 1275,
+   "proteins": 1772,
+   "positives": 2924,
+   "clusters_with_a_positive": 898,
+   "prevalence": 0.0368
+  },
+  "val": {
+   "rows": 12871,
+   "clusters": 195,
+   "proteins": 277,
+   "positives": 509,
+   "clusters_with_a_positive": 140,
+   "prevalence": 0.0395
+  },
+  "test": {
+   "rows": 20193,
+   "clusters": 359,
+   "proteins": 480,
+   "positives": 872,
+   "clusters_with_a_positive": 258,
+   "prevalence": 0.0432
+  }
+ }
+}

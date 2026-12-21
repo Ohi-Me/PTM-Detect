@@ -1,0 +1,243 @@
+{
+ "acetyl_K": {
+  "detectability_auroc": 0.6649,
+  "eps": 0.02,
+  "n_ms_only_test": 341,
+  "n_nonms_test": 61,
+  "n_neg_test": 47107,
+  "n_ms_only_proteins": 196,
+  "n_nonms_proteins": 29,
+  "annotation_task": {
+   "p_annot": {
+    "auroc": 0.8809,
+    "auprc": 0.4954
+   },
+   "m_ratio": {
+    "auroc": 0.8805,
+    "auprc": 0.4929
+   },
+   "m_ipw": {
+    "auroc": 0.8788,
+    "auprc": 0.4881
+   },
+   "d_hat": {
+    "auroc": 0.6168,
+    "auprc": 0.143
+   }
+  },
+  "channels": {
+   "ms_only": {
+    "n_pos": 341,
+    "n": 47448,
+    "point": {
+     "p_annot": 0.8678,
+     "m_ratio": 0.8677,
+     "m_ipw": 0.8661,
+     "d_hat": 0.5981
+    },
+    "p_annot_ci95": [
+     0.8426,
+     0.8912
+    ],
+    "m_ratio_ci95": [
+     0.8404,
+     0.8913
+    ],
+    "m_ipw_ci95": [
+     0.8403,
+     0.8879
+    ],
+    "d_hat_ci95": [
+     0.5542,
+     0.6417
+    ]
+   },
+   "nonms": {
+    "n_pos": 61,
+    "n": 47168,
+    "point": {
+     "p_annot": 0.7203,
+     "m_ratio": 0.7189,
+     "m_ipw": 0.6923,
+     "d_hat": 0.5975
+    },
+    "p_annot_ci95": [
+     0.6394,
+     0.8059
+    ],
+    "m_ratio_ci95": [
+     0.6321,
+     0.8064
+    ],
+    "m_ipw_ci95": [
+     0.5973,
+     0.7867
+    ],
+    "d_hat_ci95": [
+     0.5132,
+     0.6859
+    ]
+   }
+  },
+  "nonms_deltas": {
+   "m_ratio - p_annot": {
+    "mean": -0.0023,
+    "ci95": [
+     -0.1187,
+     0.1172
+    ]
+   },
+   "m_ipw - p_annot": {
+    "mean": -0.0285,
+    "ci95": [
+     -0.1556,
+     0.097
+    ]
+   }
+  },
+  "channel_gap": {
+   "p_annot": 0.1475,
+   "m_ratio": 0.1488,
+   "m_ipw": 0.1738,
+   "d_hat": 0.0006
+  }
+ },
+ "methyl_R": {
+  "detectability_auroc": 0.6873,
+  "eps": 0.02,
+  "n_ms_only_test": 139,
+  "n_nonms_test": 71,
+  "n_neg_test": 19921,
+  "n_ms_only_proteins": 69,
+  "n_nonms_proteins": 13,
+  "annotation_task": {
+   "p_annot": {
+    "auroc": 0.896,
+    "auprc": 0.377
+   },
+   "m_ratio": {
+    "auroc": 0.8957,
+    "auprc": 0.3764
+   },
+   "m_ipw": {
+    "auroc": 0.8968,
+    "auprc": 0.3799
+   },
+   "d_hat": {
+    "auroc": 0.7025,
+    "auprc": 0.0779
+   }
+  },
+  "channels": {
+   "ms_only": {
+    "n_pos": 139,
+    "n": 20060,
+    "point": {
+     "p_annot": 0.9344,
+     "m_ratio": 0.9343,
+     "m_ipw": 0.9336,
+     "d_hat": 0.6613
+    },
+    "p_annot_ci95": [
+     0.9112,
+     0.9531
+    ],
+    "m_ratio_ci95": [
+     0.9104,
+     0.953
+    ],
+    "m_ipw_ci95": [
+     0.9093,
+     0.9535
+    ],
+    "d_hat_ci95": [
+     0.616,
+     0.7062
+    ]
+   },
+   "nonms": {
+    "n_pos": 71,
+    "n": 19992,
+    "point": {
+     "p_annot": 0.9649,
+     "m_ratio": 0.9653,
+     "m_ipw": 0.9639,
+     "d_hat": 0.5364
+    },
+    "p_annot_ci95": [
+     0.8474,
+     0.9882
+    ],
+    "m_ratio_ci95": [
+     0.8638,
+     0.9909
+    ],
+    "m_ipw_ci95": [
+     0.8606,
+     0.9881
+    ],
+    "d_hat_ci95": [
+     0.4737,
+     0.6767
+    ]
+   }
+  },
+  "nonms_deltas": {
+   "m_ratio - p_annot": {
+    "mean": 0.0046,
+    "ci95": [
+     -0.0981,
+     0.1269
+    ]
+   },
+   "m_ipw - p_annot": {
+    "mean": 0.0013,
+    "ci95": [
+     -0.1023,
+     0.1221
+    ]
+   }
+  },
+  "channel_gap": {
+   "p_annot": -0.0305,
+   "m_ratio": -0.031,
+   "m_ipw": -0.0303,
+   "d_hat": 0.1249
+  }
+ },
+ "methyl_K": {
+  "detectability_auroc": 0.6761,
+  "eps": 0.02,
+  "n_ms_only_test": 4,
+  "n_nonms_test": 8,
+  "n_neg_test": 10775,
+  "n_ms_only_proteins": 4,
+  "n_nonms_proteins": 7,
+  "annotation_task": {
+   "p_annot": {
+    "auroc": 0.8695,
+    "auprc": 0.218
+   },
+   "m_ratio": {
+    "auroc": 0.8691,
+    "auprc": 0.2176
+   },
+   "m_ipw": {
+    "auroc": 0.8669,
+    "auprc": 0.2286
+   },
+   "d_hat": {
+    "auroc": 0.7022,
+    "auprc": 0.0747
+   }
+  },
+  "channels": {
+   "ms_only": {
+    "skipped": "only 4 positives"
+   },
+   "nonms": {
+    "skipped": "only 8 positives"
+   }
+  }
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "their_test_peptides": 49116,
+ "their_test_accessions": 20588,
+ "our_accessions": 11909,
+ "our_accessions_with_ms_evidence": 11900,
+ "intersection_any": 1113,
+ "intersection_with_ms_evidence": 1113,
+ "per_target": {
+  "acetyl_K": {
+   "all": 459,
+   "usable": 155
+  },
+  "ubiquitin_K": {
+   "all": 1154,
+   "usable": 313
+  },
+  "methyl_K": {
+   "all": 52,
+   "usable": 20
+  },
+  "methyl_R": {
+   "all": 54,
+   "usable": 26
+  }
+ },
+ "their_peptides_in_intersection": 7827,
+ "their_peptides_usable": 7827
+}

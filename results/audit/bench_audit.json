@@ -1,0 +1,434 @@
+[
+ {
+  "ptm": "acetylation_k",
+  "dup_keys_train": 0,
+  "dup_keys_test": 0,
+  "cross_keys": 0,
+  "cross_keys_label_agree": null,
+  "dup_windows": 0,
+  "dup_windows_label_agree": null,
+  "neighbor_baseline_auroc": 0.5780815663464469,
+  "frac_test_within5_of_train_pos": 0.14196210268948656,
+  "protein_prior_baseline_auroc": 0.8735692113868282,
+  "window_LR_original_split": {
+   "auroc": 0.7665602713398413,
+   "ci": [
+    0.7538052613318608,
+    0.7780653031520257
+   ]
+  },
+  "conflicting_label_keys_pooled": 0,
+  "resplit": {
+   "n_train": 61438,
+   "n_test": 13676,
+   "pos_rate_test": 0.47835624451594033,
+   "n_clusters_test": 921,
+   "V1_HGB": {
+    "auroc": 0.8147628097054962,
+    "ci": [
+     0.8023068184940289,
+     0.8290938354857007
+    ]
+   },
+   "V2_HGB": {
+    "auroc": 0.8690244215269612,
+    "ci": [
+     0.8541654296253998,
+     0.8820318972705284
+    ]
+   },
+   "control_shuffled_V1_HGB": {
+    "auroc": 0.65923951141176,
+    "ci": [
+     0.6482887399136135,
+     0.6712982690867206
+    ]
+   },
+   "window_LR": {
+    "auroc": 0.7401595495993755,
+    "ci": [
+     0.7258402777781987,
+     0.7537250807299001
+    ]
+   }
+  }
+ },
+ {
+  "ptm": "glycosylation_n",
+  "dup_keys_train": 0,
+  "dup_keys_test": 0,
+  "cross_keys": 0,
+  "cross_keys_label_agree": null,
+  "dup_windows": 0,
+  "dup_windows_label_agree": null,
+  "neighbor_baseline_auroc": 0.434599568270288,
+  "frac_test_within5_of_train_pos": 0.03939008894536213,
+  "protein_prior_baseline_auroc": 0.9238797873319459,
+  "window_LR_original_split": {
+   "auroc": 0.9861149008103409,
+   "ci": [
+    0.9799913057531728,
+    0.9916970303071092
+   ]
+  },
+  "conflicting_label_keys_pooled": 0,
+  "resplit": {
+   "n_train": 13245,
+   "n_test": 3262,
+   "pos_rate_test": 0.45616186388718577,
+   "n_clusters_test": 342,
+   "V1_HGB": {
+    "auroc": 0.7107004476245893,
+    "ci": [
+     0.6832194033447185,
+     0.7332239766442014
+    ]
+   },
+   "V2_HGB": {
+    "auroc": 0.9062852311161218,
+    "ci": [
+     0.8539647367984219,
+     0.9466045788057376
+    ]
+   },
+   "control_shuffled_V1_HGB": {
+    "auroc": 0.50273268447467,
+    "ci": [
+     0.4820398288296458,
+     0.5220315191373509
+    ]
+   },
+   "window_LR": {
+    "auroc": 0.9765807785091708,
+    "ci": [
+     0.9649745560081083,
+     0.9853535452369886
+    ]
+   }
+  }
+ },
+ {
+  "ptm": "methylation_kr_methylation_k",
+  "dup_keys_train": 0,
+  "dup_keys_test": 0,
+  "cross_keys": 0,
+  "cross_keys_label_agree": null,
+  "dup_windows": 0,
+  "dup_windows_label_agree": null,
+  "neighbor_baseline_auroc": 0.5514906106974162,
+  "frac_test_within5_of_train_pos": 0.10841423948220065,
+  "protein_prior_baseline_auroc": 0.9640818592180643,
+  "window_LR_original_split": {
+   "auroc": 0.6959630711869377,
+   "ci": [
+    0.6586993799301782,
+    0.7277704387041845
+   ]
+  },
+  "conflicting_label_keys_pooled": 0,
+  "resplit": {
+   "n_train": 20638,
+   "n_test": 3932,
+   "pos_rate_test": 0.3179043743641913,
+   "n_clusters_test": 517,
+   "V1_HGB": {
+    "auroc": 0.5891418344519015,
+    "ci": [
+     0.5649646852422746,
+     0.624473918020057
+    ]
+   },
+   "V2_HGB": {
+    "auroc": 0.7816044742729306,
+    "ci": [
+     0.7025404588575378,
+     0.8387567287431953
+    ]
+   },
+   "control_shuffled_V1_HGB": {
+    "auroc": 0.49541282624906774,
+    "ci": [
+     0.47440102603453455,
+     0.5190541894847855
+    ]
+   },
+   "window_LR": {
+    "auroc": 0.7068252050708427,
+    "ci": [
+     0.6778529945298006,
+     0.7293046573277847
+    ]
+   }
+  }
+ },
+ {
+  "ptm": "methylation_kr_methylation_r",
+  "dup_keys_train": 0,
+  "dup_keys_test": 0,
+  "cross_keys": 0,
+  "cross_keys_label_agree": null,
+  "dup_windows": 0,
+  "dup_windows_label_agree": null,
+  "neighbor_baseline_auroc": 0.6523419608216814,
+  "frac_test_within5_of_train_pos": 0.16701352757544224,
+  "protein_prior_baseline_auroc": 0.941358669699985,
+  "window_LR_original_split": {
+   "auroc": 0.7956538075474191,
+   "ci": [
+    0.7699390279348433,
+    0.8188651190965053
+   ]
+  },
+  "conflicting_label_keys_pooled": 0,
+  "resplit": {
+   "n_train": 18027,
+   "n_test": 5609,
+   "pos_rate_test": 0.37350686396862187,
+   "n_clusters_test": 584,
+   "V1_HGB": {
+    "auroc": 0.6276664226150291,
+    "ci": [
+     0.5945601560571271,
+     0.6667243263757274
+    ]
+   },
+   "V2_HGB": {
+    "auroc": 0.8194026485262496,
+    "ci": [
+     0.7569910667920181,
+     0.8575619967743514
+    ]
+   },
+   "control_shuffled_V1_HGB": {
+    "auroc": 0.4815352296915305,
+    "ci": [
+     0.4481081727735213,
+     0.5070258948807644
+    ]
+   },
+   "window_LR": {
+    "auroc": 0.7873032927954056,
+    "ci": [
+     0.7604871223217685,
+     0.807565344987922
+    ]
+   }
+  }
+ },
+ {
+  "ptm": "phosphorylation_st",
+  "dup_keys_train": 0,
+  "dup_keys_test": 0,
+  "cross_keys": 0,
+  "cross_keys_label_agree": null,
+  "dup_windows": 0,
+  "dup_windows_label_agree": null,
+  "neighbor_baseline_auroc": 0.8706970781983258,
+  "frac_test_within5_of_train_pos": 0.3615920783315816,
+  "protein_prior_baseline_auroc": 0.7704698486537014,
+  "window_LR_original_split": {
+   "auroc": 0.8065486821785935,
+   "ci": [
+    0.8015060417895367,
+    0.8120686714220703
+   ]
+  },
+  "conflicting_label_keys_pooled": 0,
+  "resplit": {
+   "n_train": 503930,
+   "n_test": 138778,
+   "pos_rate_test": 0.26941590165588203,
+   "n_clusters_test": 1515,
+   "V1_HGB": {
+    "auroc": 0.7399101387449263,
+    "ci": [
+     0.7293411083661422,
+     0.7517529785350079
+    ]
+   },
+   "V2_HGB": {
+    "auroc": 0.7681612539830263,
+    "ci": [
+     0.7397739246151521,
+     0.7924390415208228
+    ]
+   },
+   "control_shuffled_V1_HGB": {
+    "auroc": 0.5616607610271662,
+    "ci": [
+     0.5574150052613194,
+     0.566744080540798
+    ]
+   },
+   "window_LR": {
+    "auroc": 0.8083490313395396,
+    "ci": [
+     0.7975558880443429,
+     0.8189336077891765
+    ]
+   }
+  }
+ },
+ {
+  "ptm": "phosphorylation_y",
+  "dup_keys_train": 0,
+  "dup_keys_test": 0,
+  "cross_keys": 0,
+  "cross_keys_label_agree": null,
+  "dup_windows": 0,
+  "dup_windows_label_agree": null,
+  "neighbor_baseline_auroc": 0.7196679119030198,
+  "frac_test_within5_of_train_pos": 0.07315978456014363,
+  "protein_prior_baseline_auroc": 0.7778071001034652,
+  "window_LR_original_split": {
+   "auroc": 0.7892068145263965,
+   "ci": [
+    0.7703814938569848,
+    0.8078191925707211
+   ]
+  },
+  "conflicting_label_keys_pooled": 0,
+  "resplit": {
+   "n_train": 77482,
+   "n_test": 19972,
+   "pos_rate_test": 0.11045463649108753,
+   "n_clusters_test": 886,
+   "V1_HGB": {
+    "auroc": 0.6965645437631895,
+    "ci": [
+     0.6832297863226441,
+     0.7110714722100576
+    ]
+   },
+   "V2_HGB": {
+    "auroc": 0.7926159724856702,
+    "ci": [
+     0.7688416751906437,
+     0.8124139304366588
+    ]
+   },
+   "control_shuffled_V1_HGB": {
+    "auroc": 0.5129150881475296,
+    "ci": [
+     0.49636372167490567,
+     0.5271719863279023
+    ]
+   },
+   "window_LR": {
+    "auroc": 0.7762748229246753,
+    "ci": [
+     0.7554245484569391,
+     0.7914420952240436
+    ]
+   }
+  }
+ },
+ {
+  "ptm": "sumoylation_k",
+  "dup_keys_train": 0,
+  "dup_keys_test": 0,
+  "cross_keys": 0,
+  "cross_keys_label_agree": null,
+  "dup_windows": 0,
+  "dup_windows_label_agree": null,
+  "neighbor_baseline_auroc": 0.5721082808345611,
+  "frac_test_within5_of_train_pos": 0.16255144032921812,
+  "protein_prior_baseline_auroc": 0.8169601795225152,
+  "window_LR_original_split": {
+   "auroc": 0.7368632340831343,
+   "ci": [
+    0.725172538737856,
+    0.7466227724289664
+   ]
+  },
+  "conflicting_label_keys_pooled": 0,
+  "resplit": {
+   "n_train": 71683,
+   "n_test": 16519,
+   "pos_rate_test": 0.4457896967128761,
+   "n_clusters_test": 865,
+   "V1_HGB": {
+    "auroc": 0.7261463283525238,
+    "ci": [
+     0.7133227312419983,
+     0.739138054077271
+    ]
+   },
+   "V2_HGB": {
+    "auroc": 0.806449230777446,
+    "ci": [
+     0.7892994395676789,
+     0.8225486139585141
+    ]
+   },
+   "control_shuffled_V1_HGB": {
+    "auroc": 0.49350584759843974,
+    "ci": [
+     0.4847536333533398,
+     0.5019988193413214
+    ]
+   },
+   "window_LR": {
+    "auroc": 0.7283228503849598,
+    "ci": [
+     0.7148105704276679,
+     0.7424789740448655
+    ]
+   }
+  }
+ },
+ {
+  "ptm": "ubiquitination_k",
+  "dup_keys_train": 0,
+  "dup_keys_test": 0,
+  "cross_keys": 0,
+  "cross_keys_label_agree": null,
+  "dup_windows": 0,
+  "dup_windows_label_agree": null,
+  "neighbor_baseline_auroc": 0.6566905494335995,
+  "frac_test_within5_of_train_pos": 0.19058845718596756,
+  "protein_prior_baseline_auroc": 0.7982277279905905,
+  "window_LR_original_split": {
+   "auroc": 0.6582132785916961,
+   "ci": [
+    0.6506219088048091,
+    0.665892351458955
+   ]
+  },
+  "conflicting_label_keys_pooled": 0,
+  "resplit": {
+   "n_train": 174854,
+   "n_test": 50416,
+   "pos_rate_test": 0.4638805141225008,
+   "n_clusters_test": 1432,
+   "V1_HGB": {
+    "auroc": 0.7611628822383434,
+    "ci": [
+     0.7527252746099645,
+     0.7707556037730636
+    ]
+   },
+   "V2_HGB": {
+    "auroc": 0.8200816309409286,
+    "ci": [
+     0.8080019798737162,
+     0.8304115120461748
+    ]
+   },
+   "control_shuffled_V1_HGB": {
+    "auroc": 0.546053904879841,
+    "ci": [
+     0.5394400816825645,
+     0.5541966146691861
+    ]
+   },
+   "window_LR": {
+    "auroc": 0.6533306413224985,
+    "ci": [
+     0.6460813538518118,
+     0.6610366172689988
+    ]
+   }
+  }
+ }
+]

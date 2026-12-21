@@ -1,0 +1,99 @@
+{
+ "ubiquitin_K": {
+  "lgbm_obs": {
+   "auroc": 0.8148,
+   "auprc": 0.5359,
+   "f1": 0.509,
+   "mcc": 0.3778,
+   "brier": 0.1282,
+   "threshold": 0.3526,
+   "pred_pos_rate": 0.2147,
+   "best_iteration": 161,
+   "ece_raw": 0.0124,
+   "ece_isotonic": 0.0102,
+   "brier_isotonic": 0.1282,
+   "within_protein_auroc": 0.8144,
+   "n_proteins": 2067,
+   "seconds": 6.5,
+   "auroc_ci95": [
+    0.8023,
+    0.8249
+   ],
+   "auprc_ci95": [
+    0.507,
+    0.5627
+   ]
+  },
+  "lgbm_esm": {
+   "auroc": 0.7219,
+   "auprc": 0.3927,
+   "f1": 0.4086,
+   "mcc": 0.253,
+   "brier": 0.1476,
+   "threshold": 0.2934,
+   "pred_pos_rate": 0.2091,
+   "best_iteration": 839,
+   "ece_raw": 0.0099,
+   "ece_isotonic": 0.0058,
+   "brier_isotonic": 0.1476,
+   "within_protein_auroc": 0.6705,
+   "n_proteins": 2067,
+   "seconds": 228.9,
+   "auroc_ci95": [
+    0.7079,
+    0.7349
+   ],
+   "auprc_ci95": [
+    0.3703,
+    0.4145
+   ]
+  },
+  "lgbm_esm+obs": {
+   "auroc": 0.8503,
+   "auprc": 0.606,
+   "f1": 0.5612,
+   "mcc": 0.4484,
+   "brier": 0.1173,
+   "threshold": 0.376,
+   "pred_pos_rate": 0.2018,
+   "best_iteration": 584,
+   "ece_raw": 0.0067,
+   "ece_isotonic": 0.0066,
+   "brier_isotonic": 0.1174,
+   "within_protein_auroc": 0.8354,
+   "n_proteins": 2067,
+   "seconds": 186.8,
+   "auroc_ci95": [
+    0.8403,
+    0.8581
+   ],
+   "auprc_ci95": [
+    0.579,
+    0.6292
+   ]
+  },
+  "paired_deltas": {
+   "lgbm_esm+obs - lgbm_esm": {
+    "mean": 0.1283,
+    "ci95": [
+     0.1197,
+     0.1375
+    ]
+   },
+   "lgbm_esm+obs - lgbm_obs": {
+    "mean": 0.0357,
+    "ci95": [
+     0.0303,
+     0.0418
+    ]
+   },
+   "lgbm_obs - lgbm_esm": {
+    "mean": 0.0926,
+    "ci95": [
+     0.0802,
+     0.1056
+    ]
+   }
+  }
+ }
+}

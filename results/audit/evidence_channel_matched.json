@@ -1,0 +1,205 @@
+{
+ "acetyl_K": {
+  "n_proteins_restricted_to": 29,
+  "n_rows_in_those_proteins": 906,
+  "n_ms_only_in_those_proteins": 14,
+  "n_nonms_in_those_proteins": 61,
+  "n_negatives_in_those_proteins": 815,
+  "ms_only": {
+   "n_pos": 14,
+   "note": "underpowered, not evaluated"
+  },
+  "nonms": {
+   "n_pos": 61,
+   "n": 876,
+   "n_proteins": 29,
+   "geo": {
+    "auroc": 0.4757,
+    "auroc_ci95_protein_boot": [
+     0.3819,
+     0.5447
+    ],
+    "within_protein_auroc": 0.4076,
+    "n_proteins_wp": 29
+   },
+   "obs": {
+    "auroc": 0.3955,
+    "auroc_ci95_protein_boot": [
+     0.3212,
+     0.4792
+    ],
+    "within_protein_auroc": 0.4479,
+    "n_proteins_wp": 29
+   },
+   "esm": {
+    "auroc": 0.4423,
+    "auroc_ci95_protein_boot": [
+     0.3478,
+     0.5543
+    ],
+    "within_protein_auroc": 0.5126,
+    "n_proteins_wp": 29
+   },
+   "esm+geo": {
+    "auroc": 0.4203,
+    "auroc_ci95_protein_boot": [
+     0.3134,
+     0.5262
+    ],
+    "within_protein_auroc": 0.4582,
+    "n_proteins_wp": 29
+   },
+   "esm+obs": {
+    "auroc": 0.4426,
+    "auroc_ci95_protein_boot": [
+     0.3879,
+     0.5162
+    ],
+    "within_protein_auroc": 0.5089,
+    "n_proteins_wp": 29
+   },
+   "win": {
+    "auroc": 0.4419,
+    "auroc_ci95_protein_boot": [
+     0.3787,
+     0.5077
+    ],
+    "within_protein_auroc": 0.48,
+    "n_proteins_wp": 29
+   }
+  }
+ },
+ "methyl_R": {
+  "n_proteins_restricted_to": 13,
+  "n_rows_in_those_proteins": 413,
+  "n_ms_only_in_those_proteins": 28,
+  "n_nonms_in_those_proteins": 71,
+  "n_negatives_in_those_proteins": 314,
+  "ms_only": {
+   "n_pos": 28,
+   "n": 342,
+   "n_proteins": 13,
+   "geo": {
+    "auroc": 0.6523,
+    "auroc_ci95_protein_boot": [
+     0.5458,
+     0.7539
+    ],
+    "within_protein_auroc": 0.6712,
+    "n_proteins_wp": 10
+   },
+   "obs": {
+    "auroc": 0.5784,
+    "auroc_ci95_protein_boot": [
+     0.4489,
+     0.695
+    ],
+    "within_protein_auroc": 0.6128,
+    "n_proteins_wp": 10
+   },
+   "esm": {
+    "auroc": 0.8549,
+    "auroc_ci95_protein_boot": [
+     0.7885,
+     0.936
+    ],
+    "within_protein_auroc": 0.8591,
+    "n_proteins_wp": 10
+   },
+   "esm+geo": {
+    "auroc": 0.8701,
+    "auroc_ci95_protein_boot": [
+     0.8076,
+     0.945
+    ],
+    "within_protein_auroc": 0.887,
+    "n_proteins_wp": 10
+   },
+   "esm+obs": {
+    "auroc": 0.8474,
+    "auroc_ci95_protein_boot": [
+     0.7745,
+     0.9257
+    ],
+    "within_protein_auroc": 0.8511,
+    "n_proteins_wp": 10
+   },
+   "win": {
+    "auroc": 0.8197,
+    "auroc_ci95_protein_boot": [
+     0.7642,
+     0.9069
+    ],
+    "within_protein_auroc": 0.8226,
+    "n_proteins_wp": 10
+   }
+  },
+  "nonms": {
+   "n_pos": 71,
+   "n": 385,
+   "n_proteins": 13,
+   "geo": {
+    "auroc": 0.4159,
+    "auroc_ci95_protein_boot": [
+     0.3656,
+     0.5365
+    ],
+    "within_protein_auroc": 0.5076,
+    "n_proteins_wp": 13
+   },
+   "obs": {
+    "auroc": 0.3734,
+    "auroc_ci95_protein_boot": [
+     0.3146,
+     0.4534
+    ],
+    "within_protein_auroc": 0.4378,
+    "n_proteins_wp": 13
+   },
+   "esm": {
+    "auroc": 0.9012,
+    "auroc_ci95_protein_boot": [
+     0.7517,
+     0.9505
+    ],
+    "within_protein_auroc": 0.7836,
+    "n_proteins_wp": 13
+   },
+   "esm+geo": {
+    "auroc": 0.8919,
+    "auroc_ci95_protein_boot": [
+     0.7425,
+     0.9496
+    ],
+    "within_protein_auroc": 0.755,
+    "n_proteins_wp": 13
+   },
+   "esm+obs": {
+    "auroc": 0.88,
+    "auroc_ci95_protein_boot": [
+     0.7342,
+     0.9382
+    ],
+    "within_protein_auroc": 0.7344,
+    "n_proteins_wp": 13
+   },
+   "win": {
+    "auroc": 0.8756,
+    "auroc_ci95_protein_boot": [
+     0.7346,
+     0.9496
+    ],
+    "within_protein_auroc": 0.7703,
+    "n_proteins_wp": 13
+   }
+  },
+  "auroc_ms_minus_nonms": {
+   "geo": 0.2364,
+   "obs": 0.205,
+   "esm": -0.0463,
+   "esm+geo": -0.0218,
+   "esm+obs": -0.0326,
+   "win": -0.0559
+  }
+ }
+}

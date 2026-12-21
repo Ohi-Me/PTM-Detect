@@ -1,0 +1,14 @@
+{
+ "proteins": 2353,
+ "sites_scored": 105672,
+ "dropped": {
+  "no_seq": 0,
+  "gate_failed": 0,
+  "error": 0
+ },
+ "examples": {
+  "no_seq": [],
+  "gate_failed": [],
+  "error": []
+ }
+}

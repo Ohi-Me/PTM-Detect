@@ -1,0 +1,328 @@
+{
+ "acetyl_K": {
+  "n_test_rows": 47772,
+  "n_scored_by_omnik": 42730,
+  "omnik_coverage": 0.8945,
+  "strata": {
+   "all": {
+    "n": 42730,
+    "n_pos": 4355,
+    "prevalence": 0.1019,
+    "point": {
+     "lgbm_esm+obs": {
+      "auroc": 0.8751,
+      "auprc": 0.5023,
+      "f1": 0.4873,
+      "mcc": 0.4291,
+      "within_protein_auroc": 0.8137,
+      "n_proteins": 911,
+      "auroc_ci95": [
+       0.8645,
+       0.8848
+      ]
+     },
+     "lgbm_obs": {
+      "auroc": 0.8505,
+      "auprc": 0.4369,
+      "f1": 0.4425,
+      "mcc": 0.3792,
+      "within_protein_auroc": 0.7765,
+      "n_proteins": 911,
+      "auroc_ci95": [
+       0.838,
+       0.8614
+      ]
+     },
+     "lgbm_esm": {
+      "auroc": 0.7735,
+      "auprc": 0.2956,
+      "f1": 0.3364,
+      "mcc": 0.2611,
+      "within_protein_auroc": 0.6616,
+      "n_proteins": 911,
+      "auroc_ci95": [
+       0.7596,
+       0.7871
+      ]
+     },
+     "omnik": {
+      "auroc": 0.7832,
+      "auprc": 0.306,
+      "f1": 0.3428,
+      "mcc": 0.2677,
+      "within_protein_auroc": 0.8098,
+      "n_proteins": 911,
+      "auroc_ci95": [
+       0.7742,
+       0.7921
+      ]
+     }
+    },
+    "paired_vs_omnik": {
+     "lgbm_esm+obs - omnik": {
+      "mean": 0.0916,
+      "ci95": [
+       0.0779,
+       0.1046
+      ]
+     },
+     "lgbm_obs - omnik": {
+      "mean": 0.067,
+      "ci95": [
+       0.0519,
+       0.0812
+      ]
+     },
+     "lgbm_esm - omnik": {
+      "mean": -0.0099,
+      "ci95": [
+       -0.0256,
+       0.0064
+      ]
+     }
+    }
+   },
+   "unseen": {
+    "n": 8676,
+    "n_pos": 501,
+    "prevalence": 0.0577,
+    "point": {
+     "lgbm_esm+obs": {
+      "auroc": 0.8751,
+      "auprc": 0.3907,
+      "f1": 0.3892,
+      "mcc": 0.3518,
+      "within_protein_auroc": 0.8309,
+      "n_proteins": 151,
+      "auroc_ci95": [
+       0.8393,
+       0.9051
+      ]
+     },
+     "lgbm_obs": {
+      "auroc": 0.838,
+      "auprc": 0.3328,
+      "f1": 0.3733,
+      "mcc": 0.3348,
+      "within_protein_auroc": 0.7984,
+      "n_proteins": 151,
+      "auroc_ci95": [
+       0.7859,
+       0.8799
+      ]
+     },
+     "lgbm_esm": {
+      "auroc": 0.7614,
+      "auprc": 0.184,
+      "f1": 0.2216,
+      "mcc": 0.1739,
+      "within_protein_auroc": 0.6903,
+      "n_proteins": 151,
+      "auroc_ci95": [
+       0.7181,
+       0.7919
+      ]
+     },
+     "omnik": {
+      "auroc": 0.7827,
+      "auprc": 0.1653,
+      "f1": 0.2131,
+      "mcc": 0.1639,
+      "within_protein_auroc": 0.8292,
+      "n_proteins": 151,
+      "auroc_ci95": [
+       0.7595,
+       0.804
+      ]
+     }
+    },
+    "paired_vs_omnik": {
+     "lgbm_esm+obs - omnik": {
+      "mean": 0.0894,
+      "ci95": [
+       0.0536,
+       0.1213
+      ]
+     },
+     "lgbm_obs - omnik": {
+      "mean": 0.0513,
+      "ci95": [
+       -0.0006,
+       0.0967
+      ]
+     },
+     "lgbm_esm - omnik": {
+      "mean": -0.0242,
+      "ci95": [
+       -0.0616,
+       0.0112
+      ]
+     }
+    }
+   }
+  }
+ },
+ "ubiquitin_K": {
+  "n_test_rows": 83218,
+  "n_scored_by_omnik": 75450,
+  "omnik_coverage": 0.9067,
+  "strata": {
+   "all": {
+    "n": 75450,
+    "n_pos": 16292,
+    "prevalence": 0.2159,
+    "point": {
+     "lgbm_esm+obs": {
+      "auroc": 0.8502,
+      "auprc": 0.6173,
+      "f1": 0.5716,
+      "mcc": 0.4536,
+      "within_protein_auroc": 0.8376,
+      "n_proteins": 2012,
+      "auroc_ci95": [
+       0.8411,
+       0.8586
+      ]
+     },
+     "lgbm_obs": {
+      "auroc": 0.8175,
+      "auprc": 0.5502,
+      "f1": 0.5171,
+      "mcc": 0.3841,
+      "within_protein_auroc": 0.8166,
+      "n_proteins": 2012,
+      "auroc_ci95": [
+       0.8063,
+       0.827
+      ]
+     },
+     "lgbm_esm": {
+      "auroc": 0.7221,
+      "auprc": 0.4041,
+      "f1": 0.4176,
+      "mcc": 0.2572,
+      "within_protein_auroc": 0.6721,
+      "n_proteins": 2012,
+      "auroc_ci95": [
+       0.71,
+       0.735
+      ]
+     },
+     "omnik": {
+      "auroc": 0.8093,
+      "auprc": 0.517,
+      "f1": 0.5087,
+      "mcc": 0.3732,
+      "within_protein_auroc": 0.8448,
+      "n_proteins": 2012,
+      "auroc_ci95": [
+       0.8015,
+       0.8173
+      ]
+     }
+    },
+    "paired_vs_omnik": {
+     "lgbm_esm+obs - omnik": {
+      "mean": 0.0406,
+      "ci95": [
+       0.0315,
+       0.0494
+      ]
+     },
+     "lgbm_obs - omnik": {
+      "mean": 0.0078,
+      "ci95": [
+       -0.0034,
+       0.0185
+      ]
+     },
+     "lgbm_esm - omnik": {
+      "mean": -0.0874,
+      "ci95": [
+       -0.0996,
+       -0.0756
+      ]
+     }
+    }
+   },
+   "unseen": {
+    "n": 20927,
+    "n_pos": 2135,
+    "prevalence": 0.102,
+    "point": {
+     "lgbm_esm+obs": {
+      "auroc": 0.8484,
+      "auprc": 0.3974,
+      "f1": 0.4211,
+      "mcc": 0.3553,
+      "within_protein_auroc": 0.8298,
+      "n_proteins": 523,
+      "auroc_ci95": [
+       0.8302,
+       0.8656
+      ]
+     },
+     "lgbm_obs": {
+      "auroc": 0.8081,
+      "auprc": 0.3099,
+      "f1": 0.3405,
+      "mcc": 0.2656,
+      "within_protein_auroc": 0.8004,
+      "n_proteins": 523,
+      "auroc_ci95": [
+       0.7858,
+       0.8317
+      ]
+     },
+     "lgbm_esm": {
+      "auroc": 0.7235,
+      "auprc": 0.2245,
+      "f1": 0.2567,
+      "mcc": 0.1722,
+      "within_protein_auroc": 0.677,
+      "n_proteins": 523,
+      "auroc_ci95": [
+       0.6993,
+       0.7474
+      ]
+     },
+     "omnik": {
+      "auroc": 0.8006,
+      "auprc": 0.2986,
+      "f1": 0.3421,
+      "mcc": 0.2656,
+      "within_protein_auroc": 0.8294,
+      "n_proteins": 523,
+      "auroc_ci95": [
+       0.7839,
+       0.8177
+      ]
+     }
+    },
+    "paired_vs_omnik": {
+     "lgbm_esm+obs - omnik": {
+      "mean": 0.0476,
+      "ci95": [
+       0.0294,
+       0.0643
+      ]
+     },
+     "lgbm_obs - omnik": {
+      "mean": 0.0074,
+      "ci95": [
+       -0.0133,
+       0.0286
+      ]
+     },
+     "lgbm_esm - omnik": {
+      "mean": -0.0778,
+      "ci95": [
+       -0.1004,
+       -0.0557
+      ]
+     }
+    }
+   }
+  }
+ }
+}

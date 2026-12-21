@@ -1,0 +1,722 @@
+{
+ "acetyl_K": {
+  "deepmvp_training_overlap": {
+   "rows_in_their_training": 9952,
+   "positives_in_their_training": 2789,
+   "n_rows": 47772,
+   "n_pos": 4477
+  },
+  "all": {
+   "n": 47772,
+   "n_pos": 4477,
+   "n_clusters": 824,
+   "boot": 1000,
+   "point": {
+    "obs": {
+     "auroc": 0.8572,
+     "auprc": 0.4371,
+     "within_protein_auroc": 0.7832,
+     "n_proteins": 937
+    },
+    "esm": {
+     "auroc": 0.8096,
+     "auprc": 0.3212,
+     "within_protein_auroc": 0.714,
+     "n_proteins": 937
+    },
+    "esm+obs": {
+     "auroc": 0.868,
+     "auprc": 0.4605,
+     "within_protein_auroc": 0.7939,
+     "n_proteins": 937
+    },
+    "esm+geo": {
+     "auroc": 0.8375,
+     "auprc": 0.3694,
+     "within_protein_auroc": 0.7723,
+     "n_proteins": 937
+    },
+    "geo": {
+     "auroc": 0.7243,
+     "auprc": 0.206,
+     "within_protein_auroc": 0.7768,
+     "n_proteins": 937
+    },
+    "deepmvp": {
+     "auroc": 0.8242,
+     "auprc": 0.3432,
+     "within_protein_auroc": 0.8592,
+     "n_proteins": 937
+    }
+   },
+   "paired_delta_auroc": {
+    "obs - deepmvp": {
+     "mean": 0.0328,
+     "ci95": [
+      0.0195,
+      0.0456
+     ],
+     "frac_gt0": 1.0
+    },
+    "esm - deepmvp": {
+     "mean": -0.0149,
+     "ci95": [
+      -0.0315,
+      0.0015
+     ],
+     "frac_gt0": 0.033
+    },
+    "esm+obs - deepmvp": {
+     "mean": 0.0436,
+     "ci95": [
+      0.0308,
+      0.0574
+     ],
+     "frac_gt0": 1.0
+    },
+    "esm+geo - deepmvp": {
+     "mean": 0.013,
+     "ci95": [
+      -0.0002,
+      0.0267
+     ],
+     "frac_gt0": 0.97
+    },
+    "geo - deepmvp": {
+     "mean": -0.0998,
+     "ci95": [
+      -0.1099,
+      -0.0905
+     ],
+     "frac_gt0": 0.0
+    }
+   }
+  },
+  "unseen": {
+   "n": 37820,
+   "n_pos": 1688,
+   "n_clusters": 821,
+   "boot": 1000,
+   "point": {
+    "obs": {
+     "auroc": 0.8439,
+     "auprc": 0.2752,
+     "within_protein_auroc": 0.7399,
+     "n_proteins": 676
+    },
+    "esm": {
+     "auroc": 0.7953,
+     "auprc": 0.1895,
+     "within_protein_auroc": 0.6807,
+     "n_proteins": 676
+    },
+    "esm+obs": {
+     "auroc": 0.8541,
+     "auprc": 0.3189,
+     "within_protein_auroc": 0.7525,
+     "n_proteins": 676
+    },
+    "esm+geo": {
+     "auroc": 0.8188,
+     "auprc": 0.2135,
+     "within_protein_auroc": 0.7263,
+     "n_proteins": 676
+    },
+    "geo": {
+     "auroc": 0.678,
+     "auprc": 0.091,
+     "within_protein_auroc": 0.7208,
+     "n_proteins": 676
+    },
+    "deepmvp": {
+     "auroc": 0.7536,
+     "auprc": 0.138,
+     "within_protein_auroc": 0.7817,
+     "n_proteins": 676
+    }
+   },
+   "paired_delta_auroc": {
+    "obs - deepmvp": {
+     "mean": 0.09,
+     "ci95": [
+      0.0686,
+      0.111
+     ],
+     "frac_gt0": 1.0
+    },
+    "esm - deepmvp": {
+     "mean": 0.0413,
+     "ci95": [
+      0.0119,
+      0.0692
+     ],
+     "frac_gt0": 0.996
+    },
+    "esm+obs - deepmvp": {
+     "mean": 0.1002,
+     "ci95": [
+      0.0776,
+      0.124
+     ],
+     "frac_gt0": 1.0
+    },
+    "esm+geo - deepmvp": {
+     "mean": 0.0649,
+     "ci95": [
+      0.0401,
+      0.0899
+     ],
+     "frac_gt0": 1.0
+    },
+    "geo - deepmvp": {
+     "mean": -0.0749,
+     "ci95": [
+      -0.0934,
+      -0.0583
+     ],
+     "frac_gt0": 0.0
+    }
+   }
+  }
+ },
+ "ubiquitin_K": {
+  "deepmvp_training_overlap": {
+   "rows_in_their_training": 38694,
+   "positives_in_their_training": 13121,
+   "n_rows": 83218,
+   "n_pos": 17268
+  },
+  "all": {
+   "n": 83218,
+   "n_pos": 17268,
+   "n_clusters": 1374,
+   "boot": 1000,
+   "point": {
+    "obs": {
+     "auroc": 0.8144,
+     "auprc": 0.5357,
+     "within_protein_auroc": 0.8108,
+     "n_proteins": 2067
+    },
+    "esm": {
+     "auroc": 0.7506,
+     "auprc": 0.4303,
+     "within_protein_auroc": 0.7122,
+     "n_proteins": 2067
+    },
+    "esm+obs": {
+     "auroc": 0.8379,
+     "auprc": 0.5802,
+     "within_protein_auroc": 0.8168,
+     "n_proteins": 2067
+    },
+    "esm+geo": {
+     "auroc": 0.8109,
+     "auprc": 0.5113,
+     "within_protein_auroc": 0.8088,
+     "n_proteins": 2067
+    },
+    "geo": {
+     "auroc": 0.7442,
+     "auprc": 0.3656,
+     "within_protein_auroc": 0.792,
+     "n_proteins": 2067
+    },
+    "deepmvp": {
+     "auroc": 0.8649,
+     "auprc": 0.5978,
+     "within_protein_auroc": 0.8725,
+     "n_proteins": 2067
+    }
+   },
+   "paired_delta_auroc": {
+    "obs - deepmvp": {
+     "mean": -0.0508,
+     "ci95": [
+      -0.0612,
+      -0.0408
+     ],
+     "frac_gt0": 0.0
+    },
+    "esm - deepmvp": {
+     "mean": -0.1143,
+     "ci95": [
+      -0.1244,
+      -0.1033
+     ],
+     "frac_gt0": 0.0
+    },
+    "esm+obs - deepmvp": {
+     "mean": -0.027,
+     "ci95": [
+      -0.0348,
+      -0.019
+     ],
+     "frac_gt0": 0.0
+    },
+    "esm+geo - deepmvp": {
+     "mean": -0.0539,
+     "ci95": [
+      -0.0617,
+      -0.0456
+     ],
+     "frac_gt0": 0.0
+    },
+    "geo - deepmvp": {
+     "mean": -0.1204,
+     "ci95": [
+      -0.1301,
+      -0.1117
+     ],
+     "frac_gt0": 0.0
+    }
+   }
+  },
+  "unseen": {
+   "n": 44524,
+   "n_pos": 4147,
+   "n_clusters": 1312,
+   "boot": 1000,
+   "point": {
+    "obs": {
+     "auroc": 0.7973,
+     "auprc": 0.299,
+     "within_protein_auroc": 0.7764,
+     "n_proteins": 1256
+    },
+    "esm": {
+     "auroc": 0.7358,
+     "auprc": 0.2148,
+     "within_protein_auroc": 0.6905,
+     "n_proteins": 1256
+    },
+    "esm+obs": {
+     "auroc": 0.8262,
+     "auprc": 0.3504,
+     "within_protein_auroc": 0.7844,
+     "n_proteins": 1256
+    },
+    "esm+geo": {
+     "auroc": 0.7943,
+     "auprc": 0.2683,
+     "within_protein_auroc": 0.774,
+     "n_proteins": 1256
+    },
+    "geo": {
+     "auroc": 0.7283,
+     "auprc": 0.1754,
+     "within_protein_auroc": 0.7542,
+     "n_proteins": 1256
+    },
+    "deepmvp": {
+     "auroc": 0.8105,
+     "auprc": 0.3056,
+     "within_protein_auroc": 0.8172,
+     "n_proteins": 1256
+    }
+   },
+   "paired_delta_auroc": {
+    "obs - deepmvp": {
+     "mean": -0.013,
+     "ci95": [
+      -0.03,
+      0.0027
+     ],
+     "frac_gt0": 0.06
+    },
+    "esm - deepmvp": {
+     "mean": -0.0746,
+     "ci95": [
+      -0.0913,
+      -0.058
+     ],
+     "frac_gt0": 0.0
+    },
+    "esm+obs - deepmvp": {
+     "mean": 0.0155,
+     "ci95": [
+      0.0025,
+      0.028
+     ],
+     "frac_gt0": 0.995
+    },
+    "esm+geo - deepmvp": {
+     "mean": -0.0162,
+     "ci95": [
+      -0.029,
+      -0.0026
+     ],
+     "frac_gt0": 0.004
+    },
+    "geo - deepmvp": {
+     "mean": -0.082,
+     "ci95": [
+      -0.0968,
+      -0.0675
+     ],
+     "frac_gt0": 0.0
+    }
+   }
+  }
+ },
+ "methyl_K": {
+  "deepmvp_training_overlap": {
+   "rows_in_their_training": 2157,
+   "positives_in_their_training": 50,
+   "n_rows": 10787,
+   "n_pos": 283
+  },
+  "all": {
+   "n": 10787,
+   "n_pos": 283,
+   "n_clusters": 183,
+   "boot": 1000,
+   "point": {
+    "obs": {
+     "auroc": 0.8306,
+     "auprc": 0.2192,
+     "within_protein_auroc": 0.7456,
+     "n_proteins": 146
+    },
+    "esm": {
+     "auroc": 0.742,
+     "auprc": 0.074,
+     "within_protein_auroc": 0.628,
+     "n_proteins": 146
+    },
+    "esm+obs": {
+     "auroc": 0.8114,
+     "auprc": 0.1412,
+     "within_protein_auroc": 0.7155,
+     "n_proteins": 146
+    },
+    "esm+geo": {
+     "auroc": 0.7719,
+     "auprc": 0.0789,
+     "within_protein_auroc": 0.6556,
+     "n_proteins": 146
+    },
+    "geo": {
+     "auroc": 0.7411,
+     "auprc": 0.0664,
+     "within_protein_auroc": 0.7522,
+     "n_proteins": 146
+    },
+    "deepmvp": {
+     "auroc": 0.4666,
+     "auprc": 0.0256,
+     "within_protein_auroc": 0.4842,
+     "n_proteins": 146
+    }
+   },
+   "paired_delta_auroc": {
+    "obs - deepmvp": {
+     "mean": 0.3618,
+     "ci95": [
+      0.2613,
+      0.4625
+     ],
+     "frac_gt0": 1.0
+    },
+    "esm - deepmvp": {
+     "mean": 0.2732,
+     "ci95": [
+      0.1875,
+      0.366
+     ],
+     "frac_gt0": 1.0
+    },
+    "esm+obs - deepmvp": {
+     "mean": 0.3425,
+     "ci95": [
+      0.2624,
+      0.4281
+     ],
+     "frac_gt0": 1.0
+    },
+    "esm+geo - deepmvp": {
+     "mean": 0.3032,
+     "ci95": [
+      0.2178,
+      0.3892
+     ],
+     "frac_gt0": 1.0
+    },
+    "geo - deepmvp": {
+     "mean": 0.2726,
+     "ci95": [
+      0.1828,
+      0.3642
+     ],
+     "frac_gt0": 1.0
+    }
+   }
+  },
+  "unseen": {
+   "n": 8630,
+   "n_pos": 233,
+   "n_clusters": 183,
+   "boot": 1000,
+   "point": {
+    "obs": {
+     "auroc": 0.8672,
+     "auprc": 0.2471,
+     "within_protein_auroc": 0.7918,
+     "n_proteins": 119
+    },
+    "esm": {
+     "auroc": 0.7379,
+     "auprc": 0.0758,
+     "within_protein_auroc": 0.6135,
+     "n_proteins": 119
+    },
+    "esm+obs": {
+     "auroc": 0.8172,
+     "auprc": 0.1484,
+     "within_protein_auroc": 0.7102,
+     "n_proteins": 119
+    },
+    "esm+geo": {
+     "auroc": 0.7752,
+     "auprc": 0.0814,
+     "within_protein_auroc": 0.6571,
+     "n_proteins": 119
+    },
+    "geo": {
+     "auroc": 0.772,
+     "auprc": 0.0793,
+     "within_protein_auroc": 0.8035,
+     "n_proteins": 119
+    },
+    "deepmvp": {
+     "auroc": 0.3828,
+     "auprc": 0.0204,
+     "within_protein_auroc": 0.3846,
+     "n_proteins": 119
+    }
+   },
+   "paired_delta_auroc": {
+    "obs - deepmvp": {
+     "mean": 0.4826,
+     "ci95": [
+      0.3971,
+      0.565
+     ],
+     "frac_gt0": 1.0
+    },
+    "esm - deepmvp": {
+     "mean": 0.3527,
+     "ci95": [
+      0.2708,
+      0.4356
+     ],
+     "frac_gt0": 1.0
+    },
+    "esm+obs - deepmvp": {
+     "mean": 0.4322,
+     "ci95": [
+      0.3557,
+      0.5096
+     ],
+     "frac_gt0": 1.0
+    },
+    "esm+geo - deepmvp": {
+     "mean": 0.3902,
+     "ci95": [
+      0.3131,
+      0.4622
+     ],
+     "frac_gt0": 1.0
+    },
+    "geo - deepmvp": {
+     "mean": 0.3876,
+     "ci95": [
+      0.3027,
+      0.4642
+     ],
+     "frac_gt0": 1.0
+    }
+   }
+  }
+ },
+ "methyl_R": {
+  "deepmvp_training_overlap": {
+   "rows_in_their_training": 7090,
+   "positives_in_their_training": 641,
+   "n_rows": 20193,
+   "n_pos": 872
+  },
+  "all": {
+   "n": 20193,
+   "n_pos": 872,
+   "n_clusters": 359,
+   "boot": 1000,
+   "point": {
+    "obs": {
+     "auroc": 0.7144,
+     "auprc": 0.1325,
+     "within_protein_auroc": 0.7262,
+     "n_proteins": 333
+    },
+    "esm": {
+     "auroc": 0.8438,
+     "auprc": 0.3002,
+     "within_protein_auroc": 0.764,
+     "n_proteins": 333
+    },
+    "esm+obs": {
+     "auroc": 0.8835,
+     "auprc": 0.346,
+     "within_protein_auroc": 0.8071,
+     "n_proteins": 333
+    },
+    "esm+geo": {
+     "auroc": 0.8676,
+     "auprc": 0.3348,
+     "within_protein_auroc": 0.8019,
+     "n_proteins": 333
+    },
+    "geo": {
+     "auroc": 0.6952,
+     "auprc": 0.0782,
+     "within_protein_auroc": 0.7272,
+     "n_proteins": 333
+    },
+    "deepmvp": {
+     "auroc": 0.8532,
+     "auprc": 0.2152,
+     "within_protein_auroc": 0.8239,
+     "n_proteins": 333
+    }
+   },
+   "paired_delta_auroc": {
+    "obs - deepmvp": {
+     "mean": -0.1362,
+     "ci95": [
+      -0.1847,
+      -0.0835
+     ],
+     "frac_gt0": 0.0
+    },
+    "esm - deepmvp": {
+     "mean": -0.0096,
+     "ci95": [
+      -0.0424,
+      0.0186
+     ],
+     "frac_gt0": 0.273
+    },
+    "esm+obs - deepmvp": {
+     "mean": 0.0304,
+     "ci95": [
+      0.008,
+      0.0513
+     ],
+     "frac_gt0": 0.995
+    },
+    "esm+geo - deepmvp": {
+     "mean": 0.0144,
+     "ci95": [
+      -0.013,
+      0.0387
+     ],
+     "frac_gt0": 0.862
+    },
+    "geo - deepmvp": {
+     "mean": -0.1557,
+     "ci95": [
+      -0.1962,
+      -0.1111
+     ],
+     "frac_gt0": 0.0
+    }
+   }
+  },
+  "unseen": {
+   "n": 13103,
+   "n_pos": 231,
+   "n_clusters": 335,
+   "boot": 1000,
+   "point": {
+    "obs": {
+     "auroc": 0.7659,
+     "auprc": 0.137,
+     "within_protein_auroc": 0.739,
+     "n_proteins": 136
+    },
+    "esm": {
+     "auroc": 0.7751,
+     "auprc": 0.0721,
+     "within_protein_auroc": 0.6773,
+     "n_proteins": 136
+    },
+    "esm+obs": {
+     "auroc": 0.8362,
+     "auprc": 0.1191,
+     "within_protein_auroc": 0.7378,
+     "n_proteins": 136
+    },
+    "esm+geo": {
+     "auroc": 0.8035,
+     "auprc": 0.0922,
+     "within_protein_auroc": 0.7055,
+     "n_proteins": 136
+    },
+    "geo": {
+     "auroc": 0.7091,
+     "auprc": 0.0379,
+     "within_protein_auroc": 0.7122,
+     "n_proteins": 136
+    },
+    "deepmvp": {
+     "auroc": 0.7354,
+     "auprc": 0.0544,
+     "within_protein_auroc": 0.6962,
+     "n_proteins": 136
+    }
+   },
+   "paired_delta_auroc": {
+    "obs - deepmvp": {
+     "mean": 0.0307,
+     "ci95": [
+      -0.0558,
+      0.1103
+     ],
+     "frac_gt0": 0.761
+    },
+    "esm - deepmvp": {
+     "mean": 0.0417,
+     "ci95": [
+      -0.0493,
+      0.1321
+     ],
+     "frac_gt0": 0.82
+    },
+    "esm+obs - deepmvp": {
+     "mean": 0.1009,
+     "ci95": [
+      0.045,
+      0.1657
+     ],
+     "frac_gt0": 0.999
+    },
+    "esm+geo - deepmvp": {
+     "mean": 0.07,
+     "ci95": [
+      -0.0117,
+      0.1474
+     ],
+     "frac_gt0": 0.956
+    },
+    "geo - deepmvp": {
+     "mean": -0.025,
+     "ci95": [
+      -0.0937,
+      0.0488
+     ],
+     "frac_gt0": 0.243
+    }
+   }
+  }
+ }
+}

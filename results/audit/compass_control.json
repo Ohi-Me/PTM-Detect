@@ -1,0 +1,77 @@
+{
+ "n_residues": 2455800,
+ "per_ptm": {
+  "Acetylation": {
+   "n": 2455800,
+   "pos": 12011,
+   "prevalence": 0.0049,
+   "auroc": 0.9897,
+   "auprc": 0.3717,
+   "f1": 0.4108,
+   "mcc": 0.4079
+  },
+  "Methylation": {
+   "n": 2455800,
+   "pos": 1348,
+   "prevalence": 0.0005,
+   "auroc": 0.9807,
+   "auprc": 0.2764,
+   "f1": 0.3671,
+   "mcc": 0.3667
+  },
+  "Phosphorylation": {
+   "n": 2455800,
+   "pos": 125660,
+   "prevalence": 0.0512,
+   "auroc": 0.9773,
+   "auprc": 0.7394,
+   "f1": 0.6392,
+   "mcc": 0.6198
+  },
+  "Succinylation": {
+   "n": 2455800,
+   "pos": 1928,
+   "prevalence": 0.0008,
+   "auroc": 0.9933,
+   "auprc": 0.144,
+   "f1": 0.2297,
+   "mcc": 0.2291
+  },
+  "Ubiquitination": {
+   "n": 2455800,
+   "pos": 18108,
+   "prevalence": 0.0074,
+   "auroc": 0.9858,
+   "auprc": 0.4154,
+   "f1": 0.4312,
+   "mcc": 0.427
+  },
+  "O-linked Glycosylation": {
+   "n": 2455800,
+   "pos": 1135,
+   "prevalence": 0.0005,
+   "auroc": 0.9699,
+   "auprc": 0.0507,
+   "f1": 0.1215,
+   "mcc": 0.1211
+  },
+  "N-linked Glycosylation": {
+   "n": 2455800,
+   "pos": 1697,
+   "prevalence": 0.0007,
+   "auroc": 0.9988,
+   "auprc": 0.867,
+   "f1": 0.8112,
+   "mcc": 0.8111
+  },
+  "Other": {
+   "n": 2455800,
+   "pos": 4835,
+   "prevalence": 0.002,
+   "auroc": 0.9681,
+   "auprc": 0.2994,
+   "f1": 0.3069,
+   "mcc": 0.3055
+  }
+ }
+}

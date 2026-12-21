@@ -1,0 +1,188 @@
+{
+ "ubiquitin_K": {
+  "n_inscope": 452013,
+  "n_pos": 90780,
+  "neg_observed_frac": 0.6701,
+  "pf_keeps_frac": 0.7363,
+  "trainALL_testALL": {
+   "n": 83218,
+   "n_pos": 17268,
+   "point": {
+    "esm": {
+     "auroc": 0.7252,
+     "auprc": 0.3977
+    },
+    "esm+geo": {
+     "auroc": 0.8244,
+     "auprc": 0.5326
+    },
+    "esm+shuf": {
+     "auroc": 0.7254,
+     "auprc": 0.3978
+    },
+    "geo": {
+     "auroc": 0.7624,
+     "auprc": 0.4088
+    }
+   },
+   "paired_delta_auroc": {
+    "esm+geo - esm+shuf": {
+     "mean": 0.0991,
+     "ci95": [
+      0.0912,
+      0.107
+     ]
+    },
+    "esm+geo - esm": {
+     "mean": 0.0993,
+     "ci95": [
+      0.0911,
+      0.1074
+     ]
+    },
+    "esm+shuf - esm": {
+     "mean": 0.0002,
+     "ci95": [
+      -0.0018,
+      0.0022
+     ]
+    }
+   }
+  },
+  "trainALL_testPF": {
+   "n": 62529,
+   "n_pos": 17268,
+   "point": {
+    "esm": {
+     "auroc": 0.6851,
+     "auprc": 0.439
+    },
+    "esm+geo": {
+     "auroc": 0.7958,
+     "auprc": 0.5709
+    },
+    "esm+shuf": {
+     "auroc": 0.6854,
+     "auprc": 0.4394
+    },
+    "geo": {
+     "auroc": 0.7386,
+     "auprc": 0.4683
+    }
+   },
+   "paired_delta_auroc": {
+    "esm+geo - esm+shuf": {
+     "mean": 0.1104,
+     "ci95": [
+      0.1026,
+      0.1178
+     ]
+    },
+    "esm+geo - esm": {
+     "mean": 0.1107,
+     "ci95": [
+      0.1024,
+      0.1183
+     ]
+    },
+    "esm+shuf - esm": {
+     "mean": 0.0003,
+     "ci95": [
+      -0.0018,
+      0.0025
+     ]
+    }
+   }
+  },
+  "trainPF_testALL": {
+   "n": 83218,
+   "n_pos": 17268,
+   "point": {
+    "esm": {
+     "auroc": 0.7159,
+     "auprc": 0.3823
+    },
+    "esm+geo": {
+     "auroc": 0.8211,
+     "auprc": 0.526
+    },
+    "esm+shuf": {
+     "auroc": 0.7131,
+     "auprc": 0.3774
+    },
+    "geo": {
+     "auroc": 0.7645,
+     "auprc": 0.4111
+    }
+   },
+   "paired_delta_auroc": {
+    "esm+geo - esm+shuf": {
+     "mean": 0.1081,
+     "ci95": [
+      0.0995,
+      0.1157
+     ]
+    },
+    "esm+geo - esm": {
+     "mean": 0.1052,
+     "ci95": [
+      0.0969,
+      0.1129
+     ]
+    },
+    "esm+shuf - esm": {
+     "mean": -0.0029,
+     "ci95": [
+      -0.0053,
+      -0.0005
+     ]
+    }
+   }
+  },
+  "trainPF_testPF": {
+   "n": 62529,
+   "n_pos": 17268,
+   "point": {
+    "esm": {
+     "auroc": 0.6908,
+     "auprc": 0.4396
+    },
+    "esm+geo": {
+     "auroc": 0.8001,
+     "auprc": 0.5767
+    },
+    "esm+shuf": {
+     "auroc": 0.6875,
+     "auprc": 0.4345
+    },
+    "geo": {
+     "auroc": 0.743,
+     "auprc": 0.4732
+    }
+   },
+   "paired_delta_auroc": {
+    "esm+geo - esm+shuf": {
+     "mean": 0.1127,
+     "ci95": [
+      0.1043,
+      0.1209
+     ]
+    },
+    "esm+geo - esm": {
+     "mean": 0.1093,
+     "ci95": [
+      0.1012,
+      0.1172
+     ]
+    },
+    "esm+shuf - esm": {
+     "mean": -0.0034,
+     "ci95": [
+      -0.0058,
+      -0.001
+     ]
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "compass_train_peptides": 442571,
+ "compass_train_accessions": 183574,
+ "compass_train_sites": 1415674,
+ "compass_train_site_ptm": 1415674,
+ "per_target": {
+  "acetyl_K": {
+   "n_test_rows": 47772,
+   "n_pos": 4477,
+   "positives_in_compass_training_for_this_ptm": 0.0134,
+   "positives_in_compass_training_any_ptm": 0.1014,
+   "positives_whose_protein_compass_saw": 0.8622,
+   "positives_inside_a_compass_training_peptide": 0.7715,
+   "all_rows_whose_protein_compass_saw": 0.8254
+  },
+  "ubiquitin_K": {
+   "n_test_rows": 83218,
+   "n_pos": 17268,
+   "positives_in_compass_training_for_this_ptm": 0.0125,
+   "positives_in_compass_training_any_ptm": 0.0694,
+   "positives_whose_protein_compass_saw": 0.8599,
+   "positives_inside_a_compass_training_peptide": 0.7059,
+   "all_rows_whose_protein_compass_saw": 0.8456
+  },
+  "methyl_K": {
+   "n_test_rows": 10787,
+   "n_pos": 283,
+   "positives_in_compass_training_for_this_ptm": 0.0071,
+   "positives_in_compass_training_any_ptm": 0.0813,
+   "positives_whose_protein_compass_saw": 0.8693,
+   "positives_inside_a_compass_training_peptide": 0.735,
+   "all_rows_whose_protein_compass_saw": 0.7816
+  },
+  "methyl_R": {
+   "n_test_rows": 20193,
+   "n_pos": 872,
+   "positives_in_compass_training_for_this_ptm": 0.0115,
+   "positives_in_compass_training_any_ptm": 0.1078,
+   "positives_whose_protein_compass_saw": 0.8647,
+   "positives_inside_a_compass_training_peptide": 0.7569,
+   "all_rows_whose_protein_compass_saw": 0.8554
+  }
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "acetyl_K": {
+  "n_pos": 4477,
+  "omnik_labels": {
+   "positive": 3408,
+   "negative": 19,
+   "unknown": 512,
+   "absent": 538
+  },
+  "deepmvp_labels": {
+   "positive": 2538,
+   "negative": 251,
+   "absent": 1688
+  },
+  "any_row": {
+   "omnik_pct": 88.0,
+   "deepmvp_pct": 62.3,
+   "either_pct": 95.2,
+   "n_neither": 217
+  },
+  "positive": {
+   "omnik_pct": 76.1,
+   "deepmvp_pct": 56.7,
+   "either_pct": 82.8,
+   "n_neither": 771
+  },
+  "omnik_pct": 88.0,
+  "deepmvp_pct": 62.3,
+  "either_pct": 95.2,
+  "neither_pct": 4.8,
+  "n_neither": 217
+ },
+ "ubiquitin_K": {
+  "n_pos": 17268,
+  "omnik_labels": {
+   "positive": 13545,
+   "negative": 199,
+   "unknown": 845,
+   "absent": 2679
+  },
+  "deepmvp_labels": {
+   "positive": 11824,
+   "negative": 1297,
+   "absent": 4147
+  },
+  "any_row": {
+   "omnik_pct": 84.5,
+   "deepmvp_pct": 76.0,
+   "either_pct": 94.5,
+   "n_neither": 942
+  },
+  "positive": {
+   "omnik_pct": 78.4,
+   "deepmvp_pct": 68.5,
+   "either_pct": 87.2,
+   "n_neither": 2216
+  },
+  "omnik_pct": 84.5,
+  "deepmvp_pct": 76.0,
+  "either_pct": 94.5,
+  "neither_pct": 5.5,
+  "n_neither": 942
+ },
+ "methyl_K": {
+  "n_pos": 283,
+  "omnik_labels": {
+   "positive": 61,
+   "negative": 8,
+   "unknown": 195,
+   "absent": 19
+  },
+  "deepmvp_labels": {
+   "positive": 39,
+   "negative": 11,
+   "absent": 233
+  },
+  "any_row": {
+   "omnik_pct": 93.3,
+   "deepmvp_pct": 17.7,
+   "either_pct": 94.3,
+   "n_neither": 16
+  },
+  "positive": {
+   "omnik_pct": 21.6,
+   "deepmvp_pct": 13.8,
+   "either_pct": 22.3,
+   "n_neither": 220
+  },
+  "omnik_pct": 93.3,
+  "deepmvp_pct": 17.7,
+  "either_pct": 94.3,
+  "neither_pct": 5.7,
+  "n_neither": 16
+ },
+ "methyl_R": {
+  "n_pos": 872,
+  "omnik_labels": {
+   "outside_label_space": 872
+  },
+  "deepmvp_labels": {
+   "positive": 600,
+   "negative": 41,
+   "absent": 231
+  },
+  "any_row": {
+   "omnik_pct": 0.0,
+   "deepmvp_pct": 73.5,
+   "either_pct": 73.5,
+   "n_neither": 231
+  },
+  "positive": {
+   "omnik_pct": 0.0,
+   "deepmvp_pct": 68.8,
+   "either_pct": 68.8,
+   "n_neither": 272
+  },
+  "omnik_pct": 0.0,
+  "deepmvp_pct": 73.5,
+  "either_pct": 73.5,
+  "neither_pct": 26.5,
+  "n_neither": 231
+ }
+}

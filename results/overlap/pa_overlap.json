@@ -1,0 +1,26 @@
+{
+ "global_n": 5367334,
+ "builds": {
+  "acetyl": {
+   "n_peptides": 60306,
+   "n_also_in_global": 58715,
+   "frac_of_build_in_global": 0.9736,
+   "frac_of_global_from_build": 0.01094
+  },
+  "ubi": {
+   "n_peptides": 123806,
+   "n_also_in_global": 118276,
+   "frac_of_build_in_global": 0.9553,
+   "frac_of_global_from_build": 0.02204
+  },
+  "methyl": {
+   "n_peptides": 61780,
+   "n_also_in_global": 60190,
+   "frac_of_build_in_global": 0.9743,
+   "frac_of_global_from_build": 0.01121
+  }
+ },
+ "union_n": 208329,
+ "union_in_global": 199773,
+ "frac_global_from_any_ptm_build": 0.03722
+}

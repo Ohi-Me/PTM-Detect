@@ -1,0 +1,578 @@
+[
+ {
+  "ptm": "acetylation_k",
+  "composition_train": {
+   "n_proteins": 5421,
+   "frac_single_class": 0.8677365799667958,
+   "mean_abs_posfrac_minus_half": 0.46000313804563153,
+   "median_sites_per_protein": 3.0
+  },
+  "composition_test": {
+   "n_proteins": 1324,
+   "frac_single_class": 0.8768882175226587,
+   "mean_abs_posfrac_minus_half": 0.46478792960298765,
+   "median_sites_per_protein": 2.0
+  },
+  "models": {
+   "LEN": {
+    "pooled_auroc": 0.8038585834221597,
+    "within_protein": {
+     "macro_auroc": 0.8291698949939142,
+     "n_proteins_both_classes": 163,
+     "sd": 0.09057863228875335
+    }
+   },
+   "MOTIF": {
+    "pooled_auroc": 0.6478369374742182,
+    "within_protein": {
+     "macro_auroc": 0.6584262944402001,
+     "n_proteins_both_classes": 163,
+     "sd": 0.10769295868025336
+    }
+   },
+   "V1": {
+    "pooled_auroc": 0.808036119173084,
+    "within_protein": {
+     "macro_auroc": 0.8312062286928376,
+     "n_proteins_both_classes": 163,
+     "sd": 0.09104498792803019
+    }
+   },
+   "V2": {
+    "pooled_auroc": 0.8765630689031216,
+    "within_protein": {
+     "macro_auroc": 0.8326297742245706,
+     "n_proteins_both_classes": 163,
+     "sd": 0.09138566898590904
+    }
+   },
+   "POS_only": {
+    "pooled_auroc": 0.5133088272545467,
+    "within_protein": {
+     "macro_auroc": 0.5176144583891595,
+     "n_proteins_both_classes": 163,
+     "sd": 0.12400519814752738
+    }
+   },
+   "window_LR": {
+    "pooled_auroc": 0.7568532060523901,
+    "within_protein": {
+     "macro_auroc": 0.7154965296612916,
+     "n_proteins_both_classes": 163,
+     "sd": 0.12540407467001866
+    }
+   }
+  },
+  "permutation_control_V1_HGB": {
+   "mean": 0.5103670843694893,
+   "sd": 0.08506407103812744,
+   "min": 0.31396748154120907,
+   "max": 0.6475282241894048,
+   "n": 20
+  }
+ },
+ {
+  "ptm": "glycosylation_n",
+  "composition_train": {
+   "n_proteins": 2372,
+   "frac_single_class": 0.9675379426644182,
+   "mean_abs_posfrac_minus_half": 0.4940140640044923,
+   "median_sites_per_protein": 2.0
+  },
+  "composition_test": {
+   "n_proteins": 605,
+   "frac_single_class": 0.9537190082644628,
+   "mean_abs_posfrac_minus_half": 0.49139344913452127,
+   "median_sites_per_protein": 1.0
+  },
+  "models": {
+   "LEN": {
+    "pooled_auroc": 0.6713796734427343,
+    "within_protein": {
+     "macro_auroc": 0.6488588670305473,
+     "n_proteins_both_classes": 28,
+     "sd": 0.08839299871501159
+    }
+   },
+   "MOTIF": {
+    "pooled_auroc": 0.5885042837901897,
+    "within_protein": {
+     "macro_auroc": 0.5795968602687981,
+     "n_proteins_both_classes": 28,
+     "sd": 0.07640756630422883
+    }
+   },
+   "V1": {
+    "pooled_auroc": 0.7003603891132688,
+    "within_protein": {
+     "macro_auroc": 0.6812066799365092,
+     "n_proteins_both_classes": 28,
+     "sd": 0.07228885779994962
+    }
+   },
+   "V2": {
+    "pooled_auroc": 0.8551622515106337,
+    "within_protein": {
+     "macro_auroc": 0.6939464168363416,
+     "n_proteins_both_classes": 28,
+     "sd": 0.07603760454215718
+    }
+   },
+   "POS_only": {
+    "pooled_auroc": 0.5307820734702419,
+    "within_protein": {
+     "macro_auroc": 0.5300468451762596,
+     "n_proteins_both_classes": 28,
+     "sd": 0.12688869533645974
+    }
+   },
+   "window_LR": {
+    "pooled_auroc": 0.9810652447416192,
+    "within_protein": {
+     "macro_auroc": 0.9810542269628731,
+     "n_proteins_both_classes": 28,
+     "sd": 0.02372082186267996
+    }
+   }
+  },
+  "permutation_control_V1_HGB": {
+   "mean": 0.4936827723541611,
+   "sd": 0.046440893841090916,
+   "min": 0.40838804706012344,
+   "max": 0.5755065593287234,
+   "n": 20
+  }
+ },
+ {
+  "ptm": "methylation_kr_methylation_k",
+  "composition_train": {
+   "n_proteins": 2704,
+   "frac_single_class": 0.9552514792899408,
+   "mean_abs_posfrac_minus_half": 0.4963726190222307,
+   "median_sites_per_protein": 1.0
+  },
+  "composition_test": {
+   "n_proteins": 659,
+   "frac_single_class": 0.9499241274658573,
+   "mean_abs_posfrac_minus_half": 0.4964785219254352,
+   "median_sites_per_protein": 1.0
+  },
+  "models": {
+   "LEN": {
+    "pooled_auroc": 0.5845318296772353,
+    "within_protein": {
+     "macro_auroc": 0.5621290014428282,
+     "n_proteins_both_classes": 33,
+     "sd": 0.19865380908303196
+    }
+   },
+   "MOTIF": {
+    "pooled_auroc": 0.5604352942591182,
+    "within_protein": {
+     "macro_auroc": 0.5223847511760833,
+     "n_proteins_both_classes": 33,
+     "sd": 0.19630576907318317
+    }
+   },
+   "V1": {
+    "pooled_auroc": 0.6002142531637276,
+    "within_protein": {
+     "macro_auroc": 0.596885059538309,
+     "n_proteins_both_classes": 33,
+     "sd": 0.1999808484468009
+    }
+   },
+   "V2": {
+    "pooled_auroc": 0.7518251118640358,
+    "within_protein": {
+     "macro_auroc": 0.5973632917798792,
+     "n_proteins_both_classes": 33,
+     "sd": 0.2187330882554082
+    }
+   },
+   "POS_only": {
+    "pooled_auroc": 0.5198692131016618,
+    "within_protein": {
+     "macro_auroc": 0.5014309845047915,
+     "n_proteins_both_classes": 33,
+     "sd": 0.21734177598478116
+    }
+   },
+   "window_LR": {
+    "pooled_auroc": 0.6859677654104086,
+    "within_protein": {
+     "macro_auroc": 0.705008078843231,
+     "n_proteins_both_classes": 33,
+     "sd": 0.19375008382649136
+    }
+   }
+  },
+  "permutation_control_V1_HGB": {
+   "mean": 0.502404273369953,
+   "sd": 0.019532736167627785,
+   "min": 0.46610522828307627,
+   "max": 0.5478927556556077,
+   "n": 20
+  }
+ },
+ {
+  "ptm": "methylation_kr_methylation_r",
+  "composition_train": {
+   "n_proteins": 3086,
+   "frac_single_class": 0.950097213220998,
+   "mean_abs_posfrac_minus_half": 0.4893521111142211,
+   "median_sites_per_protein": 1.0
+  },
+  "composition_test": {
+   "n_proteins": 740,
+   "frac_single_class": 0.9513513513513514,
+   "mean_abs_posfrac_minus_half": 0.4891455127171845,
+   "median_sites_per_protein": 2.0
+  },
+  "models": {
+   "LEN": {
+    "pooled_auroc": 0.6444805097086184,
+    "within_protein": {
+     "macro_auroc": 0.6528619507779342,
+     "n_proteins_both_classes": 36,
+     "sd": 0.11371453818582061
+    }
+   },
+   "MOTIF": {
+    "pooled_auroc": 0.6070775808431337,
+    "within_protein": {
+     "macro_auroc": 0.5931628853963281,
+     "n_proteins_both_classes": 36,
+     "sd": 0.13603608232682937
+    }
+   },
+   "V1": {
+    "pooled_auroc": 0.6494844853088848,
+    "within_protein": {
+     "macro_auroc": 0.659671274525772,
+     "n_proteins_both_classes": 36,
+     "sd": 0.1093342906078325
+    }
+   },
+   "V2": {
+    "pooled_auroc": 0.8121721771459622,
+    "within_protein": {
+     "macro_auroc": 0.6457174824517823,
+     "n_proteins_both_classes": 36,
+     "sd": 0.13043228604488186
+    }
+   },
+   "POS_only": {
+    "pooled_auroc": 0.5160214228216419,
+    "within_protein": {
+     "macro_auroc": 0.5152660249559566,
+     "n_proteins_both_classes": 36,
+     "sd": 0.20965019895170303
+    }
+   },
+   "window_LR": {
+    "pooled_auroc": 0.813377169821336,
+    "within_protein": {
+     "macro_auroc": 0.8178546479920594,
+     "n_proteins_both_classes": 36,
+     "sd": 0.11273100734728844
+    }
+   }
+  },
+  "permutation_control_V1_HGB": {
+   "mean": 0.4927525669025396,
+   "sd": 0.04539400721146089,
+   "min": 0.43063288929553895,
+   "max": 0.5607619745463083,
+   "n": 20
+  }
+ },
+ {
+  "ptm": "phosphorylation_st",
+  "composition_train": {
+   "n_proteins": 10633,
+   "frac_single_class": 0.6038747296153485,
+   "mean_abs_posfrac_minus_half": 0.39619537549394973,
+   "median_sites_per_protein": 6.0
+  },
+  "composition_test": {
+   "n_proteins": 2714,
+   "frac_single_class": 0.5854826823876198,
+   "mean_abs_posfrac_minus_half": 0.39217610773510686,
+   "median_sites_per_protein": 7.0
+  },
+  "models": {
+   "LEN": {
+    "pooled_auroc": 0.6771538730487929,
+    "within_protein": {
+     "macro_auroc": 0.6828961567650254,
+     "n_proteins_both_classes": 1125,
+     "sd": 0.12296212729591915
+    }
+   },
+   "MOTIF": {
+    "pooled_auroc": 0.6328672365582073,
+    "within_protein": {
+     "macro_auroc": 0.6306029769601338,
+     "n_proteins_both_classes": 1125,
+     "sd": 0.10744891560811624
+    }
+   },
+   "V1": {
+    "pooled_auroc": 0.7317358091198699,
+    "within_protein": {
+     "macro_auroc": 0.7356593027085956,
+     "n_proteins_both_classes": 1125,
+     "sd": 0.1118654060490237
+    }
+   },
+   "V2": {
+    "pooled_auroc": 0.7697811574172913,
+    "within_protein": {
+     "macro_auroc": 0.7396864673080551,
+     "n_proteins_both_classes": 1125,
+     "sd": 0.11422089128837272
+    }
+   },
+   "POS_only": {
+    "pooled_auroc": 0.5368639078757571,
+    "within_protein": {
+     "macro_auroc": 0.5329356534639031,
+     "n_proteins_both_classes": 1125,
+     "sd": 0.18598896676746585
+    }
+   },
+   "window_LR": {
+    "pooled_auroc": 0.8107782412746173,
+    "within_protein": {
+     "macro_auroc": 0.8098225376356623,
+     "n_proteins_both_classes": 1125,
+     "sd": 0.1080172232231787
+    }
+   }
+  },
+  "permutation_control_V1_HGB": {
+   "mean": 0.510745820800536,
+   "sd": 0.037872293956228396,
+   "min": 0.43328513596940393,
+   "max": 0.5688264732578078,
+   "n": 20
+  }
+ },
+ {
+  "ptm": "phosphorylation_y",
+  "composition_train": {
+   "n_proteins": 5554,
+   "frac_single_class": 0.5520345696795103,
+   "mean_abs_posfrac_minus_half": 0.4190611423140292,
+   "median_sites_per_protein": 10.0
+  },
+  "composition_test": {
+   "n_proteins": 1343,
+   "frac_single_class": 0.5636634400595681,
+   "mean_abs_posfrac_minus_half": 0.42243501202181016,
+   "median_sites_per_protein": 10.0
+  },
+  "models": {
+   "LEN": {
+    "pooled_auroc": 0.68820930865711,
+    "within_protein": {
+     "macro_auroc": 0.7082436327281548,
+     "n_proteins_both_classes": 586,
+     "sd": 0.2400337512389901
+    }
+   },
+   "MOTIF": {
+    "pooled_auroc": 0.5801659139068508,
+    "within_protein": {
+     "macro_auroc": 0.5833393109429252,
+     "n_proteins_both_classes": 586,
+     "sd": 0.2347512845237563
+    }
+   },
+   "V1": {
+    "pooled_auroc": 0.6916261128328761,
+    "within_protein": {
+     "macro_auroc": 0.7122668606154982,
+     "n_proteins_both_classes": 586,
+     "sd": 0.23404035009648155
+    }
+   },
+   "V2": {
+    "pooled_auroc": 0.7727193144865303,
+    "within_protein": {
+     "macro_auroc": 0.7125152778336966,
+     "n_proteins_both_classes": 586,
+     "sd": 0.2440330764957162
+    }
+   },
+   "POS_only": {
+    "pooled_auroc": 0.5222881209131249,
+    "within_protein": {
+     "macro_auroc": 0.5215813345029158,
+     "n_proteins_both_classes": 586,
+     "sd": 0.3073748704503615
+    }
+   },
+   "window_LR": {
+    "pooled_auroc": 0.7865465409065149,
+    "within_protein": {
+     "macro_auroc": 0.802990138166442,
+     "n_proteins_both_classes": 586,
+     "sd": 0.21097135780439044
+    }
+   }
+  },
+  "permutation_control_V1_HGB": {
+   "mean": 0.5018207827380979,
+   "sd": 0.03462721839511185,
+   "min": 0.43284004868708376,
+   "max": 0.5646769837662489,
+   "n": 20
+  }
+ },
+ {
+  "ptm": "sumoylation_k",
+  "composition_train": {
+   "n_proteins": 5126,
+   "frac_single_class": 0.8131096371439719,
+   "mean_abs_posfrac_minus_half": 0.44196998472990606,
+   "median_sites_per_protein": 3.0
+  },
+  "composition_test": {
+   "n_proteins": 1227,
+   "frac_single_class": 0.8052159739201304,
+   "mean_abs_posfrac_minus_half": 0.44056408424252347,
+   "median_sites_per_protein": 3.0
+  },
+  "models": {
+   "LEN": {
+    "pooled_auroc": 0.7161190038811259,
+    "within_protein": {
+     "macro_auroc": 0.7369017337089753,
+     "n_proteins_both_classes": 239,
+     "sd": 0.1063047995467389
+    }
+   },
+   "MOTIF": {
+    "pooled_auroc": 0.6512497719181023,
+    "within_protein": {
+     "macro_auroc": 0.6573542234297507,
+     "n_proteins_both_classes": 239,
+     "sd": 0.11196651960884435
+    }
+   },
+   "V1": {
+    "pooled_auroc": 0.722767313607577,
+    "within_protein": {
+     "macro_auroc": 0.7419019705102494,
+     "n_proteins_both_classes": 239,
+     "sd": 0.10638388619095025
+    }
+   },
+   "V2": {
+    "pooled_auroc": 0.8082224936477974,
+    "within_protein": {
+     "macro_auroc": 0.7397941014250171,
+     "n_proteins_both_classes": 239,
+     "sd": 0.10849965415051592
+    }
+   },
+   "POS_only": {
+    "pooled_auroc": 0.5186306709601257,
+    "within_protein": {
+     "macro_auroc": 0.5233129706128932,
+     "n_proteins_both_classes": 239,
+     "sd": 0.13610452500789708
+    }
+   },
+   "window_LR": {
+    "pooled_auroc": 0.7364132603730998,
+    "within_protein": {
+     "macro_auroc": 0.718010006365788,
+     "n_proteins_both_classes": 239,
+     "sd": 0.12349848197867662
+    }
+   }
+  },
+  "permutation_control_V1_HGB": {
+   "mean": 0.4927749466401994,
+   "sd": 0.06752607948221165,
+   "min": 0.37683836606998494,
+   "max": 0.6300614993211112,
+   "n": 20
+  }
+ },
+ {
+  "ptm": "ubiquitination_k",
+  "composition_train": {
+   "n_proteins": 9274,
+   "frac_single_class": 0.6806124649557904,
+   "mean_abs_posfrac_minus_half": 0.39670254226936014,
+   "median_sites_per_protein": 6.0
+  },
+  "composition_test": {
+   "n_proteins": 2378,
+   "frac_single_class": 0.6883936080740117,
+   "mean_abs_posfrac_minus_half": 0.3997410903498401,
+   "median_sites_per_protein": 5.0
+  },
+  "models": {
+   "LEN": {
+    "pooled_auroc": 0.7560507455893523,
+    "within_protein": {
+     "macro_auroc": 0.8058090701674304,
+     "n_proteins_both_classes": 741,
+     "sd": 0.093890518438785
+    }
+   },
+   "MOTIF": {
+    "pooled_auroc": 0.6548526266346386,
+    "within_protein": {
+     "macro_auroc": 0.67723391801129,
+     "n_proteins_both_classes": 741,
+     "sd": 0.11258850941541733
+    }
+   },
+   "V1": {
+    "pooled_auroc": 0.7611548686914873,
+    "within_protein": {
+     "macro_auroc": 0.8098472569167567,
+     "n_proteins_both_classes": 741,
+     "sd": 0.09534441753653407
+    }
+   },
+   "V2": {
+    "pooled_auroc": 0.830811447666916,
+    "within_protein": {
+     "macro_auroc": 0.8115044054809513,
+     "n_proteins_both_classes": 741,
+     "sd": 0.09413843602145172
+    }
+   },
+   "POS_only": {
+    "pooled_auroc": 0.5172979148019418,
+    "within_protein": {
+     "macro_auroc": 0.5242301372358019,
+     "n_proteins_both_classes": 741,
+     "sd": 0.1435684816221401
+    }
+   },
+   "window_LR": {
+    "pooled_auroc": 0.6597820782744381,
+    "within_protein": {
+     "macro_auroc": 0.6479452424333514,
+     "n_proteins_both_classes": 741,
+     "sd": 0.12853103989552137
+    }
+   }
+  },
+  "permutation_control_V1_HGB": {
+   "mean": 0.48593248472168515,
+   "sd": 0.06860884580431602,
+   "min": 0.3775494810603084,
+   "max": 0.6377992160702407,
+   "n": 20
+  }
+ }
+]

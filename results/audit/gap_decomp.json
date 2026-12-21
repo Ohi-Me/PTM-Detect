@@ -1,0 +1,30 @@
+{
+ "acetyl_K": {
+  "n_their_pos": 2556,
+  "n_their_neg": 2570,
+  "n_our_pos": 1688,
+  "n_our_neg": 36132,
+  "their_pos_their_neg": 0.9862,
+  "their_pos_OUR_neg": 0.8963,
+  "OUR_pos_their_neg": 0.9086,
+  "OUR_pos_OUR_neg": 0.7536,
+  "mean_score_their_pos": 0.9101,
+  "mean_score_their_neg": 0.1358,
+  "mean_score_OUR_pos": 0.6951,
+  "mean_score_OUR_neg": 0.3746
+ },
+ "ubiquitin_K": {
+  "n_their_pos": 9324,
+  "n_their_neg": 11028,
+  "n_our_pos": 4147,
+  "n_our_neg": 40377,
+  "their_pos_their_neg": 0.9888,
+  "their_pos_OUR_neg": 0.8961,
+  "OUR_pos_their_neg": 0.9516,
+  "OUR_pos_OUR_neg": 0.8105,
+  "mean_score_their_pos": 0.9399,
+  "mean_score_their_neg": 0.1068,
+  "mean_score_OUR_pos": 0.8057,
+  "mean_score_OUR_neg": 0.3856
+ }
+}

@@ -1,0 +1,150 @@
+{
+ "acetyl_K": {
+  "sanity_their_training_rows": {
+   "n": 5000,
+   "pos_rate": 0.4644,
+   "auroc": 0.99,
+   "auprc": 0.9873
+  },
+  "sanity_verdict": "encoding reproduced",
+  "their_test": {
+   "70": {
+    "n": 5126,
+    "pos_rate": 0.4986,
+    "auroc": 0.9862,
+    "auprc": 0.9852
+   },
+   "80": {
+    "n": 5371,
+    "pos_rate": 0.5031,
+    "auroc": 0.9856,
+    "auprc": 0.9844
+   },
+   "90": {
+    "n": 5560,
+    "pos_rate": 0.5101,
+    "auroc": 0.9855,
+    "auprc": 0.9848
+   }
+  },
+  "our_test": {
+   "n": 47772,
+   "pos_rate": 0.0937,
+   "auroc": 0.8242,
+   "auprc": 0.3432,
+   "within_protein_auroc": 0.8592,
+   "n_proteins": 937
+  }
+ },
+ "ubiquitin_K": {
+  "sanity_their_training_rows": {
+   "n": 5000,
+   "pos_rate": 0.4594,
+   "auroc": 0.9885,
+   "auprc": 0.9848
+  },
+  "sanity_verdict": "encoding reproduced",
+  "their_test": {
+   "70": {
+    "n": 20352,
+    "pos_rate": 0.4581,
+    "auroc": 0.9888,
+    "auprc": 0.9839
+   },
+   "80": {
+    "n": 21404,
+    "pos_rate": 0.4603,
+    "auroc": 0.9887,
+    "auprc": 0.984
+   },
+   "90": {
+    "n": 22093,
+    "pos_rate": 0.4629,
+    "auroc": 0.9886,
+    "auprc": 0.9838
+   }
+  },
+  "our_test": {
+   "n": 83218,
+   "pos_rate": 0.2075,
+   "auroc": 0.8649,
+   "auprc": 0.5978,
+   "within_protein_auroc": 0.8725,
+   "n_proteins": 2067
+  }
+ },
+ "methyl_K": {
+  "sanity_their_training_rows": {
+   "n": 5000,
+   "pos_rate": 0.1458,
+   "auroc": 0.9106,
+   "auprc": 0.5825
+  },
+  "sanity_verdict": "encoding reproduced",
+  "their_test": {
+   "70": {
+    "n": 3745,
+    "pos_rate": 0.1543,
+    "auroc": 0.9055,
+    "auprc": 0.6334
+   },
+   "80": {
+    "n": 3800,
+    "pos_rate": 0.1542,
+    "auroc": 0.9056,
+    "auprc": 0.6356
+   },
+   "90": {
+    "n": 3857,
+    "pos_rate": 0.1543,
+    "auroc": 0.906,
+    "auprc": 0.6349
+   }
+  },
+  "our_test": {
+   "n": 10787,
+   "pos_rate": 0.0262,
+   "auroc": 0.4666,
+   "auprc": 0.0256,
+   "within_protein_auroc": 0.4842,
+   "n_proteins": 146
+  }
+ },
+ "methyl_R": {
+  "sanity_their_training_rows": {
+   "n": 5000,
+   "pos_rate": 0.1674,
+   "auroc": 0.939,
+   "auprc": 0.7341
+  },
+  "sanity_verdict": "encoding reproduced",
+  "their_test": {
+   "70": {
+    "n": 4169,
+    "pos_rate": 0.2195,
+    "auroc": 0.9315,
+    "auprc": 0.7557
+   },
+   "80": {
+    "n": 4341,
+    "pos_rate": 0.2168,
+    "auroc": 0.9303,
+    "auprc": 0.7518
+   },
+   "90": {
+    "n": 4453,
+    "pos_rate": 0.2196,
+    "auroc": 0.9312,
+    "auprc": 0.7568
+   }
+  },
+  "our_test": {
+   "n": 20193,
+   "pos_rate": 0.0432,
+   "auroc": 0.8532,
+   "auprc": 0.2152,
+   "within_protein_auroc": 0.8239,
+   "n_proteins": 333
+  }
+ }
+}

@@ -1,0 +1,163 @@
+{
+ "n_residues": 2455800,
+ "per_ptm": {
+  "Acetylation": {
+   "all_residues": {
+    "n": 2455800,
+    "pos": 12011,
+    "prevalence": 0.00489,
+    "auroc": 0.9897,
+    "auprc": 0.3715,
+    "f1": 0.4108,
+    "mcc": 0.4079
+   },
+   "modifiable_only": {
+    "n": 174389,
+    "pos": 12011,
+    "prevalence": 0.06887,
+    "auroc": 0.8446,
+    "auprc": 0.3715,
+    "f1": 0.4108,
+    "mcc": 0.3672
+   },
+   "positives_on_other_residues": 0
+  },
+  "Methylation": {
+   "all_residues": {
+    "n": 2455800,
+    "pos": 1348,
+    "prevalence": 0.00055,
+    "auroc": 0.9807,
+    "auprc": 0.2721,
+    "f1": 0.3671,
+    "mcc": 0.3667
+   },
+   "modifiable_only": {
+    "n": 318128,
+    "pos": 1348,
+    "prevalence": 0.00424,
+    "auroc": 0.8606,
+    "auprc": 0.274,
+    "f1": 0.3678,
+    "mcc": 0.3651
+   },
+   "positives_on_other_residues": 0
+  },
+  "Phosphorylation": {
+   "all_residues": {
+    "n": 2455800,
+    "pos": 125660,
+    "prevalence": 0.05117,
+    "auroc": 0.9773,
+    "auprc": 0.7392,
+    "f1": 0.6392,
+    "mcc": 0.6198
+   },
+   "modifiable_only": {
+    "n": 451866,
+    "pos": 125660,
+    "prevalence": 0.27809,
+    "auroc": 0.8379,
+    "auprc": 0.7392,
+    "f1": 0.6392,
+    "mcc": 0.5002
+   },
+   "positives_on_other_residues": 0
+  },
+  "Succinylation": {
+   "all_residues": {
+    "n": 2455800,
+    "pos": 1928,
+    "prevalence": 0.00079,
+    "auroc": 0.9933,
+    "auprc": 0.144,
+    "f1": 0.2297,
+    "mcc": 0.2291
+   },
+   "modifiable_only": {
+    "n": 174389,
+    "pos": 1928,
+    "prevalence": 0.01106,
+    "auroc": 0.9058,
+    "auprc": 0.1442,
+    "f1": 0.2297,
+    "mcc": 0.2211
+   },
+   "positives_on_other_residues": 0
+  },
+  "Ubiquitination": {
+   "all_residues": {
+    "n": 2455800,
+    "pos": 18108,
+    "prevalence": 0.00737,
+    "auroc": 0.9858,
+    "auprc": 0.4152,
+    "f1": 0.4313,
+    "mcc": 0.427
+   },
+   "modifiable_only": {
+    "n": 174389,
+    "pos": 17124,
+    "prevalence": 0.09819,
+    "auroc": 0.8251,
+    "auprc": 0.4203,
+    "f1": 0.4329,
+    "mcc": 0.3711
+   },
+   "positives_on_other_residues": 984
+  },
+  "O-linked Glycosylation": {
+   "all_residues": {
+    "n": 2455800,
+    "pos": 1135,
+    "prevalence": 0.00046,
+    "auroc": 0.9699,
+    "auprc": 0.0507,
+    "f1": 0.1214,
+    "mcc": 0.121
+   },
+   "modifiable_only": {
+    "n": 390329,
+    "pos": 1135,
+    "prevalence": 0.00291,
+    "auroc": 0.8201,
+    "auprc": 0.0509,
+    "f1": 0.1214,
+    "mcc": 0.1188
+   },
+   "positives_on_other_residues": 0
+  },
+  "N-linked Glycosylation": {
+   "all_residues": {
+    "n": 2455800,
+    "pos": 1697,
+    "prevalence": 0.00069,
+    "auroc": 0.9989,
+    "auprc": 0.8579,
+    "f1": 0.811,
+    "mcc": 0.8108
+   },
+   "modifiable_only": {
+    "n": 105222,
+    "pos": 1697,
+    "prevalence": 0.01613,
+    "auroc": 0.9916,
+    "auprc": 0.8667,
+    "f1": 0.8112,
+    "mcc": 0.8081
+   },
+   "positives_on_other_residues": 0
+  },
+  "Other": {
+   "all_residues": {
+    "n": 2455800,
+    "pos": 4835,
+    "prevalence": 0.00197,
+    "auroc": 0.9681,
+    "auprc": 0.2998,
+    "f1": 0.307,
+    "mcc": 0.3056
+   }
+  }
+ }
+}
