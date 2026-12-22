@@ -328,7 +328,7 @@ the condition the identity requires. **And the effect is predictable without the
 evaluation set and the amino-acid alphabet. Figure 1 shows the three quantities side by side.
 
 This is not a criticism of COMPASS-PTM's network, which passes its own control emphatically and scores
-a respectable 0.8251–0.9916 once the candidate set is restricted. It is a statement about what the
+a respectable 0.8201–0.9916 once the candidate set is restricted. It is a statement about what the
 all-residue protocol measures. We note that other PTM benchmarks — MusiteDeep [31] and DeepMVP [29]
 among them — restrict negatives to the same amino acid and are **not** subject to this inflation; the
 finding applies specifically to all-residue token-classification evaluation.
@@ -351,7 +351,7 @@ distributed.
 compared with a residue-identity null predictor that sees only the amino-acid letter, and with
 AUROC restricted to modifiable residues. Red labels give the inflation, defined as the reported value
 minus the modifiable-residue value. The modifiable share of negatives, w, is shown above each group. The
-dotted line is chance.
+vertical axis starts at chance, 0.5.
 
 ### 3.2 Two evaluation label sets agree on 1–2% of positive sites
 
@@ -420,7 +420,8 @@ these rows is underpowered and supports no ordering.
 ![Figure 2](figures/Figure_2.pdf)
 
 **Figure 2.** Positive-site counts on identical rows under the two evaluation label sets, by
-agreement category (log scale). "Both +" counts sites both label sets call positive.
+agreement category (log scale). The percentage above each group is the Jaccard overlap of the
+two positive sets.
 
 ![Figure 3](figures/Figure_3.pdf)
 
@@ -979,3 +980,9 @@ https://doi.org/10.1021/acs.jproteome.6c00476.
 (41) Frey, A. M.; Sidgwick, F.; Porter, A.; Palmowski, P.; Trost, M. Recommendations for Quantitative
 Data-Independent Acquisition (DIA) Proteomics Using Controlled Quantitative Experiments (CQEs). *J.
 Proteome Res.* **2026**, *25* (11), 5817–5830. https://doi.org/10.1021/acs.jproteome.6c00328.
+
+---
+
+## For Table of Contents Only
+
+![TOC graphic](figures/TOC_graphic.pdf)

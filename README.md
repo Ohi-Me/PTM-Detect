@@ -17,14 +17,18 @@ the four did exactly that.
    separates exactly into a modifiable-residue term and an off-residue term. On one released model's
    own test set of 2,455,800 residues this reconstructs the reported value to 4 × 10⁻⁵. Because
    84–96% of the negatives are residues the modification cannot occupy, a predictor given nothing but
-   the amino-acid letter reaches mean AUROC 0.9482 against the trained model's 0.9857 — 96.2% of the
-   raw value and 92.3% of the margin above chance.
+   the amino-acid letter reaches mean AUROC 0.9482 against the trained model's 0.9851 — 96.3% of the
+   raw value and 92.4% of the margin above chance.
 2. **Disagreement between evaluation label sets, measured directly.** On identical rows, with
    predictions held completely fixed, two label sets agree on 1.6% and 1.0% of positive sites. The
    same unchanged predictions score 0.8651 under one annotation and 0.6290 under the other, and
    0.8520 against 0.3950 — below chance.
-3. **A cross-model exposure map.** For three of four targets, 94.3–95.2% of our test positives are
-   exact sites in the published training data of OmniK or DeepMVP.
+3. **A cross-model exposure map.** Exposure has to be counted two ways, and they differ. Counting a
+   test positive as exposed when its exact protein and position was a training positive for the same
+   modification in OmniK or DeepMVP gives 82.8% (acetyl_K), 87.2% (ubiquitin_K), 22.3% (methyl_K) and
+   68.8% (methyl_R). Counting it as exposed when the site appears in either training table at all,
+   whatever label it carries there, gives 95.2%, 94.5%, 94.3% and 73.5%. The gap is widest for
+   methyl_K, where most of those sites are present but unlabelled.
 4. **A reproducibility audit of released checkpoints.** One fails its own published benchmark; one
    distributes no weights at all.
 
@@ -40,7 +44,7 @@ each protein. Both claims are retracted in the paper rather than reported.
 | `idea/` | How the project was conceived, in the order it happened: the two pre-registrations written before the experiments, the model design note, the literature survey and the original planning document. Published unedited apart from two sections about computing administration, each replaced by a note saying so. |
 | `code/` | Every analysis script. |
 | `results/` | The result records behind every number in the paper. Large prediction arrays are on Zenodo. |
-| `figures/` | Figures 1 to 4 and the graphical abstract, as vector PDF and 600 dpi PNG. (`results/figures/` holds the same files, because that is where the plotting scripts write them.) |
+| `figures/` | Figures 1 to 4 and the graphical abstract, each as vector PDF and EPS with the fonts embedded and as a 600 dpi PNG, plus a 300 dpi TIF of the graphical abstract. (`results/figures/` holds the same files, because that is where the plotting scripts write them.) |
 | `manuscript/` | The manuscript and the Supporting Information, in Markdown. |
 | `docs/` | The complete experiment log, including every negative and inconclusive result, and the data deposit record. |
 
@@ -67,7 +71,7 @@ and without rerunning any external model**, because the saved predictions are in
 
 | Section | command | result file |
 |---|---|---|
-| §2.2 coverage, Table 1 | `python code/coverage_map.py` | `results/coverage/residue_coverage.parquet` |
+| §2.2 coverage, Table 1 | `python code/coverage_map.py <peptides.fasta> <proteome.fasta> <out.parquet> --exclude <ptm_peptides.txt>` | the per-residue coverage table. It is built from the public downloads rather than stored here, and the frozen copy used in the paper is in the Zenodo archive. |
 | §2.4 splits | `python code/build_dataset.py` | `candidates/candidates_<residue>.parquet` |
 | Table 2 counts | `python code/clustercount.py` | `results/audit/clustercount.json` |
 | §3.1 decomposition, Table 4 | `python code/compass_ctrl3.py` | `results/audit/gate1_protocol.json` |

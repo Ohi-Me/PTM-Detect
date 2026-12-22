@@ -1,15 +1,18 @@
 """Manuscript figures for the Journal of Proteome Research, as vector PDF.
 
-Artwork rules this script follows:
-  - Vector drawings should be supplied as EPS or PDF, with fonts embedded. Vector output avoids the
-    300/1000 dpi raster minimums entirely, so every figure here is PDF with Type 42 embedded fonts.
-  - Each figure is a SEPARATE file named Figure_1 ... Figure_4. The guide explicitly asks that
-    multiple graphs NOT be combined into one file, so no figure here has subpanels.
-  - Minimum widths: single column 1063 px and full page 2244 px at 300 dpi, i.e. about 90 mm and
-    190 mm. All figures are drawn at 190 mm (full page) so that 8 pt text stays legible.
-  - Text must not be disproportionately small; base font is 8 pt, never below 7 pt.
-  - Colours are chosen to stay distinguishable in greyscale and under common colour-vision
-    deficiencies, as the guide asks.
+Artwork rules this script follows, taken from the journal's own graphics specification:
+  - A double-column graphic must be between 300 and 504 points wide, that is between 4.167 and
+    7 inches. Every figure here is written at exactly 504 points, the maximum, so that none is
+    rescaled on the way into the page and the type keeps the size set below.
+  - The maximum depth is 660 points (9.167 inches) including the caption. All figures here are far
+    below that.
+  - Lettering must be no smaller than 4.5 points in the final printed format, and lines no thinner
+    than 0.5 point. The smallest type used here is 6.3 points and the thinnest rule 0.5 point.
+  - A sans-serif face is asked for. DejaVu Sans is used throughout and embedded as TrueType.
+  - Vector drawings may be supplied as EPS or PDF with fonts embedded, which avoids the raster
+    resolution minimums entirely. Each figure is written as PDF, and as a 600 dpi PNG for drafting.
+  - Each figure is a SEPARATE file named Figure_1 ... Figure_4, with no subpanels.
+  - Colours stay distinguishable in greyscale and under common colour-vision deficiencies.
 
 Usage: figures.py <audit_dir> <out_dir>
 """
@@ -17,20 +20,20 @@ import sys, os, json
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
+from matplotlib.transforms import Bbox
 import numpy as np
 
 AUD, OUT = sys.argv[1:3]
 os.makedirs(OUT, exist_ok=True)
 
 MM = 1 / 25.4
-FULL = 190 * MM          # full page width in inches
+FULL = 504 / 72.0        # 504 pt, the widest a double-column graphic may be
 plt.rcParams.update({
     'font.size': 8, 'axes.labelsize': 8, 'axes.titlesize': 9,
     'xtick.labelsize': 7.5, 'ytick.labelsize': 7.5, 'legend.fontsize': 7.5,
     'font.family': 'sans-serif', 'font.sans-serif': ['DejaVu Sans'],
     'axes.spines.top': False, 'axes.spines.right': False,
     'pdf.fonttype': 42, 'ps.fonttype': 42,      # embed fonts as TrueType, not Type 3
-    'savefig.bbox': 'tight', 'savefig.pad_inches': 0.02,
 })
 # greyscale-safe, CVD-safe
 C_REPORTED = '#1b3a5c'   # dark navy
@@ -41,12 +44,31 @@ C_THEIRS   = '#e8a33d'   # amber
 GREY       = '#6e6e6e'
 
 
-def save(fig, name):
+def save(fig, name, target_w=FULL, max_h=660 / 72.0, pad=0.02):
+    """Write the figure at exactly `target_w` inches wide.
+
+    Cropping to the drawn content and then setting an exact width are done in one step. The tight
+    bounding box of everything drawn is measured first; if the content is wider than the target the
+    whole figure is scaled down until it fits, which moves the drawing closer together but leaves
+    every type size in points untouched. The box is then widened symmetrically to the target, so the
+    saved page is exactly the requested width with the drawing centred and nothing clipped.
+    """
+    fig.canvas.draw()
+    bb = fig.get_tightbbox(fig.canvas.get_renderer())
+    if bb.width > target_w or bb.height + 2 * pad > max_h:
+        s = min(target_w / bb.width, (max_h - 2 * pad) / bb.height)
+        w, h = fig.get_size_inches()
+        fig.set_size_inches(w * s, h * s)
+        fig.canvas.draw()
+        bb = fig.get_tightbbox(fig.canvas.get_renderer())
+    dx = (target_w - bb.width) / 2.0
+    box = Bbox.from_extents(bb.x0 - dx, bb.y0 - pad, bb.x1 + dx, bb.y1 + pad)
     p = os.path.join(OUT, name + '.pdf')
-    fig.savefig(p)
-    fig.savefig(os.path.join(OUT, name + '.png'), dpi=600)
+    fig.savefig(p, bbox_inches=box)
+    fig.savefig(os.path.join(OUT, name + '.eps'), bbox_inches=box)   # vector, fonts embedded
+    fig.savefig(os.path.join(OUT, name + '.png'), dpi=600, bbox_inches=box)
     plt.close(fig)
-    print('wrote', p, flush=True)
+    print('wrote %s  %.1f x %.1f pt' % (p, box.width * 72, box.height * 72), flush=True)
 
 
 # ---------------------------------------------------------------- Figure 1
@@ -99,12 +121,15 @@ for bars in (b1, b2, b3):
         h = r.get_height()
         ax.text(r.get_x() + r.get_width() / 2, max(h, 0.6) * 1.12, f'{int(h)}',
                 ha='center', fontsize=6.8)
+ax.set_yscale('log')
+ax.set_ylim(0.3, 9000)
+# The overlap figure is the point of the panel, so it goes in the clear band above the bars
+# rather than across them, where dark red on a dark bar would be hard to read.
 for i, t in enumerate(order):
     tot = both[i] + th[i] + ou[i]
     j = (both[i] / tot * 100) if tot else 0.0
-    ax.text(i, 0.33, f'overlap {j:.1f}%', ha='center', fontsize=7, color='#8a2b36')
-ax.set_yscale('log')
-ax.set_ylim(0.3, 4000)
+    ax.text(i, 3400, f'overlap {j:.1f}%', ha='center', va='center',
+            fontsize=7, color='#8a2b36', fontweight='bold')
 ax.set_xticks(x); ax.set_xticklabels([lab[t] for t in order])
 ax.set_ylabel('Positive sites (log scale)')
 ax.legend(loc='upper center', frameon=False, ncol=3, bbox_to_anchor=(0.5, -0.11))
@@ -144,7 +169,9 @@ ax.bar(x - w / 2, ours_v, w, yerr=err, capsize=2.2, label='Our model',
 ax.bar(x + w / 2, their_v, w, yerr=err_t, capsize=2.2, label='COMPASS-PTM',
        color=C_THEIRS, error_kw=dict(lw=0.7, ecolor=GREY))
 ax.axhline(0.5, color=GREY, lw=0.8, ls=':')
-ax.text(x[-1] + 0.45, 0.515, 'chance', fontsize=7, color=GREY, ha='right')
+# Label the chance line in the empty corridor between the two target groups, where no bar or
+# error bar can reach it.
+ax.text((x[1] + x[2]) / 2, 0.515, 'chance', fontsize=7, color=GREY, ha='center')
 ax.set_xticks(x)
 ax.set_xticklabels(['our\nlabels', 'their\nlabels'] * len(pairs))
 for i, t in enumerate(pairs):
@@ -181,10 +208,10 @@ ax.plot(x, [V2[t] for t in order], 'D', ms=5, color=C_NULL, zorder=6,
         label='OmniK or DeepMVP: training positive, same PTM')
 for i, t in enumerate(order):
     # Place the filled diamond's value above it, unless a bar top or the open diamond sits just
-    # above (methyl-R: 73.5 against 68.8), in which case put it beside the marker, where the two
-    # short bars leave the space clear.
+    # above (ubiquitin-K: 94.5 against 87.2; methyl-R: 73.5 against 68.8), in which case put it
+    # beside the marker, where the two short bars leave the space clear.
     near = [g2[t][k] * 100 for k, _ in keys] + [V2any[t]]
-    clash = any(0 <= v - V2[t] <= 7 for v in near)
+    clash = any(0 <= v - V2[t] <= 9 for v in near)
     if clash:
         ax.text(i - 0.10, V2[t], f'{V2[t]:.1f}', ha='right', va='center',
                 fontsize=7, color='#8a2b36', fontweight='bold')
