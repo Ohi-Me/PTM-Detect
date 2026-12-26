@@ -11,7 +11,7 @@ Artwork rules this script follows, taken from the journal's own graphics specifi
   - A sans-serif face is asked for. DejaVu Sans is used throughout and embedded as TrueType.
   - Vector drawings may be supplied as EPS or PDF with fonts embedded, which avoids the raster
     resolution minimums entirely. Each figure is written as PDF, and as a 600 dpi PNG for drafting.
-  - Each figure is a SEPARATE file named Figure_1 ... Figure_4, with no subpanels.
+  - Each figure is a SEPARATE file named Figure_2 ... Figure_5 (Figure_1 is drawn by workflow.py), with no subpanels.
   - Colours stay distinguishable in greyscale and under common colour-vision deficiencies.
 
 Usage: figures.py <audit_dir> <out_dir>
@@ -100,7 +100,7 @@ ax.set_ylabel('AUROC  (0.5 = chance)')
 ax.set_ylim(0.5, 1.125)
 ax.set_yticks([0.5, 0.6, 0.7, 0.8, 0.9, 1.0])
 ax.legend(loc='lower left', frameon=False, ncol=3, bbox_to_anchor=(0.0, -0.46))
-save(fig, 'Figure_1')
+save(fig, 'Figure_2')
 
 # ---------------------------------------------------------------- Figure 2
 g4 = json.load(open(os.path.join(AUD, 'gate4_symmetric.json')))
@@ -133,7 +133,7 @@ for i, t in enumerate(order):
 ax.set_xticks(x); ax.set_xticklabels([lab[t] for t in order])
 ax.set_ylabel('Positive sites (log scale)')
 ax.legend(loc='upper center', frameon=False, ncol=3, bbox_to_anchor=(0.5, -0.11))
-save(fig, 'Figure_2')
+save(fig, 'Figure_3')
 
 # ---------------------------------------------------------------- Figure 3
 pairs = [t for t in order if 'under_their_labels' in g4[t]]
@@ -180,7 +180,7 @@ for i, t in enumerate(pairs):
 ax.set_ylabel('AUROC on identical rows')
 ax.set_ylim(0.3, 1.0)
 ax.legend(loc='upper center', frameon=False, ncol=2, bbox_to_anchor=(0.5, -0.14))
-save(fig, 'Figure_3')
+save(fig, 'Figure_4')
 
 # ---------------------------------------------------------------- Figure 4
 g2 = json.load(open(os.path.join(AUD, 'gate2_compass_seen.json')))['per_target']
@@ -222,5 +222,5 @@ ax.set_xticks(x); ax.set_xticklabels([lab[t] for t in order])
 ax.set_ylabel('Test positives already seen in training (%)')
 ax.set_ylim(0, 108)
 ax.legend(loc='upper center', frameon=False, ncol=2, bbox_to_anchor=(0.5, -0.12))
-save(fig, 'Figure_4')
+save(fig, 'Figure_5')
 print('ALL FIGURES WRITTEN', flush=True)

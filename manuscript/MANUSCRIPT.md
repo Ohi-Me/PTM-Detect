@@ -5,7 +5,7 @@
 ^a^ Centre for Artificial Intelligence, Dr. B. R. Ambedkar National Institute of Technology
 Jalandhar, Jalandhar, 144008, Punjab, India
 
-^∗^ Corresponding author. E-mail: therohitkumar.build@gmail.com
+^∗^ Corresponding author. E-mail: therohitkumar.buildgmail.com
 
 ## Abstract
 
@@ -96,6 +96,19 @@ We also report, in full, the architecture experiments behind the final design: a
 ---
 
 ## 2. Experimental Section
+
+Figure 1 summarises the five stages, from the released builds to the four controls. Each stage is
+set out in the subsection named on it.
+
+![Figure 1](figures/Figure_1.pdf)
+
+**Figure 1.** The five stages of the study. *Collect:* the three released sources, with their build
+numbers and the frozen reference release. *Map:* peptides placed in the reference by exact substring
+match, counted for each residue as covering it, ending at it or spanning it, and checked against the
+cleavage pattern a tryptic corpus gives. *Define:* the observability features, the candidate set and
+the four target modifications. *Split:* protein clusters at 30% sequence identity, each assigned
+whole to training, validation or test by a salted hash. *Control:* the four controls of §3.1 to
+§3.4.
 
 ### 2.1 Mass spectrometry data and reference proteome
 
@@ -314,7 +327,7 @@ reported AUROC to 1–4×10⁻⁵ on six heads, and the one head with a residual
 the condition the identity requires. **And the effect is predictable without the model**: AUROC_off is
 0.998–1.000 for every head (separating residues that cannot carry the PTM is trivial) and w is only
 0.042–0.159, so 84–96% of the negatives are off-residue. Both factors are properties of the
-evaluation set and the amino-acid alphabet. Figure 1 shows the three quantities side by side.
+evaluation set and the amino-acid alphabet. Figure 2 shows the three quantities side by side.
 
 COMPASS-PTM's network passes its own control emphatically, scoring 0.8201–0.9916 once the candidate set is restricted to residues that can carry the modification. It is a statement about what the
 all-residue protocol measures. We note that other PTM benchmarks — MusiteDeep [31] and DeepMVP [29]
@@ -333,9 +346,9 @@ residue composition, without access to its weights** — including methods whose
 distributed.
 
 
-![Figure 1](figures/Figure_1.pdf)
+![Figure 2](figures/Figure_2.pdf)
 
-**Figure 1.** Reported all-residue AUROC on COMPASS-PTM's own test set (2,455,800 residues),
+**Figure 2.** Reported all-residue AUROC on COMPASS-PTM's own test set (2,455,800 residues),
 compared with a residue-identity null predictor that sees only the amino-acid letter, and with
 AUROC restricted to modifiable residues. Red labels give the inflation, defined as the reported value
 minus the modifiable-residue value. The modifiable share of negatives, w, is shown above each group. The
@@ -374,7 +387,7 @@ versus 0.91% (ubiquitin_K).
 
 Our model falls from 0.8651 to 0.6290 and from 0.8520 to 0.3950 on the same rows with the same
 predictions. **On the other project's ubiquitination labels the same predictions score 0.3950** (upper interval bound 0.4783), ranking their positives low — consistent with their annotation drawing on evidence outside our MS corpus. Paired differences include zero on both
-targets (Figure 3). Figure 2 gives the underlying agreement counts. methyl_K and methyl_R fell below a 20-positive power floor fixed in advance and were not
+targets (Figure 4). Figure 3 gives the underlying agreement counts. methyl_K and methyl_R fell below a 20-positive power floor fixed in advance and were not
 scored.
 
 **What the disagreement measures.** This experiment measures the distance between two annotations; which of them sits closer to the biology is a separate question. Our annotation rests on a mass-spectrometry corpus and inherits its coverage and its
@@ -400,15 +413,15 @@ for ubiquitin_K, with 44, from −0.19 to +0.03. Both are wide enough to contain
 Counting shared positives needs no model, so the overlap estimates stand. The ranking comparison on these rows awaits a larger positive set.
 
 
-![Figure 2](figures/Figure_2.pdf)
+![Figure 3](figures/Figure_3.pdf)
 
-**Figure 2.** Positive-site counts on identical rows under the two evaluation label sets, by
+**Figure 3.** Positive-site counts on identical rows under the two evaluation label sets, by
 agreement category (log scale). The percentage above each group is the Jaccard overlap of the
 two positive sets.
 
-![Figure 3](figures/Figure_3.pdf)
+![Figure 4](figures/Figure_4.pdf)
 
-**Figure 3.** AUROC of our model and of COMPASS-PTM on exactly the same rows, scored first under our
+**Figure 4.** AUROC of our model and of COMPASS-PTM on exactly the same rows, scored first under our
 labels and then under theirs, with predictions unchanged. Error bars are 95% paired cluster-bootstrap
 intervals where computed. The dotted line is chance.
 
@@ -446,12 +459,12 @@ protein for 86% of our positives and the exact peptide for 71–77%, and still s
 them. Subtracting the second column from the third gives a strict lower bound: **at least 63.7–67.0%
 of our test positives lie inside a peptide it trained on, at a position its labels left unmarked.**
 Those positions received no positive supervision during training. Whether the objective treated them as confirmed negatives depends on the loss; what the labels establish is that these positions carried no positive supervision. §3.2 measures the same quantity
-directly at 98.4–99.0%. Figure 4 shows the four exposure levels.
+directly at 98.4–99.0%. Figure 5 shows the four exposure levels.
 
 
-![Figure 4](figures/Figure_4.pdf)
+![Figure 5](figures/Figure_5.pdf)
 
-**Figure 4.** Share of our test positives that COMPASS-PTM had already seen in training, at four
+**Figure 5.** Share of our test positives that COMPASS-PTM had already seen in training, at four
 nested levels of exposure: the exact site for the same PTM, the site labelled for any PTM, any
 position inside a training peptide, and the protein seen at all. Filled diamonds mark the share of the same
 positives that were training positives for the same modification in OmniK or DeepMVP, pooled; open
@@ -687,7 +700,7 @@ checkpoint identifiers for every external resource are given in §2.1 and §2.5.
 
 **Rohit Kumar** — Centre for Artificial Intelligence, Dr. B. R. Ambedkar National Institute of
 Technology Jalandhar, Jalandhar 144008, Punjab, India; ORCID 0009-0004-7936-9683;
-E-mail: therohitkumar.build@gmail.com
+E-mail: therohitkumar.buildgmail.com
 
 ### Authors
 
