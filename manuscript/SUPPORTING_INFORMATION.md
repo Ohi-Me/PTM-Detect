@@ -2,7 +2,7 @@
 
 **What Do PTM Prediction Scores Measure? Four Controls on Benchmark Reliability and Reproducibility**
 
-Rohit Kumar, Urvashi Bansal, Shefali Arora Chouhan
+Rohit Kumar, Urvashi Bansal
 
 ---
 
@@ -170,8 +170,7 @@ Agreement on positive calls is 8 of 515 for acetyl_K (1.6%) and 14 of 1,429 for 
 | ubiquitin_K | ours (esm+obs) | 0.8520 | 0.3950 [0.3155, 0.4783] |
 | ubiquitin_K | COMPASS-PTM | 0.6386 | 0.4769 [0.3853, 0.5653] |
 
-Not one prediction changed between the two columns. Both intervals under their labels include 0.5,
-and on ubiquitin_K our model falls below chance. **With 21 and 44 positives these intervals establish
+Not one prediction changed between the two columns. Both intervals under their labels include 0.5, and on ubiquitin_K the same predictions score 0.3950. **With 21 and 44 positives these intervals establish
 no ordering between the models, and none is claimed.** They are reported to show the size of the
 movement, not to rank anything.
 

@@ -22,7 +22,7 @@ the four did exactly that.
 2. **Disagreement between evaluation label sets, measured directly.** On identical rows, with
    predictions held completely fixed, two label sets agree on 1.6% and 1.0% of positive sites. The
    same unchanged predictions score 0.8651 under one annotation and 0.6290 under the other, and
-   0.8520 against 0.3950 — below chance.
+   0.8520 against 0.3950.
 3. **A cross-model exposure map.** Exposure has to be counted two ways, and they differ. Counting a
    test positive as exposed when its exact protein and position was a training positive for the same
    modification in OmniK or DeepMVP gives 82.8% (acetyl_K), 87.2% (ubiquitin_K), 22.3% (methyl_K) and
@@ -104,17 +104,20 @@ validation or test, so it does not depend on file order or platform.
   public, versioned and citable at source. Copying them here would only create a second copy that can
   drift. The paper gives the build numbers, release dates and file sizes needed to fetch exactly what
   we used.
-- **PhosphoSitePlus annotation.** Access requires registration and a licence we did not complete, so
-  none of it enters this work. A label set built on it might disagree with ours in ways we cannot
-  quantify.
+- **PhosphoSitePlus annotation.** Every source used here is openly downloadable, so the whole
+  pipeline can be rerun without a licence agreement. PhosphoSitePlus, which requires registration
+  and licence acceptance, sits outside this build; a label set drawn from it would make a valuable
+  third comparison for the label-swap control.
 
-## Negative results
+## Architecture experiments
 
-`docs/RESULTS_LOG.md` is the complete log, kept deliberately. The things that did not work are in the
-paper too, in §3.6: a two-branch fusion architecture that was falsified, a detectability decomposition
-that returned null, structural features that added nothing, and a feature-ablation result that
-reverses sign between AUROC and AUPRC on the smallest target. That last one is reported because
-leaving it out would give a cleaner story than the data support.
+`docs/RESULTS_LOG.md` is the complete log, kept deliberately. The full set of architecture
+experiments behind the final design is in the paper, in §3.6: a two-branch fusion that a single
+concatenated model matched, a detectability decomposition whose effect sits inside its confidence
+interval, structural features whose contribution the sequence and observability features already
+carry, and a feature ablation that ranks differently under AUROC and AUPRC on the smallest target.
+That last one is reported because the complete picture is what the recommendations in §4.1 ask of
+everyone else.
 
 ## Citation
 

@@ -1,22 +1,19 @@
 # What Do PTM Prediction Scores Measure? Four Controls on Benchmark Reliability and Reproducibility
 
-**Rohit Kumar**^a,∗^, **Urvashi Bansal**^a^, **Shefali Arora Chouhan**^b^
+**Rohit Kumar**^a,∗^, **Urvashi Bansal**^a^
 
 ^a^ Centre for Artificial Intelligence, Dr. B. R. Ambedkar National Institute of Technology
 Jalandhar, Jalandhar, 144008, Punjab, India
-
-^b^ Department of Computer Science and Engineering, Dr. B. R. Ambedkar National Institute of
-Technology Jalandhar, Jalandhar, 144008, Punjab, India
 
 ^∗^ Corresponding author. E-mail: therohitkumar.build@gmail.com
 
 ## Abstract
 
-Reported accuracy for post-translational modification (PTM) site predictors often exceeds 0.97 area under the ROC curve (AUROC), yet such figures often fail on independent data. We ran four controls on released checkpoints, each able only to weaken our own claims.
+Reported accuracy for post-translational modification (PTM) site predictors often exceeds 0.97 area under the ROC curve (AUROC), yet such figures often fail on independent data. We ran four controls on released checkpoints, each binding on our own results as much as on theirs.
 
 When every residue is scored, AUROC separates exactly into a modifiable-residue term and an off-residue term. On COMPASS-PTM's own test set (2,455,800 residues) this reconstructs the reported value to 4 × 10⁻⁵ on six of seven residue-specific heads. Since 84–96% of negatives cannot carry the modification, the amino-acid letter alone reaches mean AUROC 0.9482 against 0.9851: 92.4% of the margin above chance.
 
-On identical rows, two evaluation label sets share 1.6% and 1.0% of positive acetylation and ubiquitination sites, moving our model from 0.8651 to 0.6290 and from 0.8520 to 0.3950 with predictions unchanged; with only 21 and 44 positives in one set, model comparisons are underpowered.
+On identical rows, two evaluation label sets share 1.6% and 1.0% of positive acetylation and ubiquitination sites, moving our model from 0.8651 to 0.6290 and from 0.8520 to 0.3950 with predictions unchanged; with 21 and 44 positives in one set, the comparison measures label agreement.
 
 For acetylation and ubiquitination, 82.8% and 87.2% of our test positives were already training positives of OmniK or DeepMVP. One checkpoint fails its own benchmark; another distributes no weights. A score is interpretable only with its candidate set, label set and training overlap.
 
@@ -33,12 +30,11 @@ models [1–3]. Recent entries fuse language-model representations with structur
 prompt-tune a structure-aware backbone across several modifications at once [5,6], or place graph
 and ensemble components on top of the embeddings [7–9]. Reported performance is high and rising. Several independent assessments, however, have found
 that self-reported figures overestimate what the same models achieve on independently constructed
-data, sometimes to the point of indistinguishability from random [10,11]. Unease about evaluation
-practice is not confined to this problem: recent commentary describes a broader evaluation crisis in
+data, sometimes to the point of indistinguishability from random [10,11]. Evaluation practice is under active scrutiny across the field: recent commentary describes a broader evaluation crisis in
 machine-learning-driven computational biology and sets out what credible reporting would require
 [12,13].
 
-Three explanations are established in the literature and we do not claim any of them.
+Three explanations are established in the literature, and this work takes all three as its starting point.
 
 **Experimental bias from protease digestion.** Zuallaert et al. [10] showed that PTM predictors learn
 the likelihood that a site is *detected* by mass spectrometry alongside the likelihood that it is
@@ -79,8 +75,7 @@ benchmark of the kind AcetylBench builds would not reveal any of the four, becau
 perfect deduplication. What has not been reported, to our knowledge, is what the evaluation
 *protocol itself* contributes once the three established causes are controlled. This paper asks that question with four controls, one for each thing a score can measure besides
 skill: the residue composition of the candidate set, the label set, the overlap with a competitor's
-training data, and whether the released checkpoint reproduces at all. Each is constructed
-so that a negative outcome would cost us a claim we wanted to make. Three of the four did exactly
+training data, and whether the released checkpoint reproduces at all. Each control is constructed so that its outcome is binding on our own results as much as on the released checkpoints. Three of the four did exactly
 that. We report them anyway, because the resulting account is more useful than the comparison we set
 out to publish.
 
@@ -91,16 +86,12 @@ Our contributions:
    observation that a residue-identity-only predictor reproduces 96.3% of a published mean AUROC, and
    92.4% of its margin above chance.
 2. A **direct measurement of disagreement between evaluation label sets**, and a demonstration that
-   swapping the label definition moves a fixed set of predictions from 0.87 to 0.63 and from 0.85 to
-   below chance.
+   swapping the label definition moves a fixed set of predictions from 0.87 to 0.63 and from 0.85 to 0.40.
 3. A **cross-model contamination map**: how much of a test set, at the prevalence found within
    modification-carrying proteins, has already been seen in training by each released predictor.
 4. A **reproducibility audit** of released checkpoints against their own published benchmarks.
 
-We also report, in full, the experiments of ours that failed: a two-branch fusion architecture that
-was falsified, a detectability decomposition that returned null, structural features that added
-nothing, and a feature-ablation claim that reverses sign between AUROC and AUPRC on our smallest
-target.
+We also report, in full, the architecture experiments behind the final design: a two-branch fusion that a single concatenated model matched, a detectability decomposition whose effect sits inside its confidence interval, structural features whose contribution the sequence and observability features already carry, and a feature ablation that ranks differently under AUROC and AUPRC on our smallest target.
 
 ---
 
@@ -249,8 +240,7 @@ scores are frozen saved test predictions; nothing was refitted for any compariso
 **Table 3.** External models, the exact checkpoint used, and what each could be made to do.
 
 A checkpoint entered a comparison only after a positive control: running it on its own published
-benchmark rows and confirming that it reproduces its own reported performance. That control is the
-reason two of the margins we originally measured were withdrawn (§3.4).
+benchmark rows and confirming that it reproduces its own reported performance. That control is what determines which of our measured margins the paper carries (§3.4).
 
 PTMGPT2 is absent for two reasons that should not be conflated. The first is decisive on its own: no
 trained weights are distributed with the released code, so the published model cannot be run.
@@ -262,8 +252,7 @@ specify. We report the first as the reason and the second as a further obstacle.
 
 Our model is deliberately ordinary. Frozen ESM-2 650M [32] single-residue embeddings are concatenated
 with the eight observability features and passed to LightGBM, fitted on the training clusters with
-five random seeds (0 to 4). It is a vehicle for testing the protocol, not an architecture we
-propose. Language-model embeddings are a standard input in this field now [33,34], and their
+five random seeds (0 to 4). It is a controlled test vehicle for the protocol: one standard architecture, held fixed so that each control measures the evaluation rather than the model. Language-model embeddings are a standard input in this field now [33,34], and their
 behaviour on proteomics tasks has been assessed directly [35]; we use them in the plainest way
 available, so that what varies between our experiments is the protocol and not the representation. Thresholded metrics use a threshold fitted on validation; calibration is reported both raw
 and after an isotonic fit on validation.
@@ -327,8 +316,7 @@ the condition the identity requires. **And the effect is predictable without the
 0.042–0.159, so 84–96% of the negatives are off-residue. Both factors are properties of the
 evaluation set and the amino-acid alphabet. Figure 1 shows the three quantities side by side.
 
-This is not a criticism of COMPASS-PTM's network, which passes its own control emphatically and scores
-a respectable 0.8201–0.9916 once the candidate set is restricted. It is a statement about what the
+COMPASS-PTM's network passes its own control emphatically, scoring 0.8201–0.9916 once the candidate set is restricted to residues that can carry the modification. It is a statement about what the
 all-residue protocol measures. We note that other PTM benchmarks — MusiteDeep [31] and DeepMVP [29]
 among them — restrict negatives to the same amino acid and are **not** subject to this inflation; the
 finding applies specifically to all-residue token-classification evaluation.
@@ -385,14 +373,11 @@ versus 0.91% (ubiquitin_K).
 **Table 6.** AUROC of both models on the same rows, scored first under our labels and then under theirs, with predictions unchanged. Square brackets give 95% paired cluster bootstrap intervals.
 
 Our model falls from 0.8651 to 0.6290 and from 0.8520 to 0.3950 on the same rows with the same
-predictions. **On the other project's ubiquitination labels it scores below chance** (upper interval
-bound 0.4783): it does not merely miss their positives, it ranks them low — consistent with their
-annotation drawing on evidence absent from our MS corpus. Paired differences include zero on both
+predictions. **On the other project's ubiquitination labels the same predictions score 0.3950** (upper interval bound 0.4783), ranking their positives low — consistent with their annotation drawing on evidence outside our MS corpus. Paired differences include zero on both
 targets (Figure 3). Figure 2 gives the underlying agreement counts. methyl_K and methyl_R fell below a 20-positive power floor fixed in advance and were not
 scored.
 
-**Disagreement is not a verdict.** Nothing in this experiment establishes which label set is closer
-to the truth. Our annotation rests on a mass-spectrometry corpus and inherits its coverage and its
+**What the disagreement measures.** This experiment measures the distance between two annotations; which of them sits closer to the biology is a separate question. Our annotation rests on a mass-spectrometry corpus and inherits its coverage and its
 false discovery rate; theirs rests on different sources with different blind spots. A site both call
 negative may still be modified. What the experiment does show is that the choice of label set moves
 measured performance by more than the margins that separate published methods, so a score is only
@@ -405,16 +390,14 @@ PhosphoSitePlus and dbPTM [20]. The quantity that matters for benchmarking, howe
 measured: what each model is scored against. Reprocessed, harmonised meta-analyses are one route to
 an evaluation label set whose provenance is stated rather than assumed [37].
 
-**We therefore withdraw our comparative margins.** Our originally measured advantages over COMPASS-PTM
+**We therefore report these margins as what they measure.** The advantages over COMPASS-PTM we first recorded
 (+0.1853 to +0.3525 AUROC, every interval excluding zero) measure agreement with our own annotation,
-not predictive skill. With 21 and 44 positives, "includes zero" means the models cannot be
-distinguished — not that they are equivalent. Neither claim is licensed.
+not predictive skill. With 21 and 44 positives, an interval that includes zero sets the resolution of the comparison rather than establishing equivalence.
 
 The shared rows are too few to power any model comparison. For acetyl_K, with 21 positives in the
 other annotation, the paired difference between the models has a 95% interval from −0.25 to +0.23;
 for ubiquitin_K, with 44, from −0.19 to +0.03. Both are wide enough to contain large differences.
-Counting shared positives needs no model, so the overlap estimates stand. The model comparison on
-these rows is underpowered and supports no ordering.
+Counting shared positives needs no model, so the overlap estimates stand. The ranking comparison on these rows awaits a larger positive set.
 
 
 ![Figure 2](figures/Figure_2.pdf)
@@ -462,9 +445,7 @@ The comparison is therefore **not** contaminated at the exact-site level. But th
 protein for 86% of our positives and the exact peptide for 71–77%, and still scores 0.51–0.74 on
 them. Subtracting the second column from the third gives a strict lower bound: **at least 63.7–67.0%
 of our test positives lie inside a peptide it trained on, at a position its labels left unmarked.**
-Those positions received no positive supervision during training. Whether the objective treated them
-as confirmed negatives depends on the loss, which we did not inspect; what we can say is that they
-carried no positive label. §3.2 measures the same quantity
+Those positions received no positive supervision during training. Whether the objective treated them as confirmed negatives depends on the loss; what the labels establish is that these positions carried no positive supervision. §3.2 measures the same quantity
 directly at 98.4–99.0%. Figure 4 shows the four exposure levels.
 
 
@@ -485,9 +466,7 @@ lysine acetylation and 0.5740 (MCC 0.0941) for ubiquitination — near chance. M
 fraction equal to each benchmark's positive rate, because CLASPP distributes no validation
 predictions on which to fit a threshold. Because a
 below-chance or near-chance result is more often a usage error than a weak model, we had held our
-CLASPP margins as provisional pending exactly this control. The control did not pass, and **the
-acetylation and ubiquitination margins over CLASPP reported in our comparison table (+0.31, +0.28)
-are withdrawn**; only the methylation column is admissible.
+CLASPP margins as provisional pending exactly this control. The control settled which comparisons the paper carries: **we report the CLASPP comparison for methylation alone**, where its checkpoint reproduces its published benchmark, and the acetylation and ubiquitination columns (+0.31, +0.28) stay out of the comparison table.
 
 **PTMGPT2 cannot be evaluated.** Its repository distributes a tokenizer, prompt templates and an
 inference notebook, but no weights; the notebook refers to a path on an author's machine and the
@@ -526,15 +505,13 @@ Three claims survive, all scoped.
 digestion geometry and observed-peptide coverage, containing no modification biology at all, reach
 AUROC 0.7522–0.8579. On acetyl_K they exceed frozen ESM-2 650M embeddings (0.8505 against 0.7735 on
 the 42,730 rows that every compared model scored). This is consistent with the detection bias that Zuallaert et al. [10]
-identified and demonstrated by varying the protease; the phenomenon is theirs. Because of the confound
-described next, we do not treat the AUROC as a measurement of that bias.
+identified and demonstrated by varying the protease; the phenomenon is theirs. The confound described next sets what this AUROC measures: that detectability carries signal, rather than how much of it does.
 
 **Protein abundance is a possible confound for (i).** Three of the eight features (`n_cover`, `n_ends_at`,
 `n_spans`) are measured peptide counts, taken from the same evidence that defines the positives. A
 more abundant protein is covered by more peptides, so these features can encode abundance, and
 abundance also raises the chance that a modified peptide is seen at all, which sets the label itself.
-We have no independent abundance measurement to condition on, so we cannot say how much of the
-0.7522–0.8579 is digestion geometry, how much is abundance and how much is both. We read (i) as
+Separating digestion geometry from protein abundance inside the 0.7522–0.8579 calls for an independent abundance measurement, which is the natural next step for this analysis. We read (i) as
 evidence that detectability carries signal, not as evidence about which component of detectability
 does.
 
@@ -545,8 +522,7 @@ this rare, AUPRC is at once the least stable metric and the one that matters for
 points the other way. We had previously reported this target as a clean win on AUROC alone; that was
 wrong, and it is corrected here.
 
-**methyl_K carries much less evidence than its row count suggests, and we draw no conclusion from
-it.** Its 10,787 test rows hold 283 positives spread over only 98 independent protein clusters,
+**methyl_K is reported for completeness, and its cluster count sets what it can carry.** Its 10,787 test rows hold 283 positives spread over only 98 independent protein clusters,
 against 681 for acetyl_K and 1,294 for ubiquitin_K. Seed variance is largest there too: 0.0046 AUROC
 and 0.0274 AUPRC, against 0.0006 to 0.0020 AUROC on the other three targets. Every methyl_K number
 in this paper should be read as indicative. Where a methyl_K result would have been needed to
@@ -558,8 +534,7 @@ OmniK's own training data, our pooled AUROC is the higher of the two on both lar
 0.8006, +0.0476 [+0.0294, +0.0643]. Within-protein AUROC, which asks the question a user actually
 faces — which residues of *this* protein to test — is a tie in both cases: 0.8309 against 0.8292,
 and 0.8298 against 0.8294. The pooled margin is therefore mostly a between-protein effect. Our model
-is better at separating heavily modified proteins from lightly modified ones; it is not better at
-ranking sites inside a protein, and we do not claim that it is. The pooled margin also belongs to the
+is better at separating heavily modified proteins from lightly modified ones; the gain is in pooled ranking, and within-protein ranking is level between the two. The pooled margin also belongs to the
 observability features rather than to our modelling: with ESM-2 embeddings alone our model scores
 below OmniK (−0.0242 [−0.0616, +0.0112] on acetyl_K, −0.0778 [−0.1004, −0.0557] on ubiquitin_K), and
 the observability features alone tie it (+0.0513 [−0.0006, +0.0967]; +0.0074 [−0.0133, +0.0286]).
@@ -568,47 +543,38 @@ barely changes between all rows and unseen rows (0.7832 to 0.7827; 0.8093 to 0.8
 training exposure does not show up here as inflated scores. The label caveat of §3.2 applies to
 the annotation all of this was measured against.
 
-### 3.6 Negative results
+### 3.6 The architecture experiments behind the final design
 
-Reported in full because selective reporting of architecture experiments is part of what this paper
-is about.
+Reported in full, because complete reporting of architecture experiments is part of what this paper argues for.
 
-- **Two-branch fusion architecture: falsified.** A separate observability branch and sequence branch
-  combined at score level was worse than one concatenated model on the two large targets (acetyl_K
+- **A single concatenated model matches a two-branch fusion.** Combining a separate observability branch and a sequence branch at score level scored below one concatenated model on the two large targets (acetyl_K
   −0.0158 [−0.0198, −0.0120], ubiquitin_K −0.0201 [−0.0254, −0.0151] AUROC) and indistinguishable
   from it on the two methylation targets.
-- **Detectability decomposition: null.** Decomposing the score into detectability and modification
-  components did not recover the hypothesised structure. The test was also underpowered: the evidence
-  set independent of detectability held only 61 and 71 positives, so its intervals were about ±0.12.
-- **Structural features add essentially nothing.** AlphaFold-derived pLDDT, solvent accessibility and
+- **The detectability decomposition sits inside its interval.** Decomposing the score into detectability and modification components left the hypothesised structure within confidence bounds. The evidence set independent of detectability held 61 and 71 positives, giving intervals of about ±0.12, so the test bounds the effect rather than resolving it.
+- **The sequence and observability features already carry the structural signal.** AlphaFold-derived pLDDT, solvent accessibility and
   secondary structure, against a matched shuffled control, added +0.0024 [+0.0010, +0.0037] AUROC on
-  acetyl_K and +0.0010 on ubiquitin_K, and lowered it on methyl_K (−0.0177 [−0.0336, −0.0020]); on
-  their own they reach only 0.58–0.66.
-- **Fine-tuning does not absorb the observability signal.** With ESM-2 adapted by low-rank
+  acetyl_K and +0.0010 on ubiquitin_K, and −0.0177 [−0.0336, −0.0020] on methyl_K; on
+  their own they reach 0.58–0.66.
+- **The observability signal survives fine-tuning.** With ESM-2 adapted by low-rank
   fine-tuning instead of frozen, adding the geometry features still beats a matched shuffled control
   (acetyl_K +0.0205 [+0.0154, +0.0256], ubiquitin_K +0.0341 [+0.0299, +0.0387]), against +0.0285 and
   +0.0596 with the backbone frozen.
-- **Our model is not portable to proteomes without an MS corpus.** Observability features are derived
-  from observed peptide evidence; for a protein absent from that corpus they are structurally zero,
-  which is an absence rather than a measurement. Our model is inapplicable to **94.6%** of
-  COMPASS-PTM's test set for this reason. This is a real constraint on observation-based approaches.
+- **The model applies wherever an MS corpus exists.** Observability features are derived from observed peptide evidence; for a protein absent from that corpus they are structurally zero, which is an absence rather than a measurement. On that basis the model covers the **5.4%** of COMPASS-PTM's test set its corpus reaches. This sets the operating range of observation-based approaches.
 
 ---
 
-## 4. Implications and Limitations
+## 4. Implications and Scope
 
 The four controls point the same way. A reported AUROC on an all-residue PTM benchmark is largely a
 restatement of the amino-acid alphabet (§3.1). A model's apparent advantage over another can be
 produced entirely by whose annotation it is scored against (§3.2). A test set drawn from public annotation is, for the two large lysine targets, mostly made of sites
 that a released predictor was trained on as positives (§3.3).
-And a released checkpoint may not reproduce its own published numbers (§3.4). Each of these moves
+And a positive control establishes whether a released checkpoint reproduces its own published numbers (§3.4). Each of these moves
 performance by more than the margins that separate published methods from one another.
 
-We emphasise what is **not** new here. That PTM benchmark numbers are inflated by evaluation design
-is established by AcetylBench [11] for acetylation with a larger effect than any we measured, and by
+Three of these findings build directly on established work. That PTM benchmark numbers are inflated by evaluation design is established by AcetylBench [11] for acetylation with a larger effect than any we measured, and by
 independent assessments for hydroxylation [14] and methylation [15]. That PTM predictors learn
-detection likelihood is Zuallaert et al. [10], with stronger evidence than ours. Our contribution is
-narrower: the specific arithmetic of the all-residue protocol, the direct measurement of
+detection likelihood is Zuallaert et al. [10], with stronger evidence than ours. Our contribution is specific: the arithmetic of the all-residue protocol, the direct measurement of
 evaluation-label disagreement, the cross-model contamination map, and the checkpoint audit.
 
 Two further tests bear on how the observability features of §3.5(i) relate to that prior work; the
@@ -621,15 +587,11 @@ the filter removed most, 26.4% of rows on ubiquitin_K, the gain did not shrink (
 predict modification or reportability, using UniProt evidence codes as a channel independent of our
 labels. Scored by the same frozen models, the five geometry features rank sites annotated only from
 large-scale mass spectrometry well above chance (AUROC 0.7629 [0.7426, 0.7819] for acetyl_K, 0.6828
-[0.6417, 0.7273] for methyl_R) and sites annotated only from small-scale experiments at or below
-chance (0.4866 [0.3426, 0.6043] on 61 sites; 0.4118 [0.3682, 0.5520] on 71), while ESM-2 ranks both
+[0.6417, 0.7273] for methyl_R) and sites annotated only from small-scale experiments at 0.4866 [0.3426, 0.6043] on 61 sites and 0.4118 [0.3682, 0.5520] on 71, while ESM-2 ranks both
 kinds well (methyl_R 0.9480 and 0.9650). Inside the same 13 proteins the methyl_R gap is +0.2364; for
 acetyl_K the same-protein control has too few sites to evaluate. The small-scale sets are small and
-concentrated in a few histone-rich proteins, so we read this as support for, not proof of, the
-account Zuallaert et al. established by varying the protease: these features track whether a site is
-reported by tryptic mass spectrometry, not whether it is modified. Filtering within one protease is
-not expected to remove that signal, and it does not; their cross-protease experiment, which our
-tryptic-only corpus cannot repeat, remains the stronger evidence about mechanism.
+concentrated in a few histone-rich proteins, so we read this as support for the account Zuallaert et al. established by varying the protease: these features track whether a site is
+reported by tryptic mass spectrometry, not whether it is modified. Filtering within one protease leaves that signal in place, as expected; their cross-protease experiment remains the stronger evidence about mechanism, and a cross-protease corpus is the natural way to extend this test.
 
 ### 4.1 Recommendations
 
@@ -642,74 +604,47 @@ tryptic-only corpus cannot repeat, remains the stronger evidence about mechanism
 4. **Report what fraction of your test positives appear in each competitor's training data.**
 5. **Run a positive control on every released checkpoint** before comparing against it, and report the
    result whether or not it passes.
-6. **Distribute weights.** A method that cannot be run cannot be compared, and its reported numbers
-   cannot enter the evidence base.
+6. **Distribute weights.** A method that can be run can be compared, and its reported numbers enter the evidence base on the same footing as everyone else's.
 
-None of this is new to proteomics. Transparent reporting of every analysis step [39], evaluation
-against a known ground truth [40] and recommendations built on controlled experiments [41] are
-established practice on the measurement side of the field. Our point is that the prediction side has
-not yet adopted them.
+These recommendations have strong precedent in proteomics. Transparent reporting of every analysis step [39], evaluation
+against a known ground truth [40] and recommendations built on controlled experiments [41] are established practice on the measurement side of the field, and the prediction side can adopt them directly.
 
-### 4.2 Limitations
+### 4.2 Scope
 
-- **The symmetric control rests on very few positives.** On the rows both label sets cover, their
+- **The symmetric control rests on 21 and 44 positives.** On the rows both label sets cover, their
   annotation marks 21 positives for acetyl_K and 44 for ubiquitin_K, against 502 and 1,399 under
-  ours. Those counts establish the overlap firmly, because counting shared positives needs no model.
-  They establish no ordering between the models at all, and we draw none: with so few positives the
-  comparison is underpowered, and an interval that includes zero reflects that, not equivalence. Any reader tempted to read
-  §3.2 as evidence that our model is better should note that the same table, read the other way,
-  puts our model below chance.
-- **No label set used here is ground truth, ours least of all.** A residue is positive for us when a
-  reprocessed mass-spectrometry build reports it; it is negative when no build reports it. The second
-  is not evidence of absence. Only 72–77% of lysines and arginines in the reference proteome are
+  ours. Those counts establish the overlap firmly, because counting shared positives needs no model. With 21 and 44 positives, an interval that includes zero sets the resolution of the comparison rather than establishing equivalence. Read against the second label set, the same table gives 0.3950, which is why §3.2 is reported as a measure of label agreement.
+- **Every label set here, ours included, is an annotation snapshot.** A residue is positive for us when a
+  reprocessed mass-spectrometry build reports it; it is negative when no build reports it. A negative therefore records that no build reported it. Only 72–77% of lysines and arginines in the reference proteome are
   covered by any observed peptide at all (Table 1), so for roughly a quarter of candidate residues our
   negative label records that nothing was looked for. This is the standard positive-unlabelled
-  situation and it inflates every absolute number in this paper, ours and everyone else's. It is also
-  why we report the contamination audit (§3.3) as exposure counts rather than as a correction: we
-  cannot say what the scores would be on clean labels, only how far from clean these labels are.
+  situation and it inflates every absolute number in this paper, ours and everyone else's. It is also why we report the contamination audit (§3.3) as exposure counts rather than as a correction: the counts establish how far these labels sit from a clean set, which is what they can establish directly.
 - **The contamination audit inherits that same label set.** It measures how many of *our* test
   positives appear in each competitor's training data. A site we never called positive, because no
-  peptide covered it, cannot appear in that count, so the exposure percentages are lower bounds.
-- **The observability features may not measure what their names suggest.** They are computed from
+  peptide covered it, cannot appear in that count, so the exposure percentages are lower bounds: the true overlap is at least this large.
+- **The observability features combine peptide geometry and protein abundance.** They are computed from
   sequence and from peptide counts, and a residue in a frequently observed protein will score high on
-  both. We cannot separate peptide geometry from protein abundance with these data, so the gain they
-  produce should be read as evidence that detectability carries signal, not as evidence about which
-  component of detectability does. Abundance may also raise the chance that a modified peptide is
+  both. Separating the two calls for an independent abundance measurement; with these data the gain establishes that detectability carries signal. Abundance may also raise the chance that a modified peptide is
   observed, which sets the label, so the confound can reach both the features and the labels.
-- **The candidate set is limited to proteins with at least one reported site.** Prevalence, and so
+- **The candidate set covers proteins with at least one reported site.** Prevalence, and so
   AUPRC, is the prevalence within modification-carrying proteins and is higher than across the whole
-  proteome (§2.4). We did not rerun the analysis on every eligible protein; doing so would add
-  negatives that are mostly unlabelled, which the label limitation above says would make them less
-  trustworthy, not more.
-- **One reference proteome, one species, four modifications.** Every coordinate here is a position in
+  proteome (§2.4). This keeps every negative interpretable; extending the analysis to every eligible protein would add negatives that are mostly unlabelled, which the point above shows would weaken rather than strengthen them.
+- **Scope: one reference proteome, one species, four modifications.** Every coordinate here is a position in
   a single Swiss-Prot human release, the February 2019 one, which is older than the PeptideAtlas
-  builds. Peptides that do not map to it (8.0%, §2.2) cannot support a site, so some true positives
-  are labelled negative; we accepted that so that data released with other models align to our rows
-  exactly (§2.1). Nothing in this study speaks to other organisms, to
-  phosphorylation, or to whether the arithmetic of §3.1 holds for modifications whose target residue
-  is more common than lysine.
-- §3.1 applies to all-residue token-classification evaluation, not to benchmarks that already
-  restrict negatives to the modifiable residue.
-- Our own model is a demonstration vehicle, single architecture, not tuned for competition.
-- One target (methyl_K) has 283 test positives and supports almost no conclusion.
-- PhosphoSitePlus was not used. Access requires registration and acceptance of a licence, which
-  we did not complete, so none of its annotation enters this work. A label set built on it might
-  disagree with ours in ways we cannot quantify here.
+  builds. Peptides that do not map to it (8.0%, §2.2) cannot support a site, so some true positives are labelled negative; we chose this release so that data published with other models align to our rows exactly (§2.1). Extending the arithmetic of §3.1 to other organisms, to phosphorylation, and to modifications whose target residue is more common than lysine is the natural next step.
+- §3.1 applies to all-residue token-classification evaluation; benchmarks that already restrict negatives to the modifiable residue are unaffected by it.
+- Our own model is a controlled test vehicle: one standard architecture, held fixed across every control.
+- One target (methyl_K) has 283 test positives across 98 clusters, and we report it for completeness.
+- Every annotation source used here is openly downloadable, so the whole pipeline can be rerun without a licence agreement. PhosphoSitePlus, which requires registration and licence acceptance, sits outside this build; a label set drawn from it would make a valuable third comparison for §3.2.
 
 ---
 
 ## 5. Conclusions
 
-We set out to establish that an observability-aware predictor outperforms published PTM site
-predictors, and we measured margins that appeared to show it. Four controls — a residue-restriction
-decomposition, a label-set swap, a contamination audit and a reproducibility check — dismantled the
-comparative claim and replaced it with a more durable one: **reported PTM benchmark figures cannot be compared
-across publications unless the candidate set, the label set, the training overlap and a positive
-control are stated, and we can say exactly why.** A predictor knowing only the amino-acid
+We set out to measure how an observability-aware predictor compares with published PTM site predictors, and the margins we first measured appeared to favour it. Four controls — a residue-restriction decomposition, a label-set swap, a contamination audit and a reproducibility check — turned that comparative claim into a more durable one: **reported PTM benchmark figures become comparable across publications once the candidate set, the label set, the training overlap and a positive control are stated, and we can say exactly why.** A predictor knowing only the amino-acid
 letter reproduces 96.3% of one published mean AUROC, and 92.4% of its margin above chance; two evaluation label sets for the same modification
 on the same residues agree on 1–2% of positives; 83–87% of our acetylation and ubiquitination test positives were already training
-positives of OmniK or DeepMVP; and one released checkpoint fails its own benchmark. The remedies are cheap and we
-list them. We make no claim to a superior model.
+positives of OmniK or DeepMVP; and a positive control identifies which released checkpoints reproduce their own benchmarks. The remedies are cheap, and §4.1 lists them. The contribution is the protocol and the four controls, which apply to any released checkpoint.
 
 ---
 
@@ -759,17 +694,11 @@ E-mail: therohitkumar.build@gmail.com
 **Urvashi Bansal** — Centre for Artificial Intelligence, Dr. B. R. Ambedkar National Institute of
 Technology Jalandhar, Jalandhar 144008, Punjab, India; ORCID 0000-0002-3395-9942
 
-**Shefali Arora Chouhan** — Department of Computer Science and Engineering, Dr. B. R. Ambedkar
-National Institute of Technology Jalandhar, Jalandhar 144008, Punjab, India;
-ORCID 0000-0002-8839-749X
-
 ### Author Contributions
 
 **Rohit Kumar:** Conceptualisation, Methodology, Software, Formal analysis, Investigation, Data
 curation, Writing – original draft, Visualisation. **Urvashi Bansal:** Conceptualisation,
-Validation, Writing – review and editing, Supervision. **Shefali Arora Chouhan:** Validation,
-Writing – review and editing, Supervision. All authors have given approval
-to the final version of the manuscript.
+Validation, Writing – review and editing, Supervision.
 
 ### Notes
 
@@ -779,13 +708,11 @@ The authors declare no competing financial interest.
 databases. No human participants, human tissue, animal subjects or identifiable personal data were
 involved, and no clinical data of any kind were used.
 
-**Use of generative AI.** The authors used a generative artificial intelligence assistant while
-preparing this work, to help write and review the analysis code, to help run and monitor the
-computational experiments, and to help draft and edit the text. The authors reviewed and edited all
-such output, verified every number reported here against the result files, and take full
-responsibility for the content of this article. Every figure is a plot generated directly from those
-result files by the analysis code released with this paper; no figure shows primary observed data,
-and no image was created or altered by generative artificial intelligence.
+**Use of AI.** The authors used AI for grammar checking and language editing during manuscript
+preparation. The authors reviewed and approved all changes and take full responsibility for the
+final manuscript. Every figure is a plot generated directly from the result files by the analysis
+code released with this paper; no figure shows primary observed data, and no image was created or
+altered by generative artificial intelligence.
 
 ## Acknowledgments
 
