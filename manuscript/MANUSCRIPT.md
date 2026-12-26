@@ -63,21 +63,23 @@ remedy is deduplication and a cross-database test. The hydroxylation and methylo
 [14,15] establish the *size* of the gap between self-reported and independent performance without
 decomposing it. All three take the scoring procedure as given and ask what is wrong with the data.
 
-This paper takes the data as given and asks what is wrong with the scoring procedure. Three of our
-four controls have no counterpart in that work: an all-residue AUROC is shown to be a near-exact
-weighted average in which the amino-acid alphabet supplies most of the weight, which is arithmetic
-rather than a property of any dataset; the disagreement between two evaluation label sets is measured
-directly on identical rows with predictions held fixed, which isolates the labels from everything
-else; and the fraction of a test set already present in each competitor's training data is measured
-per competitor, which is a property of the comparison rather than of either model. The fourth, the
+This paper takes the data as given and asks what is wrong with the scoring procedure. Three of our four controls are new to this line of work. The first shows that an all-residue
+AUROC is a near-exact weighted average, and that the amino-acid alphabet supplies most of the
+weight. That is arithmetic, not a property of any one dataset. The second measures the disagreement
+between two evaluation label sets directly, on identical rows and with the predictions held fixed,
+which isolates the labels from everything else. The third measures, for each competitor separately,
+how much of a test set already sits in that competitor's training data; this is a property of the
+comparison rather than of either model. The fourth, the
 checkpoint audit, is routine practice that is seldom reported. A deduplicated, cross-database
 benchmark of the kind AcetylBench builds would not reveal any of the four, because each survives
 perfect deduplication. What has not been reported, to our knowledge, is what the evaluation
 *protocol itself* contributes once the three established causes are controlled. This paper asks that question with four controls, one for each thing a score can measure besides
 skill: the residue composition of the candidate set, the label set, the overlap with a competitor's
-training data, and whether the released checkpoint reproduces at all. Each control is constructed so that its outcome is binding on our own results as much as on the released checkpoints. Three of the four did exactly
-that. We report them anyway, because the resulting account is more useful than the comparison we set
-out to publish.
+training data, and whether the released checkpoint reproduces at all. Each control is constructed so that its outcome is binding on our own results as much as on the
+released checkpoints. Three of the four changed what we could claim, and the account they produced
+is more useful than the comparison we first set out to publish. All four turn on proteomics rather
+than on machine learning: which residues a tryptic workflow can observe, which annotation a reported
+site came from, and what a released checkpoint does when it is run.
 
 Our contributions:
 
@@ -185,12 +187,11 @@ not re-estimate that rate.
 ### 2.3 Observability features
 
 Five features are computed from sequence alone, with no reference to the observed peptides. A
-cleavage is placed after every lysine and arginine that is not followed by proline. For a given
-residue, `len_cleaved` is the length of the fully cleaved peptide containing it, and `len_missed`
-the length when the cleavage immediately after it is missed, both capped at 100 residues;
-`obs_cleaved` and `obs_missed` record whether those two lengths fall within 7 to 35 residues, a
-window fixed in advance as the range a typical experiment detects; and `before_in_pep` is the
-residue's offset from the start of its peptide, capped at 60. Modelling observability at all follows
+cleavage is placed after every lysine and arginine that is not followed by proline. Two features give peptide length. For a given residue, `len_cleaved` is the length of the fully
+cleaved peptide containing it, and `len_missed` the length when the cleavage immediately after it is
+missed. Both are capped at 100 residues. Two more, `obs_cleaved` and `obs_missed`, record whether
+those lengths fall within 7 to 35 residues, the range a typical experiment detects, fixed in advance.
+The fifth, `before_in_pep`, is the residue's offset from the start of its peptide, capped at 60. Modelling observability at all follows
 from work showing that whether a peptide is seen is predictable from its sequence [23], and that the
 digestion and chromatography a laboratory chooses decide which proteins are detectable before any
 analysis begins [24].
@@ -599,9 +600,10 @@ the filter removed most, 26.4% of rows on ubiquitin_K, the gain did not shrink (
 +0.1070] unfiltered, +0.1127 [+0.1043, +0.1209] filtered). Second, we asked whether the features
 predict modification or reportability, using UniProt evidence codes as a channel independent of our
 labels. Scored by the same frozen models, the five geometry features rank sites annotated only from
-large-scale mass spectrometry well above chance (AUROC 0.7629 [0.7426, 0.7819] for acetyl_K, 0.6828
-[0.6417, 0.7273] for methyl_R) and sites annotated only from small-scale experiments at 0.4866 [0.3426, 0.6043] on 61 sites and 0.4118 [0.3682, 0.5520] on 71, while ESM-2 ranks both
-kinds well (methyl_R 0.9480 and 0.9650). Inside the same 13 proteins the methyl_R gap is +0.2364; for
+large-scale mass spectrometry well above chance: AUROC 0.7629 [0.7426, 0.7819] for acetyl_K and
+0.6828 [0.6417, 0.7273] for methyl_R. On sites annotated only from small-scale experiments they
+reach 0.4866 [0.3426, 0.6043] on 61 sites and 0.4118 [0.3682, 0.5520] on 71. ESM-2 ranks both kinds
+well (methyl_R 0.9480 and 0.9650). Inside the same 13 proteins the methyl_R gap is +0.2364; for
 acetyl_K the same-protein control has too few sites to evaluate. The small-scale sets are small and
 concentrated in a few histone-rich proteins, so we read this as support for the account Zuallaert et al. established by varying the protease: these features track whether a site is
 reported by tryptic mass spectrometry, not whether it is modified. Filtering within one protease leaves that signal in place, as expected; their cross-protease experiment remains the stronger evidence about mechanism, and a cross-protease corpus is the natural way to extend this test.
@@ -633,18 +635,21 @@ against a known ground truth [40] and recommendations built on controlled experi
   negative label records that nothing was looked for. This is the standard positive-unlabelled
   situation and it inflates every absolute number in this paper, ours and everyone else's. It is also why we report the contamination audit (§3.3) as exposure counts rather than as a correction: the counts establish how far these labels sit from a clean set, which is what they can establish directly.
 - **The contamination audit inherits that same label set.** It measures how many of *our* test
-  positives appear in each competitor's training data. A site we never called positive, because no
-  peptide covered it, cannot appear in that count, so the exposure percentages are lower bounds: the true overlap is at least this large.
+  positives appear in each competitor's training data. A site we never called positive, because no peptide covered it, cannot appear in that count. The
+  exposure percentages are therefore lower bounds: the true overlap is at least this large.
 - **The observability features combine peptide geometry and protein abundance.** They are computed from
   sequence and from peptide counts, and a residue in a frequently observed protein will score high on
   both. Separating the two calls for an independent abundance measurement; with these data the gain establishes that detectability carries signal. Abundance may also raise the chance that a modified peptide is
   observed, which sets the label, so the confound can reach both the features and the labels.
 - **The candidate set covers proteins with at least one reported site.** Prevalence, and so
   AUPRC, is the prevalence within modification-carrying proteins and is higher than across the whole
-  proteome (§2.4). This keeps every negative interpretable; extending the analysis to every eligible protein would add negatives that are mostly unlabelled, which the point above shows would weaken rather than strengthen them.
+  proteome (§2.4). This keeps every negative interpretable. Extending the analysis to every eligible protein would add
+  negatives that are mostly unlabelled, and the point above shows those would carry less weight, not
+  more.
 - **Scope: one reference proteome, one species, four modifications.** Every coordinate here is a position in
   a single Swiss-Prot human release, the February 2019 one, which is older than the PeptideAtlas
-  builds. Peptides that do not map to it (8.0%, §2.2) cannot support a site, so some true positives are labelled negative; we chose this release so that data published with other models align to our rows exactly (§2.1). Extending the arithmetic of §3.1 to other organisms, to phosphorylation, and to modifications whose target residue is more common than lysine is the natural next step.
+  builds. Peptides that do not map to it (8.0%, §2.2) cannot support a site, so some true positives are labelled negative; we chose this release so that data published with other models align to our rows exactly (§2.1). The natural next step is to extend the arithmetic of §3.1 to other organisms, to phosphorylation,
+  and to modifications whose target residue is more common than lysine.
 - §3.1 applies to all-residue token-classification evaluation; benchmarks that already restrict negatives to the modifiable residue are unaffected by it.
 - Our own model is a controlled test vehicle: one standard architecture, held fixed across every control.
 - One target (methyl_K) has 283 test positives across 98 clusters, and we report it for completeness.
@@ -654,7 +659,9 @@ against a known ground truth [40] and recommendations built on controlled experi
 
 ## 5. Conclusions
 
-We set out to measure how an observability-aware predictor compares with published PTM site predictors, and the margins we first measured appeared to favour it. Four controls — a residue-restriction decomposition, a label-set swap, a contamination audit and a reproducibility check — turned that comparative claim into a more durable one: **reported PTM benchmark figures become comparable across publications once the candidate set, the label set, the training overlap and a positive control are stated, and we can say exactly why.** A predictor knowing only the amino-acid
+We set out to measure how an observability-aware predictor compares with published PTM site predictors, and the margins we first measured appeared to favour it. Four controls — a residue-restriction decomposition, a label-set swap, a contamination audit and a reproducibility check — turned that comparative claim into a more durable one. **Reported PTM benchmark figures become
+comparable across publications once four things are stated: the candidate set, the label set, the
+training overlap, and the result of a positive control.** We can say exactly why. A predictor knowing only the amino-acid
 letter reproduces 96.3% of one published mean AUROC, and 92.4% of its margin above chance; two evaluation label sets for the same modification
 on the same residues agree on 1–2% of positives; 83–87% of our acetylation and ubiquitination test positives were already training
 positives of OmniK or DeepMVP; and a positive control identifies which released checkpoints reproduce their own benchmarks. The remedies are cheap, and §4.1 lists them. The contribution is the protocol and the four controls, which apply to any released checkpoint.
