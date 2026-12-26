@@ -44,7 +44,7 @@ each protein. Both claims are retracted in the paper rather than reported.
 | `idea/` | How the project was conceived, in the order it happened: the two pre-registrations written before the experiments, the model design note, the literature survey and the original planning document. Published unedited apart from two sections about computing administration, each replaced by a note saying so. |
 | `code/` | Every analysis script. |
 | `results/` | The result records behind every number in the paper. Large prediction arrays are on Zenodo. |
-| `figures/` | Figures 1 to 4 and the graphical abstract, each as vector PDF and EPS with the fonts embedded and as a 600 dpi PNG, plus a 300 dpi TIF of the graphical abstract. (`results/figures/` holds the same files, because that is where the plotting scripts write them.) |
+| `figures/` | Figures 1 to 5 and the graphical abstract, each as vector PDF and EPS with the fonts embedded and as a 600 dpi PNG, plus a 300 dpi TIF of the graphical abstract. (`results/figures/` holds the same files, because that is where the plotting scripts write them.) |
 | `manuscript/` | The manuscript and the Supporting Information, in Markdown. |
 | `docs/` | The complete experiment log, including every negative and inconclusive result, and the data deposit record. |
 
@@ -86,7 +86,7 @@ and without rerunning any external model**, because the saved predictions are in
 | §3.6 ablations | `python code/twobranch.py`, `python code/struct_test.py` | `results/audit/twobranch.json`, `results/audit/struct_test.json` |
 | §4 peptide filtering | `python code/pf_test.py` | `results/audit/pf_<target>.json` |
 | §4 evidence channel | `python code/evidence_channel.py`, `python code/evch_matched.py` | `results/audit/evidence_channel.json` |
-| figures | `python code/figures.py`, `python code/toc.py` | `results/figures/` |
+| figures | `python code/workflow.py`, `python code/figures.py`, `python code/toc.py` | `results/figures/` |
 
 Only `code/esm_embed.py`, which produces the embeddings from scratch, and `code/lora_probe.py`,
 which fine-tunes the backbone for the ablation in §3.6, need a graphics processor.
